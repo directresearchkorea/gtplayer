@@ -381,5 +381,55 @@
     "ko",
     "en",
     "ja"
-  ]
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "GTA 6가 첫 주 5,300만 장 팔리는 동안 마비노기는 '세공' 무료화를, EA 스케이트는 시즌패스 폐지를 선언했네요! 🎮⚡\nhttps://www.gtplayer.net/edition-173/\n#GTA6 #마비노기 #GTPlayer",
+          "error": "Posting failed or blocked"
+        }
+      },
+      "updated_at": "2026-11-30T06:13:25.473716"
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "11월 30일 오늘의 게임 소식 🎮\n\n📰 [뉴스] GTA 6 첫 주 5,300만 장 돌파 · 마비노기 '세공' 무료화 · EA 스케이트 시즌패스 폐지\n📅 [출시] 워해머 40,000: 던 오브 워 IV · 드래곤 퀘스트 몬스터즈 4 · 레이맨 레전드 리톨드\n✍️ [인사이트] 5,300만 장의 GTA 6와 '세공·시즌패스'를 버린 라이브 게임들\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #GTA6 #락스타게임즈 #마비노기 #넥슨 #레드데드리뎀션2 #엘더스크롤6 #워해머40000 #던오브워4 #드래곤퀘스트몬스터즈4 #레이맨레전드 #아랑전설 #리니지클래식 #게임업계 #게임트렌드 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_173/card_cover.png",
+            "web/instagram/edition_173/card_news.png",
+            "web/instagram/edition_173/card_calendar.png",
+            "web/instagram/edition_173/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+        }
+      },
+      "updated_at": "2026-11-30T06:13:50.425145"
+    },
+    "linkedin": {
+      "results": {
+        "posted": true,
+        "text": "GTA 6 Hits 53M Copies in Week One While Live Games Drop Paywalls ⚡\n\nRockstar's GTA 6 pulled in an estimated 53 million copies and $4.7B in its launch week—even pushing Red Dead Redemption 2 to an all-time Steam peak of 105K concurrent players from PC FOMO. Meanwhile, Nexon's Mabinogi is abolishing paid Reforging and EA's Skate is ending Season Passes in favor of agile updates.\n\nRead the full edition:\nhttps://www.gtplayer.net/edition-173-en/\n\n#GameIndustry #GTA6 #LiveService #GameDev #GTPlayer",
+        "error": null
+      },
+      "updated_at": "2026-11-30T06:14:23.492464"
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 GTA 6가 출시 첫 주 5,300만 장(약 6조 2,800억 원)을 돌파한 가운데, 마비노기 '세공' 무료화와 EA 스케이트 시즌패스 폐지 등 라이브 게임들의 과감한 변화가 이어지고 있습니다!\n\n오늘의 핵심 요약:\n- GTA 6 PC 미출시 FOMO에 레드 데드 리뎀션 2 스팀 동접 10만 5천 명 역대 최고\n- 토드 하워드, 『엘더스크롤 6: 센티넬』 개발 순항 강조\n- SNK 『아랑전설 CotW』 시즌 4 내년 1월 개막 & SWC 2027 일본 개최\n- 이번 주 신작: 던 오브 워 IV, 드래곤 퀘스트 몬스터즈 4, 레이맨 레전드 리톨드\n\n🎮 레딧 화제의 GTA 6 속 '게임 인셉션' 밈까지 전체 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-173/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-11-30T06:14:30.731629"
+    }
+  }
 }
