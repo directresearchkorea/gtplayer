@@ -1,0 +1,385 @@
+{
+  "num": "173",
+  "date": "2026-11-30",
+  "status": "published",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_173.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: A vibrant neon-lit coastal metropolis skyline inspired by Vice City at golden twilight, seamlessly contrasted with glowing holographic live-service crystal shards dissolving into pure light and sleek next-gen console silhouettes. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "Hela: of Mice & Magic",
+          "dev": "Windup / Knights Peak",
+          "date": "12월 1일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "스웨덴 북부 풍경에서 영감을 받은 대지를 무대로, 용감한 꼬마 생쥐가 되어 퍼즐을 풀고 모험을 펼치는 3D 협동 어드벤처 게임이 12월 1일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "블라인드 디센트 (Blind Descent)",
+          "dev": "Pokuch / META Publishing",
+          "date": "12월 2일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "화성 지하 깊은 곳의 미스터리를 파헤치며 최대 4인 협동으로 도구 제작, 기지 업그레이드, 신체 변형을 겪으며 생존하는 오픈 월드 생존 게임이 12월 2일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/1209970/Blind_Descent/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "워해머 40,000: 던 오브 워 IV",
+          "dev": "KING Art / Deep Silver",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "시리즈 최초로 아뎁투스 메카니쿠스를 포함한 4개 진영과 70여 개 캠페인 임무, 라스트 스탠드·스커미시 모드를 담아 시리즈의 근본으로 회귀한 RTS 신작이 12월 3일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "드래곤 퀘스트 몬스터즈 4: 메마른 나라의 비앙카와 플로라",
+          "dev": "스퀘어 에닉스 / 토세",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "비앙카와 플로라가 몬스터 마스터가 되어 드래곤 퀘스트 시리즈의 수많은 몬스터를 동료로 삼아 육성·배합하며 배틀을 펼치는 RPG 신작이 12월 3일 스팀으로 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "레이맨 레전드 리톨드 (Rayman Legends Retold)",
+          "dev": "유비소프트",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "새로운 비주얼과 재구성된 스토리, 신규 뮤지컬 스테이지와 최대 4인 로컬 협동 플레이를 더해 명작 플랫포머를 현대적으로 재해석한 작품이 12월 3일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 PMGC (배틀그라운드 모바일 글로벌 챔피언십)",
+          "note": "크래프톤 주최로 전 세계 39개 팀이 총상금 300만 달러를 놓고 격돌하는 최상위 글로벌 e스포츠 대회",
+          "venue": "튀르키예 이스탄불",
+          "date": "2026-11-26~2026-12-13",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323886"
+        },
+        {
+          "name": "AGF 2026 (Anime X Game Festival)",
+          "note": "넥슨·스마일게이트 등 주요 게임사와 서브컬처 브랜드가 대거 참가하는 국내 최대 애니×게임 페스티벌",
+          "venue": "한국 일산 킨텍스",
+          "date": "2026-12-04~2026-12-06",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-4",
+          "website": "https://www.gamemeca.com/view.php?gid=1784257"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "락스타 게임즈 『GTA 6』, 출시 1주 만에 전 세계 5,300만 장 판매·매출 약 6조 2,800억 원 추정",
+          "source": "게임메카",
+          "time": "2026-11-28",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1784380"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "넥슨 『마비노기』, 12월 10일부터 핵심 성장 요소 '세공' 유료 판매 폐지·인게임 무료화 결정",
+          "source": "게임메카",
+          "time": "2026-11-29",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1784417"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『GTA 6』 PC 미출시 여파에 『레드 데드 리뎀션 2』 스팀 동시접속자 10만 5천 명으로 역대 최고치 경신",
+          "source": "PC Gamer",
+          "time": "2026-11-29",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "EA 『스케이트(Skate)』, 시즌제·시즌패스 전격 폐지하고 상시 콘텐츠 업데이트 체제로 전환",
+          "source": "PC Gamer",
+          "time": "2026-11-27",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "베데스다 토드 하워드 \"『엘더스크롤 6: 센티넬』 개발 순항 중…계획한 진척도에 도달\"",
+          "source": "IGN",
+          "time": "2026-11-29",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "SNK 『아랑전설 시티 오브 더 울브스』 시즌 4 내년 1월 개막…차기 세계대회 'SWC 2027' 일본 개최 확정",
+          "source": "4Gamer",
+          "time": "2026-11-30",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/649/G064915/20261130001/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "엔씨소프트 '리니지 페스티벌' 일산 킨텍스 개최…『리니지 클래식』 2027년 한·일·대만 국가대항전 예고",
+          "source": "4Gamer",
+          "time": "2026-11-28",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/579/G057943/20261126031/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "5,300만 장의 GTA 6와 '세공·시즌패스'를 버린 라이브 게임들: 연말 시장의 거대한 구조 전환",
+      "intro": "『GTA 6』가 출시 첫 주 5,300만 장 판매라는 전례 없는 블랙홀 효과를 일으키며 PC 시장의 대기 수요까지 뒤흔드는 사이, 한국과 글로벌 라이브 서비스 게임들은 기존 핵심 과금 모델인 '유료 세공'과 '시즌패스'를 과감히 내려놓기 시작했습니다.",
+      "points": "글로벌 시장의 모든 시선이 락스타 게임즈의 『GTA 6』로 쏠리고 있습니다. 시장조사기관 알리네아 애널리틱스 추산에 따르면 『GTA 6』는 출시 일주일 만에 PS5(75.7%)와 Xbox 시리즈 X/S(24.3%) 합산 5,300만 장 이상 팔리며 약 47억 달러(한화 약 6조 2,800억 원)의 매출을 올렸고, 700만 명이 이미 50시간 이상을 플레이했습니다. 더 흥미로운 대목은 콘솔 선출시로 소외된 PC 게이머들의 FOMO(소외 불안)가 8년 전 작품인 『레드 데드 리뎀션 2』로 쏠리며 스팀 동시접속자 10만 5천 명이라는 역대 최고 기록을 갈아치웠다는 점입니다. 여기에 베데스다 토드 하워드가 『엘더스크롤 6: 센티넬』의 순조로운 개발 진척을 재확인하면서, 압도적 체급의 싱글 플레이·프리미엄 대형 IP가 시장의 시간과 지출을 얼마나 강하게 흡수하는지 증명되고 있습니다.\n\n그 정반대편에서는 장기 라이브 서비스 게임들의 '과금 피로도 덜어내기'가 본격화되고 있습니다. 넥슨은 12월 10일부터 『마비노기』의 핵심 장비 성장 BM이었던 '세공' 도구의 유료 판매를 전면 폐지하고 인게임 골드와 던전·콘텐츠 보상으로 전환하기로 했습니다. 해외에서는 EA 산하 풀 서클이 얼리 액세스 중인 『스케이트(Skate)』의 시즌제와 시즌패스 구조를 5시즌을 끝으로 폐지하고, 민첩한 상시 콘텐츠 업데이트로 선회한다고 발표했습니다. 유저들의 시간과 지갑을 붙잡아 두려던 인위적 과금·시즌 장치가 오히려 진입 장벽과 이탈 요인으로 돌아오는 시점에 도달한 것입니다.\n\n**초대형 블록버스터가 게이머의 시간을 독점하는 시대일수록, 라이브 게임이 살아남는 해법은 '더 정교한 과금 설계'가 아니라 '유저 정착을 가로막는 문턱의 해체'에 있습니다.** 올해 말 『마비노기』와 『스케이트』의 결단이 내년 라이브 서비스 운영 공식에 어떤 표준을 남길지 주목할 필요가 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": true,
+      "items": [],
+      "title": "Love being able to play a video game within a video game",
+      "score": 23084,
+      "url": "https://i.redd.it/b5c6ewubrv2i1.png",
+      "preview_img": "https://i.redd.it/b5c6ewubrv2i1.png",
+      "permalink": "https://www.reddit.com/comments/1y1m9rx",
+      "subreddit": "gaming",
+      "author": "jdawg1018",
+      "num_comments": 0,
+      "what_happened": "레딧 r/gaming에서 추천 2만 3천 개를 넘기며 화제를 모은 『GTA 6』 인게임 스크린샷입니다. 주인공 제이슨 두발이 패드를 쥐고 캘 햄프턴과 소파에 나란히 앉아 게임 속 콘솔로 '스트리트 트래시 3: 디좀비파이어(Street Trash III: Dezombifier)'를 즐기는 모습으로, 화면 속 '아무도 안 원했지만 주주들이 애원해 무덤에서 기어 나온 좀비 DLC'라는 락스타 특유의 뼈 있는 풍자 설명문까지 담겨 폭소를 자아냈습니다.",
+      "one_liner": "현실에선 GTA 6를 켜고, 게임 속 제이슨은 소파에서 '스트리트 트래시 3'를 돌리는 완벽한 게임 인셉션이네요! 🎮🛋️"
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Hela: of Mice & Magic",
+        "releases.0.note": "A 3D co-op adventure where you explore breathtaking landscapes inspired by northern Sweden, solve puzzles, and act as a force for good through the eyes of a brave little mouse launches on Steam on December 1.",
+        "releases.0.dev": "Windup / Knights Peak",
+        "releases.1.game": "Blind Descent",
+        "releases.1.note": "An open-world survival game for up to four players set deep beneath the surface of Mars, combining tool crafting, base upgrades, and alien body mutations, launches on December 2.",
+        "releases.1.dev": "Pokuch / META Publishing",
+        "releases.2.game": "Warhammer 40,000: Dawn of War IV",
+        "releases.2.note": "Returning to the RTS series' roots with four factions including the debuting Adeptus Mechanicus, over 70 campaign missions, Last Stand, and Skirmish modes, launches on December 3.",
+        "releases.2.dev": "KING Art / Deep Silver",
+        "releases.3.game": "DRAGON QUEST MONSTERS: The Withered World",
+        "releases.3.note": "Follow Bianca and Flora as Monster Masters befriending, raising, and synthesizing monsters across the Dragon Quest universe in this new RPG launching on Steam on December 3.",
+        "releases.3.dev": "Square Enix / TOSE",
+        "releases.4.game": "Rayman Legends Retold",
+        "releases.4.note": "A bold reimagining of the beloved platformer featuring updated visuals, a reimagined story, new musical stages, and up to 4-player couch co-op launches on December 3.",
+        "releases.4.dev": "Ubisoft",
+        "events.0.name": "2026 PMGC (PUBG Mobile Global Championship)",
+        "events.0.note": "Krafton's premier global mobile esports championship featuring 39 top teams competing for a $3 million prize pool",
+        "events.0.venue": "Istanbul, Türkiye",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "South Korea's largest anime and subculture gaming festival featuring major publishers including Nexon and Smilegate",
+        "events.1.venue": "KINTEX, Ilsan, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "GTA 6 Estimated to Pass 53 Million Copies Sold and $4.7B Revenue in First Week",
+        "items.0.source": "GameMeca",
+        "items.0.time": "2026-11-28",
+        "items.1.title": "Nexon's Mabinogi Drops Paid Reforge Monetization, Switching System to In-Game Gold and Rewards on Dec 10",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-11-29",
+        "items.2.title": "GTA 6 PC FOMO Drives Red Dead Redemption 2 to All-Time Steam Peak of 105,000 Concurrent Players",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-11-29",
+        "items.3.title": "EA's Skate Drops Seasons and Season Passes in Favor of Regular, Agile Content Updates",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-11-27",
+        "items.4.title": "Todd Howard Says The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip'",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-11-29",
+        "items.5.title": "SNK Announces Fatal Fury: City of the Wolves Season 4 for Jan 2027 & SWC 2027 Finals in Japan",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-11-30",
+        "items.6.title": "NCSoft Hosts Lineage Festival at KINTEX, Unveiling Lineage Classic 2027 KR-JP-TW Tournament Roadmap",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-11-28"
+      },
+      "drk": {
+        "title": "GTA 6's 53M-Copy Gravity & Live Games Ditching Paywalls and Season Passes",
+        "intro": "As Rockstar Games' GTA 6 pulls in an unprecedented 53 million copies in week one—spilling PC player FOMO over into legacy titles—live-service operators in Korea and the West are dismantling core paywalls like paid Reforging and Season Passes.",
+        "points": "Rockstar Games' GTA 6 continues to warp the entire industry around its orbit. According to Alinea Analytics estimates, the title surpassed 53 million copies sold within its first week across PS5 (75.7%) and Xbox Series X/S (24.3%), generating roughly $4.7 billion in revenue with 7 million players already logging over 50 hours. Notably, PC gamers left waiting on the sidelines turned their FOMO toward Rockstar's catalog, propelling Red Dead Redemption 2 to an all-time Steam peak of 105,000 concurrent players. Alongside Todd Howard reassuring fans that The Elder Scrolls 6: Sentinel is progressing 'at a really good clip,' mega-scale single-player IPs are proving just how much player time and spending they command.\n\nMeanwhile, long-running and early-access live games are moving in the opposite direction by stripping away monetization friction. Nexon announced that starting December 10, Mabinogi will abolish paid sales of its core Reforge ('Segong') upgrade items, shifting the progression mechanic to in-game gold and dungeon rewards. In the West, EA studio Full Circle is ending Skate's seasonal structure and Season Passes after Season 5, pivoting instead to agile, regular content drops. Both moves underscore a growing realization that artificial paywalls and rigid seasonal loops are increasingly driving player fatigue rather than retention.\n\n**In an era where blockbuster releases monopolize players' limited hours, live-service survival depends less on tighter monetization hooks and more on lowering the barriers that keep players from staying.** Watch whether Mabinogi's and Skate's year-end pivots set a broader 2027 playbook."
+      },
+      "meme": {
+        "what_happened": "This viral GTA 6 screenshot from r/gaming topped 23,000 upvotes by showing protagonists Jason Duval and Cal Hampton sitting on their couch playing a playable console game inside GTA 6 called 'Street Trash III: Dezombifier'—complete with Rockstar's trademark satirical blurb: 'The zombie DLC nobody asked for but shareholders begged for has finally crawled from its grave.'",
+        "one_liner": "Booting up GTA 6 just to watch Jason play Street Trash 3 on his couch—peak video game inception! 🎮🛋️"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Hela：ちいさなねずみと魔法の森",
+        "releases.0.note": "スウェーデン北部から着想を得た美しい世界を舞台に、勇敢な小さなネズミとしてパズルを解き冒険する3D協力アドベンチャーが12月1日にSteamで発売されます。",
+        "releases.0.dev": "Windup / Knights Peak",
+        "releases.1.game": "Blind Descent",
+        "releases.1.note": "火星の地下深くに隠された謎を追い、最大4人協力プレイでクラフトや拠点強化、身体変異を乗り越えて生き延びるオープンワールドサバイバルが12月2日に発売されます。",
+        "releases.1.dev": "Pokuch / META Publishing",
+        "releases.2.game": "Warhammer 40,000: Dawn of War IV",
+        "releases.2.note": "シリーズ初参戦のアデプタス・メカニカスを含む4陣営と70以上のキャンペーン任務、ラストスタンドやスカーミッシュを搭載し原点回帰を果たすRTS最新作が12月3日に発売されます。",
+        "releases.2.dev": "KING Art / Deep Silver",
+        "releases.3.game": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+        "releases.3.note": "ビアンカとフローラの2人がモンスターマスターとなり、『ドラゴンクエスト』シリーズ多彩なモンスターを育成・配合して戦うRPG新作が12月3日にSteamで発売されます。",
+        "releases.3.dev": "スクウェア・エニックス / トーセ",
+        "releases.4.game": "Rayman Legends Retold",
+        "releases.4.note": "刷新されたビジュアルと再構築されたストーリー、新たなミュージックステージや最大4人ローカル協力プレイを備えた名作プラットフォーマーの再解釈版が12月3日に発売されます。",
+        "releases.4.dev": "Ubisoft",
+        "events.0.name": "2026 PMGC（PUBG Mobile Global Championship）",
+        "events.0.note": "KRAFTON主催で世界39チームが賞金総額300万ドルを懸けて競う『PUBG MOBILE』最高峰のグローバルeスポーツ大会",
+        "events.0.venue": "トルコ・イスタンブール",
+        "events.1.name": "AGF 2026（Anime X Game Festival）",
+        "events.1.note": "ネクソンやスマイルゲートなど主要ゲーム各社とサブカルチャーブランドが集結する韓国最大級のアニメ×ゲームフェス",
+        "events.1.venue": "韓国・一山 KINTEX"
+      },
+      "briefing": {
+        "items.0.title": "『GTA 6』発売1週間で世界累計販売5,300万本突破か…売上高は約47億ドルと推計",
+        "items.0.source": "GameMeca",
+        "items.0.time": "2026-11-28",
+        "items.1.title": "韓国『マビノギ』12月10日より主力課金だった「細工」の有料販売を廃止しゲーム内無料化へ",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-11-29",
+        "items.2.title": "『GTA 6』PC版未配信のFOMOで『レッド・デッド・リデンプション2』がSteam同接10万5千人の過去最高を記録",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-11-29",
+        "items.3.title": "EA『Skate』シーズン制とシーズンパスを廃止し、機動的な定期コンテンツ配信へ方針転換",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-11-27",
+        "items.4.title": "ベセスダ トッド・ハワード氏「『The Elder Scrolls 6: Sentinel』の開発は順調に進行中」",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-11-29",
+        "items.5.title": "SNK『餓狼伝説 City of the Wolves』シーズン4が2027年1月開幕へ…世界大会「SWC 2027」日本開催も決定",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-11-30",
+        "items.6.title": "NCSOFT「リネージュ フェスティバル」を韓国KINTEXで開催…『リネージュ クラシック』2027年日韓台対抗戦を予告",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-11-28"
+      },
+      "drk": {
+        "title": "5,300万本の『GTA 6』と課金・シーズンパスを脱ぎ捨てるライブゲーム：年末市場の構造転換",
+        "intro": "『GTA 6』が発売初週で5,300万本という記録的なヒットを飛ばしPC市場の待機需要まで揺さぶる一方、韓国と欧米のライブサービスタイトルでは「有料細工」や「シーズンパス」を撤廃する大胆なモデル転換が相次いでいます。",
+        "points": "世界のゲーム市場は引き続きRockstar Gamesの『GTA 6』を中心に回っています。調査会社Alinea Analyticsの推計によれば、同作は発売1週間でPS5（75.7%）とXbox Series X|S（24.3%）合計5,300万本以上を販売し、売上高は約47億ドルに達しました。すでに700万人が50時間以上プレイしているほか、PC版未発売によるFOMO（取り残され不安）が過去作へ波及し、『レッド・デッド・リデンプション2』がSteam最大同時接続数10万5千人の過去最高記録を更新する現象まで起きています。さらにベセスダのトッド・ハワード氏が『The Elder Scrolls 6: Sentinel』の順調な開発進捗を語ったことも含め、大型プレミアムIPがプレイヤーの時間と支出をいかに強く吸い上げるかが改めて浮き彫りになりました。\n\n一方で対照的な動きを見せているのが、ライブサービス型タイトルによる「課金・シーズン疲労の解消」です。ネクソンは12月10日より『マビノギ』の主力装備強化課金だった「細工」の有料販売を全面終了し、ゲーム内ゴールドおよびダンジョン報酬へ移行すると発表しました。欧米でもEA傘下Full Circleが早期アクセス中の『Skate』について、シーズン5をもってシーズン制とシーズンパスを廃止し、柔軟な随時アップデートへ切り替えると明らかにしています。プレイヤーを繋ぎ止めるはずの課金導線や定型シーズンが、むしろ定着の障壁になりつつある現実が浮かび上がります。\n\n**超大作がユーザーの限られた時間を独占する時代ほど、ライブゲームに求められるのは「より巧みな課金設計」ではなく「定着を阻むハードルの解体」です。** 年末に下された『マビノギ』と『Skate』の決断が、2027年の運営スタンダードをどう書き換えるか注目されます。"
+      },
+      "meme": {
+        "what_happened": "Redditのr/gamingで2万3千件以上の高評価を集めた『GTA 6』のワンシーンです。主人公ジェイソンがコントローラーを握り、カル・ハンプトンとソファに並んでゲーム内の家庭用ゲーム機で『Street Trash III: Dezombifier』を遊んでいる場面で、画面には「誰も望んでいなかったのに株主が懇願して蘇ったゾンビDLC」というRockstarらしい辛辣なパロディ説明文まで仕込まれており、大きな笑いを呼んでいます。",
+        "one_liner": "現実で『GTA 6』を起動して、ゲーム内のソファで『Street Trash 3』を遊ぶ完璧なゲーム・インセプションですね！🎮🛋️"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "GTA 6 1주 5,300만 장 돌풍 & 마비노기 '세공'·EA '시즌패스' 전격 폐지 ⚡ (feat. 오늘의 밈)",
+    "en": "GTA 6 Hits 53M in Week One, Mabinogi & Skate Drop Paywalls ⚡ (feat. Meme of the Day)",
+    "ja": "『GTA 6』初週5,300万本突破＆マビノギ「細工」・EA『Skate』シーズンパス廃止 ⚡ (feat. 今日のミーム)"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ]
+}
