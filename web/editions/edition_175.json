@@ -390,24 +390,48 @@
       "results": {
         "carousel": {
           "caption": "12월 2일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 밸브 스팀 넥스트 페스트 취소 후폭풍 · 블리자드 구작 전담 조직 신설 · 별의 커비 월드 비욘드 스위치 2 출시일 확정\n📅 [출시] inZOI: 스타를 향해 · 블라인드 디센트 · 워해머 40,000: 던 오브 워 IV · 레이맨 레전드 리톨드 · 드래곤 퀘스트 몬스터즈 4\n✍️ [인사이트] 스팀 홍보의 위기와 블리자드 구작 부활: '신작 도박' 대신 '검증된 뿌리'로 회귀하는 시장\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #블리자드 #스타크래프트 #히어로즈오브더스톰 #별의커비 #닌텐도스위치2 #던오브워4 #워해머40000 #레이맨레전드 #드래곤퀘스트몬스터즈 #inZOI #크래프톤 #아주르프로밀리아 #스팀넥스트페스트 #게임산업 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_175/card_cover.png",
+            "web/instagram/edition_175/card_news.png",
+            "web/instagram/edition_175/card_calendar.png",
+            "web/instagram/edition_175/card_drk.png"
+          ],
           "posted": false,
-          "error": null
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-02T06:12:33.562874"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "Blizzard Forms Legacy Games Unit & Industry Reacts to Steam Next Fest Cancellation ⚡\n\nAs developer backlash grows over Valve cancelling February 2027's Steam Next Fest—prompting Six One Indie to launch an AI-free showcase alternative—Blizzard is creating a dedicated team under Holly Longdale for classic Warcraft, StarCraft, Diablo, and Heroes of the Storm. Meanwhile, Nintendo sets Kirby and the World Beyond for March 4, 2027 on Switch 2, and Niko Partners forecasts Asia & MENA player spending to reach $92.8B in 2026.\n\nRead GTPlayer Edition #175:\nhttps://www.gtplayer.net/edition-175-en/\n\n#GameIndustry #Blizzard #SteamNextFest #NintendoSwitch2 #GTPlayer",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "장연준님에게 1촌 신청",
+            "최민기님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
         "error": null
-      }
+      },
+      "updated_at": "2026-12-02T06:13:31.976387"
     },
     "youtube_community": {
       "results": {
         "posted": false,
         "text": "🔥 블리자드가 스타크래프트·히오스 등 구작 전담 조직을 신설한 가운데, 밸브의 스팀 넥스트 페스트 취소에 대한 업계 반발이 확산되고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 밸브 '2월 스팀 넥스트 페스트' 취소에 업계 반발…식스원 인디, 'AI 제외' 대체 쇼케이스 편성\n- 블리자드, 홀리 롱데일 총괄 아래 구작 전담 조직 신설\n- 닌텐도 『별의 커비 월드 비욘드』, 2027년 3월 4일 스위치 2 출시 확정\n- 넥슨 『템빨: 오버기어드』·『아주르 프로밀리아』, 첫 주말 양대 마켓 1위 석권\n- 내일(3일) 출시작: 워해머 40,000: 던 오브 워 IV, 레이맨 레전드 리톨드, 드래곤 퀘스트 몬스터즈 4\n\n🎮 전체 출시 캘린더, Dr. K 인사이트, 오늘의 OST는 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-175/",
-        "error": null
-      }
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-02T06:13:39.406386"
     }
   }
 }
