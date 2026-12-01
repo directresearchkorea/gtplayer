@@ -1,0 +1,413 @@
+{
+  "num": "175",
+  "date": "2026-12-02",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-02",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_175.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Inside a vast digital game archive and showcase hall, an enormous glowing vault of classic legendary strategy and fantasy game relics—armored space knights, golden stars, and retro monoliths—opens its gates with radiant warm amber light, while outside a fractured neon digital gate flickers amidst swirling storm clouds and countless floating blank cartridges. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "inZOI: 스타를 향해 (inZOI: Spotlight)",
+          "dev": "inZOI 스튜디오 / 크래프톤",
+          "date": "12월 2일(수)",
+          "platforms": [
+            "PC",
+            "Mac"
+          ],
+          "color": "#10b981",
+          "note": "아이돌 연습생이나 배우로 데뷔해 콘서트 무대와 영화 촬영을 즐길 수 있는 『inZOI』의 신규 연예계 대형 확장 DLC '스타를 향해'가 12월 2일 스팀으로 출시됩니다.",
+          "country": "KR",
+          "article_url": "https://store.steampowered.com/app/5566040/inZOI_Spotlight/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "블라인드 디센트 (Blind Descent)",
+          "dev": "Pokuch / META Publishing",
+          "date": "12월 2일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "최대 4인이 화성 지하의 기이한 생태계 속에서 기지를 건설하고 신체 변이와 도구를 활용해 사라진 개척단을 수색하는 오픈월드 생존 게임이 12월 2일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/1209970/Blind_Descent/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "워해머 40,000: 던 오브 워 IV (Warhammer 40,000: Dawn of War IV)",
+          "dev": "KING Art / 딥 실버",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "아뎁투스 메카니쿠스 등 4개 진영과 70개 이상의 캠페인 임무, 라스트 스탠드 모드를 앞세워 RTS 시리즈의 근본으로 회귀한 정통 후속작이 12월 3일 스팀으로 정식 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "레이맨 레전드 리톨드 (Rayman Legends Retold)",
+          "dev": "유비소프트",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "새로운 비주얼과 재구성된 스토리, 신규 뮤지컬 스테이지를 담아 최대 4인 협동을 지원하는 플랫포머 리메이크 신작이 12월 3일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "드래곤 퀘스트 몬스터즈 4: 메마른 나라의 비앙카와 플로라",
+          "dev": "스퀘어 에닉스 / 토세",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "비앙카와 플로라 두 소녀가 '몬스터 마스터'가 되어 드래곤 퀘스트 시리즈의 다양한 몬스터를 동료로 육성하고 배합하는 정식 RPG 신작이 12월 3일 스팀으로 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "PUBG 글로벌 챔피언십 (PGC 2026)",
+          "note": "크래프톤 주최로 전 세계 32개 프로팀이 기본 총상금 150만 달러(우승 50만 달러)를 놓고 격돌하는 배틀그라운드 최상위 국제 e스포츠 대회",
+          "venue": "중국 상하이",
+          "date": "2026-12-01~2026-12-06",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324010"
+        },
+        {
+          "name": "AGF 2026 (Anime X Game Festival)",
+          "note": "넥슨 『아주르 프로밀리아』 '플리스 성방' 테마 부스와 코스프레 쇼·미니게임 등 주요 게임·서브컬처 브랜드가 참여하는 국내 대표 페스티벌",
+          "venue": "한국 일산 킨텍스",
+          "date": "2026-12-04~2026-12-06",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-2",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323990"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "밸브 '2월 스팀 넥스트 페스트' 취소에 업계 반발 확산…\"원인은 방치한 채 모두의 발목을 잘랐다\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-01",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "블리자드, 홀리 롱데일 총괄 아래 '구작 전담 조직' 신설…스타크래프트·히오스 등 명작 IP 재가동",
+          "source": "PC Gamer",
+          "time": "2026-12-01",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "데브시스터즈, 신작 프로젝트 『블러드문』 개발 전면 정리…이끌던 김이환 PD 5년 만에 퇴사",
+          "source": "인벤",
+          "time": "2026-12-01",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324028"
+        },
+        {
+          "category": "release",
+          "tag": "출시",
+          "title": "넥슨 동시 출격 『템빨: 오버기어드』·『아주르 프로밀리아』, 첫 주말 나란히 양대 마켓 1위 석권",
+          "source": "인벤",
+          "time": "2026-12-01",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324019"
+        },
+        {
+          "category": "release",
+          "tag": "출시",
+          "title": "닌텐도 『별의 커비 월드 비욘드』, 2027년 3월 4일 닌텐도 스위치 2 출시 확정…신규 트레일러 공개",
+          "source": "4Gamer",
+          "time": "2026-12-01",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/041/G104104/20261201067/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "'INDIE Live Expo 2026.12.1' 150여 종 인디 공개…대상은 전략 게임 『티타늄 코트』 수상",
+          "source": "4Gamer",
+          "time": "2026-12-01",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/040/G104085/20261201001/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "니코 파트너스 \"2026년 아시아·MENA 게임 지출 4.5% 성장한 928억 달러 전망…유료 유저 3.45억 명\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-01",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "스팀 홍보의 위기와 블리자드 구작 부활: '신작 도박' 대신 '검증된 뿌리'로 회귀하는 시장",
+      "intro": "밸브의 2027년 2월 스팀 넥스트 페스트 취소 후폭풍이 거세지자 인디 진영이 '생성형 AI 콘텐츠 제외' 대체 쇼케이스를 띄운 날, 블리자드는 스타크래프트와 히오스 등 구작 IP 전담 조직을 신설했습니다. 유통 혼잡이 극심해질수록 업계의 생존 해법은 '신뢰할 수 있는 큐레이션과 검증된 IP'로 모이고 있습니다.",
+      "points": "밸브가 2027년 2월 스팀 넥스트 페스트를 취소한 여진이 하루 만에 업계 전반의 반발로 번졌습니다. 스팀에 쏟아지는 저품질 양산작을 걸러내지 못한 채 정작 정상적인 인디·중견 개발사들의 핵심 홍보 통로를 닫아버렸다는 비판이 쏟아지자, 식스원 인디(Six One Indie)는 즉각 같은 시기인 2월 22일~3월 1일에 '유저 대면 생성형 AI 콘텐츠를 배제한' 대체 스팀 쇼케이스(Demo Days)를 열겠다고 선언했습니다. 플랫폼이 품질 필터링 역할을 못 할 때, 결국 큐레이션과 '비(非)AI 정통성' 자체가 새로운 유통 경쟁력이 되고 있음을 보여줍니다.\n\n동시에 제작 현장에서는 불확실한 신규 프로젝트보다 이미 검증된 프랜차이즈의 가치를 재점화하는 흐름이 뚜렷합니다. 블리자드는 『월드 오브 워크래프트: 포에버』의 기록적인 복귀 성과에 힘입어 홀리 롱데일 총괄 아래 『워크래프트』·『스타크래프트』·『디아블로』 초기작과 『히어로즈 오브 더 스톰』까지 아우르는 구작 전담 및 전략 사업 조직을 신설했습니다. 닌텐도가 『별의 커비 월드 비욘드』의 스위치 2 출시일을 확정하고, 넥슨이 웹소설 IP 『템빨: 오버기어드』와 서브컬처 신작 『아주르 프로밀리아』로 첫 주말 마켓 1위를 석권한 반면, 데브시스터즈가 신규 프로젝트 『블러드문』을 전격 정리하고 퀀틱 드림이 구조조정에 들어간 것은 시장의 냉혹한 선별 기준을 드러냅니다.\n\n**니코 파트너스가 2026년 아시아·MENA 게임 지출이 928억 달러로 성장하고 2030년 1,050억 달러를 돌파할 것이라 전망했듯 시장 파이는 여전히 커지고 있지만, 그 과실은 아무에게나 돌아가지 않습니다.** 스팀의 검수 병목으로 신작 노출 비용이 치솟은 지금, 게임사는 '검증된 팬덤 기반 IP의 재해석'과 '엄선된 큐레이션 접점 확보'라는 두 축을 동시에 잡아야 살아남을 수 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": true,
+      "title": "Wings of Vengeance (Dark Angels Theme) - From Warhammer 40,000: Dawn of War IV",
+      "channel": "Doyle W. Donehoo - Topic",
+      "videoId": "JAw8pEym4yc",
+      "url": "https://www.youtube.com/watch?v=JAw8pEym4yc",
+      "thumbnail": "https://i.ytimg.com/vi/JAw8pEym4yc/hqdefault.jpg",
+      "comment": "내일(3일) 정식 출시되는 『워해머 40,000: 던 오브 워 IV』의 공식 테마곡! 시리즈 작곡가 도일 W. 도네후가 빚어낸 웅장한 고딕 합창과 전투의 서막으로 수요일 퇴근길을 힘차게 마무리해 보세요. ⚔️🎶",
+      "search_query": "Warhammer 40000 Dawn of War IV Official Soundtrack",
+      "ai_game_name": "워해머 40,000: 던 오브 워 IV (Warhammer 40,000: Dawn of War IV)",
+      "ai_reason": "12월 3일 스팀 정식 출시를 앞둔 기대작 RTS의 공식 작곡가 테마 트랙"
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "inZOI: Spotlight",
+        "releases.0.note": "A major entertainment-career expansion DLC for inZOI, letting players debut as idol trainees or actors filming movies and staging concerts, launches on Steam on December 2.",
+        "releases.0.dev": "inZOI Studio / Krafton",
+        "releases.1.game": "Blind Descent",
+        "releases.1.note": "A 1-to-4 player open-world survival game set deep beneath Mars where players craft gear, adapt through mutations, and search for a lost expedition launches on Steam on December 2.",
+        "releases.1.dev": "Pokuch / META Publishing",
+        "releases.2.game": "Warhammer 40,000: Dawn of War IV",
+        "releases.2.note": "Returning to the classic RTS roots with four factions including the Adeptus Mechanicus, 70+ campaign missions, and Last Stand mode, Dawn of War IV launches on Steam on December 3.",
+        "releases.2.dev": "KING Art / Deep Silver",
+        "releases.3.game": "Rayman Legends Retold",
+        "releases.3.note": "A bold reimagining of the beloved platformer with refreshed visuals, a reworked story, new musical stages, and up to 4-player co-op launches on Steam on December 3.",
+        "releases.3.dev": "Ubisoft",
+        "releases.4.game": "DRAGON QUEST MONSTERS: The Withered World",
+        "releases.4.note": "A new Dragon Quest Monsters RPG following Bianca and Flora as Monster Masters befriending, raising, and synthesizing iconic series monsters launches on Steam on December 3.",
+        "releases.4.dev": "Square Enix / TOSE",
+        "events.0.name": "PUBG Global Championship (PGC) 2026",
+        "events.0.note": "Krafton's premier global PUBG esports tournament featuring 32 pro teams competing for a $1.5M base prize pool ($500K for first place)",
+        "events.0.venue": "Shanghai, China",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "Korea's flagship anime and game festival featuring Nexon's Azur Promilia booth, cosplay shows, and major subculture studio stages",
+        "events.1.venue": "KINTEX, Ilsan, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Industry Reacts Sharply to Valve Cancelling February Steam Next Fest: 'Cutting Off Everyone Else's Legs'",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-01",
+        "items.1.title": "Blizzard Forms Dedicated Legacy Games Team Under Holly Longdale for StarCraft, Warcraft, Diablo, and Heroes of the Storm",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-01",
+        "items.2.title": "Devsisters Cancels Project 'Blood Moon' as Director Kim Yi-hwan Departs After Five Years",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-01",
+        "items.3.title": "Nexon's Simultaneous Releases 'Overgeared' and 'Azur Promilia' Top Korean App Store Charts Over Launch Weekend",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-01",
+        "items.4.title": "Nintendo Confirms Kirby and the World Beyond Launch Date for Switch 2 on March 4, 2027 With New Trailer",
+        "items.4.source": "4Gamer",
+        "items.4.time": "2026-12-01",
+        "items.5.title": "INDIE Live Expo 2026.12.1 Showcases Over 150 Indie Games; Strategy Roguelite 'Titanium Court' Wins Grand Award",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-01",
+        "items.6.title": "Niko Partners Forecasts Asia & MENA Player Spending to Grow 4.5% to $92.8B in 2026 Across 345M Paying Players",
+        "items.6.source": "GamesIndustry.biz",
+        "items.6.time": "2026-12-01"
+      },
+      "drk": {
+        "title": "Steam's Discovery Crisis vs. Blizzard's Legacy Revival: Returning to Proven Roots Over Risky Bets",
+        "intro": "As industry backlash mounted over Valve cancelling February 2027's Steam Next Fest—prompting Six One Indie to launch a generative-AI-free alternative—Blizzard created a dedicated team for StarCraft, Heroes of the Storm, and its classic franchises. Amid severe storefront congestion, survival is converging around trusted curation and proven IP.",
+        "points": "Backlash against Valve's cancellation of February 2027's Steam Next Fest quickly turned into a broader indictment of storefront curation. Developers criticized Valve for shutting down a vital indie showcase rather than tackling the flood of low-effort submissions head-on; in response, Six One Indie immediately scheduled an alternative 'Demo Days' showcase on Steam from February 22 to March 1 that explicitly excludes games with generative-AI player-facing assets. When major platforms fail to filter quality, trusted curation and verifiable human craft become competitive moats in themselves.\n\nInside major publishers, capital is likewise pivoting from unproven gambles back toward established franchises. Buoyed by World of Warcraft: Forever's record launch engagement, Blizzard moved veteran producer Holly Longdale to lead a new Franchise Development & Strategic Ventures unit dedicated to early Warcraft, StarCraft, Diablo titles, and Heroes of the Storm. Elsewhere, Nintendo locked in Kirby and the World Beyond for March 2027 on Switch 2 and Nexon swept top Korean mobile charts with Overgeared and Azur Promilia—while Devsisters shelved its unannounced Blood Moon project and Quantic Dream's restructuring hit Star Wars Eclipse staff.\n\n**Niko Partners projects Asia and MENA player spending will climb 4.5% to $92.8 billion in 2026 and top $105 billion by 2030, proving demand is still expanding—but distribution rewards are increasingly concentrated.** With Steam's review bottleneck raising discovery costs across the board, studios must pair disciplined, trusted IP stewardship with curated, high-signal player touchpoints to stand out."
+      },
+      "soundtrack": {
+        "title": "Wings of Vengeance (Dark Angels Theme) - From Warhammer 40,000: Dawn of War IV",
+        "comment": "Ahead of Warhammer 40,000: Dawn of War IV's Steam launch tomorrow (Dec 3), power through your Wednesday evening commute with series composer Doyle W. Donehoo's sweeping gothic choral battle theme! ⚔️🎶"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "inZOI: Spotlight（スターへの道）",
+        "releases.0.note": "アイドル練習生や俳優としてデビューし、コンサートや映画撮影など芸能界ライフを体験できる『inZOI』の大型拡張DLCが12月2日にSteamで配信されます。",
+        "releases.0.dev": "inZOI Studio / KRAFTON",
+        "releases.1.game": "Blind Descent",
+        "releases.1.note": "最大4人協力で火星の地下生態系を探索し、クラフトや身体的変異を駆使して行方不明の開拓団を探すオープンワールドサバイバルゲームが12月2日にSteamで発売されます。",
+        "releases.1.dev": "Pokuch / META Publishing",
+        "releases.2.game": "Warhammer 40,000: Dawn of War IV",
+        "releases.2.note": "アデプトゥス・メカニカスを含む4つの陣営と70以上のキャンペーン任務を収録し、RTSシリーズの原点へ回帰した正統続編が12月3日にSteamで発売されます。",
+        "releases.2.dev": "KING Art / Deep Silver",
+        "releases.3.game": "Rayman Legends Retold",
+        "releases.3.note": "刷新されたビジュアルと再構築されたストーリー、新ミュージカルステージを収録し、最大4人の協力プレイに対応したアクションリメイクが12月3日にSteamで発売されます。",
+        "releases.3.dev": "Ubisoft",
+        "releases.4.game": "ドラゴンクエストモンスターズ4 枯れた大地とビアンカ・フローラ",
+        "releases.4.note": "ビアンカとフローラの2人がモンスターマスターとなり、おなじみのモンスターを仲間にして育成・配合する『ドラゴンクエストモンスターズ』最新作が12月3日にSteamで発売されます。",
+        "releases.4.dev": "スクウェア・エニックス / トーセ",
+        "events.0.name": "PUBG Global Championship (PGC) 2026",
+        "events.0.note": "KRAFTON主催で世界32のプロチームが基本賞金総額150万ドル（優勝50万ドル）を懸けて激突する『PUBG』最高峰の国際大会",
+        "events.0.venue": "中国・上海",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "ネクソン『アズールプロミリア』ブースやコスプレショーなど、韓国国内外のゲーム・サブカルチャーブランドが集結する大型フェスティバル",
+        "events.1.venue": "韓国・一山 KINTEX"
+      },
+      "briefing": {
+        "items.0.title": "Valve「2月Steam Nextフェス」中止に業界から反発拡大…「根本原因を放置したまま全員の足を引っ張った」",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-01",
+        "items.1.title": "Blizzard、ホリー・ロングデール氏統括でクラシックタイトル専任組織を新設…StarCraftやHOTSなど名作IPを再始動へ",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-01",
+        "items.2.title": "Devsisters、新作プロジェクト『Blood Moon』の開発を終了…率いたキム・イファンPDも5年ぶりに退社",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-01",
+        "items.3.title": "ネクソン同日リリースの新作『テムパル：オーバーギアード』『アズールプロミリア』、初週末に韓国アプリストア首位を獲得",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-01",
+        "items.4.title": "任天堂『星のカービィ ワールドビヨンド』、2027年3月4日にNintendo Switch 2で発売決定…最新トレイラー公開",
+        "items.4.source": "4Gamer",
+        "items.4.time": "2026-12-01",
+        "items.5.title": "「INDIE Live Expo 2026.12.1」150作品以上のインディー情報を発表…大賞は『Titanium Court』が受賞",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-01",
+        "items.6.title": "Niko Partners「2026年のアジア・MENAゲーム市場支出は4.5%増の928億ドルへ…課金ユーザー数は3億4,500万人」",
+        "items.6.source": "GamesIndustry.biz",
+        "items.6.time": "2026-12-01"
+      },
+      "drk": {
+        "title": "Steamの露出危機とBlizzardの名作再始動：「新作の賭け」から「確かな原点」へ回帰する市場",
+        "intro": "Valveによる2027年2月のSteam Nextフェス中止に反発が広がり、Six One Indieが「生成AIコンテンツ除外」の代替イベントを打ち出した日、BlizzardはStarCraftやHOTSなど過去の名作を扱う専任組織を設立しました。ストアの過密化が深刻化するなか、業界の生存戦略は「信頼できるキュレーションと実績あるIP」へ収斂しています。",
+        "points": "Valveによる2027年2月のSteam Nextフェス開催中止は、一夜にして業界全体の強い批判を呼び起こしました。低品質作品の流入という根本問題に手を打たず、健全なインディーや中堅スタジオの重要な告知機会を奪ったという反発が広がるなか、Six One Indieは即座に同時期（2月22日〜3月1日）に「プレイヤー向け生成AIアセットを含む作品を除外した」代替ショーケース（Demo Days）をSteam上で開催すると発表しました。巨大プラットフォームが品質の選別機能を失いつつある今、信頼できるキュレーションと人間による創作の証明そのものが新たな競争優位となっています。\n\n開発現場でも、不確実な完全新規プロジェクトへの賭けを抑え、すでにファン基盤を持つIPの価値を掘り起こす動きが鮮明です。Blizzardは『World of Warcraft: Forever』の記録的な復帰成果を受け、ホリー・ロングデール氏の統括のもとで『Warcraft』『StarCraft』『Diablo』初期作および『Heroes of the Storm』を対象とする専任・戦略事業部門を新設しました。また任天堂が『星のカービィ ワールドビヨンド』のSwitch 2発売日を確定させ、ネクソンが人気ウェブ小説IP『テムパル：オーバーギアード』と『アズールプロミリア』で週末の韓国ストア首位を席巻した一方、Devsistersが新規開発『Blood Moon』を打ち切り、Quantic Dreamのリストラが『Star Wars Eclipse』開発陣にも及ぶなど、市場の選別はいっそう厳格になっています。\n\n**Niko Partnersが2026年のアジア・MENA地域のゲーム支出を前年比4.5%増の928億ドル（2030年には1,050億ドル超）と予測するように市場自体は拡大していますが、その恩恵は均等に分配されません。** Steamの審査遅延で露出コストが高騰する現在、スタジオには「確立されたIP・ファン基盤の確かな運用」と「選別された高品質な接点の確保」という両輪が求められています。"
+      },
+      "soundtrack": {
+        "title": "Wings of Vengeance (Dark Angels Theme) - From Warhammer 40,000: Dawn of War IV",
+        "comment": "明日（12月3日）Steamで正式発売を迎える『Warhammer 40,000: Dawn of War IV』の公式テーマ曲！シリーズおなじみの作曲家ドイル・W・ドネフーが紡ぐ荘厳なゴシック・コーラスとともに、水曜日の帰宅時間を力強く締めくくりましょう。⚔️🎶"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "블리자드 구작 전담 조직 신설 & 스팀 페스트 취소 후폭풍 ⚡",
+    "en": "Blizzard Forms Legacy Games Unit & Backlash Over Steam Next Fest ⚡",
+    "ja": "Blizzardがクラシック専任組織を新設＆Steamフェス中止に反発拡大 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "블리자드가 스타·히오스 등 구작 전담 조직을 신설했고, 밸브 스팀 페스트 취소에 업계 반발이 커지고 있어요! 🎮⚡\nhttps://www.gtplayer.net/edition-175/\n#블리자드 #별의커비 #던오브워4 #GTPlayer",
+          "error": null
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 2일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 밸브 스팀 넥스트 페스트 취소 후폭풍 · 블리자드 구작 전담 조직 신설 · 별의 커비 월드 비욘드 스위치 2 출시일 확정\n📅 [출시] inZOI: 스타를 향해 · 블라인드 디센트 · 워해머 40,000: 던 오브 워 IV · 레이맨 레전드 리톨드 · 드래곤 퀘스트 몬스터즈 4\n✍️ [인사이트] 스팀 홍보의 위기와 블리자드 구작 부활: '신작 도박' 대신 '검증된 뿌리'로 회귀하는 시장\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #블리자드 #스타크래프트 #히어로즈오브더스톰 #별의커비 #닌텐도스위치2 #던오브워4 #워해머40000 #레이맨레전드 #드래곤퀘스트몬스터즈 #inZOI #크래프톤 #아주르프로밀리아 #스팀넥스트페스트 #게임산업 #GTPlayer",
+          "posted": false,
+          "error": null
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "Blizzard Forms Legacy Games Unit & Industry Reacts to Steam Next Fest Cancellation ⚡\n\nAs developer backlash grows over Valve cancelling February 2027's Steam Next Fest—prompting Six One Indie to launch an AI-free showcase alternative—Blizzard is creating a dedicated team under Holly Longdale for classic Warcraft, StarCraft, Diablo, and Heroes of the Storm. Meanwhile, Nintendo sets Kirby and the World Beyond for March 4, 2027 on Switch 2, and Niko Partners forecasts Asia & MENA player spending to reach $92.8B in 2026.\n\nRead GTPlayer Edition #175:\nhttps://www.gtplayer.net/edition-175-en/\n\n#GameIndustry #Blizzard #SteamNextFest #NintendoSwitch2 #GTPlayer",
+        "error": null
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 블리자드가 스타크래프트·히오스 등 구작 전담 조직을 신설한 가운데, 밸브의 스팀 넥스트 페스트 취소에 대한 업계 반발이 확산되고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 밸브 '2월 스팀 넥스트 페스트' 취소에 업계 반발…식스원 인디, 'AI 제외' 대체 쇼케이스 편성\n- 블리자드, 홀리 롱데일 총괄 아래 구작 전담 조직 신설\n- 닌텐도 『별의 커비 월드 비욘드』, 2027년 3월 4일 스위치 2 출시 확정\n- 넥슨 『템빨: 오버기어드』·『아주르 프로밀리아』, 첫 주말 양대 마켓 1위 석권\n- 내일(3일) 출시작: 워해머 40,000: 던 오브 워 IV, 레이맨 레전드 리톨드, 드래곤 퀘스트 몬스터즈 4\n\n🎮 전체 출시 캘린더, Dr. K 인사이트, 오늘의 OST는 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-175/",
+        "error": null
+      }
+    }
+  }
+}
