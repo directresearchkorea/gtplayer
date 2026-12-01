@@ -1,0 +1,395 @@
+{
+  "num": "174",
+  "date": "2026-12-01",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "21:50",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_174.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: A dramatic split-composition inside a colossal futuristic digital marketplace—on the left, a towering luminous AI supercomputing data center with glowing cyan neural grids powers streams of holographic 3D game assets; on the right, a grand neon-lit game showcase gate temporarily dims amidst an overwhelming storm of floating game cartridges, while a golden vinyl record and classic silhouette rise above the horizon. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "일랜시아 모바일",
+          "dev": "게임듀오 / 넥슨",
+          "date": "12월 1일(화)",
+          "platforms": [
+            "PC",
+            "모바일"
+          ],
+          "color": "#10b981",
+          "note": "1999년 넥슨 클래식 MMORPG 『일랜시아』를 외부 개발사에 개방한 '넥슨 리플레이' 프로젝트 첫 작품으로, 생활형 콘텐츠와 스킬제 성장을 담아 12월 1일 정식 출시됐습니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324017",
+          "source_name": "인벤"
+        },
+        {
+          "category": "release",
+          "game": "시노비 NEXUS -섬란 카구라-",
+          "dev": "HONEY∞PARADE GAMES",
+          "date": "12월 1일(화)",
+          "platforms": [
+            "모바일"
+          ],
+          "color": "#10b981",
+          "note": "『섬란 카구라』 IP 기반 신규 모바일 타이틀이 12월 1일 일본 정식 서비스를 개시하며, 15명의 시노비가 등장하는 출시 기념 이벤트를 진행합니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/029/G102957/20261201040/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "update",
+          "game": "바로트라우마: 홈 & 하버 확장팩",
+          "dev": "FakeFish / Daedalic",
+          "date": "12월 2일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "심해 잠수함 협동 생존 시뮬레이션 『바로트라우마(Barotrauma)』의 신규 대형 확장팩 'Home & Harbor'가 12월 2일 스팀으로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3714450/Barotrauma_Home_Harbor_Expansion/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "브라운더스트2 - 오퍼레이션 크리스마스",
+          "dev": "겜프스엔 / 네오위즈",
+          "date": "12월 3일(목)",
+          "platforms": [
+            "PC",
+            "모바일"
+          ],
+          "color": "#10b981",
+          "note": "출시 3.5주년을 맞아 겨울 이벤트팩 '오퍼레이션 크리스마스'와 신규 캐릭터팩 13 '펄스 리버티', 영지 토벌 등 대규모 콘텐츠가 12월 3일 업데이트됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324007",
+          "source_name": "인벤"
+        },
+        {
+          "category": "release",
+          "game": "쁘띠플래닛 (Petit Planet)",
+          "dev": "호요버스",
+          "date": "12월 4일(금)",
+          "platforms": [
+            "PC",
+            "모바일"
+          ],
+          "color": "#10b981",
+          "note": "『원신』·『붕괴: 스타레일』의 호요버스가 선보이는 라이프 시뮬레이션 신작으로, 귀여운 동물 이웃들과 교류하며 나만의 작은 행성을 가꾸는 작품이 12월 4일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1784562",
+          "source_name": "게임메카"
+        }
+      ],
+      "events": [
+        {
+          "name": "PUBG 글로벌 챔피언십 (PGC 2026)",
+          "note": "크래프톤 주최로 전 세계 32개 프로팀이 기본 총상금 150만 달러(우승 50만 달러)를 놓고 격돌하는 배틀그라운드 최상위 국제 대회",
+          "venue": "중국 상하이",
+          "date": "2026-12-01 개막",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324010"
+        },
+        {
+          "name": "AGF 2026 (Anime X Game Festival)",
+          "note": "넥슨 『아주르 프로밀리아』 부스와 일본무역진흥기구(JETRO) 일본 인디게임 40종 전시관 등 국내외 게임·서브컬처 브랜드가 참가하는 대형 페스티벌",
+          "venue": "한국 일산 킨텍스",
+          "date": "2026-12-04~2026-12-06",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-3",
+          "website": "https://www.gamemeca.com/view.php?gid=1784522"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "밸브, 게임 등록 폭증·검수 지연 여파로 '2027년 2월 스팀 넥스트 페스트' 전격 취소",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-01",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "크래프톤, GPU 확보·AI 데이터센터 법인 '크래프톤그리드' 출자에 총 5,270억 원 투자",
+          "source": "인벤",
+          "time": "2026-12-01",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324027"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "넥슨게임즈 \"디나미스 원의 『블루 아카이브』 사보타주 증거 확보\"…강경 대응 예고",
+          "source": "인벤",
+          "time": "2026-12-01",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324023"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『GTA 6』 사운드트랙, 비디오 게임 음반 사상 최초로 미국 '빌보드 200' 1위 등극",
+          "source": "GamesIndustry.biz",
+          "time": "2026-11-30",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『스펙 옵스: 더 라인』 개발사 독일 야거(Yager), 독일 당국에 파산 절차 신청",
+          "source": "GamesIndustry.biz",
+          "time": "2026-11-30",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy"
+        },
+        {
+          "category": "release",
+          "tag": "출시",
+          "title": "레벨파이브, 시리즈 최초 일본 무대 신작 『레이튼 교수와 츠쿠요미의 카구야 공주』 깜짝 발표",
+          "source": "4Gamer",
+          "time": "2026-12-01",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/062/G106270/20261201038/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "캡콤 『엑조프라이멀』, 2027년 9월 30일 서비스 종료 발표…내년 3월 31일 판매 중단",
+          "source": "電撃オンライン",
+          "time": "2026-12-01",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/95717"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "AI에 5,270억을 붓는 게임사와 AI 범람에 행사를 접은 스팀: '공급 폭증' 시대의 양극화",
+      "intro": "크래프톤이 GPU와 AI 데이터센터에 5,270억 원을 베팅하고 텐센트가 3D 에셋 생성 AI 모델을 내놓은 날, 밸브는 쏟아지는 신작 검수 병목 끝에 2027년 2월 스팀 넥스트 페스트를 취소했습니다. AI가 개발 장벽을 허문 자리에 유통 병목과 시장 양극화가 동시에 덮치고 있습니다.",
+      "points": "오늘 게임 업계의 두 축은 극명한 대비를 이뤘습니다. 공급 측에서는 자본과 기술 투자가 최고조에 달했습니다. 크래프톤은 GPU 설비 확보(2,770억 원)와 AI 데이터센터 전담 신설법인 '크래프톤그리드' 출자(2,500억 원)에 총 5,270억 원—연결 자산총액의 5.59%에 달하는 거액을 투입하기로 공시했습니다. 같은 날 텐센트는 고폴리곤·PBR 텍스처 제작을 지원하는 3D AI 모델 'Hy3D 3.6'을 출시했고, 원스토어 역시 AI 코딩 도구에서 출시까지 연동하는 MCP 플러그인을 공개하며 제작 자동화 속도를 끌어올렸습니다.\n\n하지만 플랫폼과 시장의 수용 한계는 이미 임계점에 다다랐습니다. 밸브는 스팀에 등록되는 게임과 관련 콘텐츠의 급증으로 심사·온보딩 지연이 심각해지자, 결국 2027년 2월 스팀 넥스트 페스트를 취소하고 6월 이전까지 검수 인프라를 정비하기로 결정했습니다. AI 저품질 양산작(AI 슬롭) 범람이 결국 인디·중소 개발사의 핵심 등용문마저 마비시킨 셈입니다. 반면 시장 최상단에서는 『GTA 6』가 출시 첫 주 미국 PS5 및 글로벌 Xbox 전체 플레이 시간의 40% 이상을 흡수하고 사운드트랙으로 게임 음반 사상 첫 빌보드 200 1위에 오른 가운데, 독일 중견 스튜디오 야거(Yager)는 파산을 신청하고 캡콤 『엑조프라이멀』은 서비스 종료 수순을 밟으며 중간 지대의 입지가 더욱 좁아졌습니다.\n\n**생성형 AI로 '게임을 만드는 비용'이 낮아질수록, 오히려 '유저에게 발견되고 신뢰받는 비용'은 기하급수적으로 치솟고 있습니다.** 이제 스튜디오의 경쟁력은 얼마나 빠르게 콘텐츠를 찍어내느냐가 아니라, 포화된 플랫폼 검수와 메가 IP 독점 속에서 확실한 팬덤과 대체 불가능한 IP 정체성을 구축할 수 있느냐에서 갈리게 됩니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Elancia Mobile",
+        "releases.0.note": "The debut title from Nexon's 'Nexon Replay' classic IP initiative, bringing the 1999 life-oriented skill-based MMORPG Elancia to mobile and PC on December 1.",
+        "releases.0.dev": "GameDuo / Nexon",
+        "releases.1.game": "Shinobi NEXUS -Senran Kagura-",
+        "releases.1.note": "A new mobile entry in the Senran Kagura franchise officially launches in Japan on December 1 with launch events featuring 15 shinobi characters.",
+        "releases.1.dev": "HONEY∞PARADE GAMES",
+        "releases.2.game": "Barotrauma - Home & Harbor Expansion",
+        "releases.2.note": "A major expansion for the co-op submarine survival simulator Barotrauma launches on Steam on December 2.",
+        "releases.2.dev": "FakeFish / Daedalic Entertainment",
+        "releases.3.game": "BrownDust 2 - Operation Christmas",
+        "releases.3.note": "Celebrating its 3.5th anniversary, BrownDust 2 rolls out its winter event pack 'Operation Christmas', Character Pack 13 'Pulse Liberty', and new territory raid content on December 3.",
+        "releases.3.dev": "GAMFS N / NEOWIZ",
+        "releases.4.game": "Petit Planet",
+        "releases.4.note": "HoYoverse's cozy life simulation game where players bond with animal neighbors and cultivate their own miniature planet launches on PC and mobile on December 4.",
+        "releases.4.dev": "HoYoverse",
+        "events.0.name": "PUBG Global Championship (PGC) 2026",
+        "events.0.note": "Krafton's flagship global PUBG esports tournament featuring 32 pro teams competing for a $1.5M base prize pool ($500K for first place)",
+        "events.0.venue": "Shanghai, China",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "Korea's major anime and game festival featuring Nexon's Azur Promilia booth and a JETRO Japan Pavilion showcasing 40 Japanese indie titles",
+        "events.1.venue": "KINTEX, Ilsan, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Valve Cancels February 2027 Steam Next Fest Amid Surge in Game Submissions and Review Bottlenecks",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-01",
+        "items.1.title": "Krafton Commits 527B KRW to GPUs and New AI Data Center Subsidiary 'KRAFTON GRID'",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-01",
+        "items.2.title": "Nexon Games Claims Evidence of Blue Archive Sabotage by Dynamis One, Vows Strict Legal Action",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-01",
+        "items.3.title": "Grand Theft Auto 6 Soundtrack Becomes First Video Game Album to Top the Billboard 200",
+        "items.3.source": "GamesIndustry.biz",
+        "items.3.time": "2026-11-30",
+        "items.4.title": "Spec Ops: The Line Developer Yager Files for Preliminary Insolvency in Germany",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-11-30",
+        "items.5.title": "Level-5 Surprise-Announces First Japan-Set Professor Layton Title Featuring a Kaguya-hime Motif",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-01",
+        "items.6.title": "Capcom's Exoprimal to Shut Down on September 30, 2027 Following March 31 Sales Delisting",
+        "items.6.source": "Dengeki Online",
+        "items.6.time": "2026-12-01"
+      },
+      "drk": {
+        "title": "527B KRW into AI Infrastructure vs. Steam Canceling Next Fest: Polarization in the Age of Supply Overload",
+        "intro": "On the same day Krafton committed 527B KRW to GPUs and an AI data center while Tencent released its Hy3D 3.6 asset model, Valve canceled February 2027's Steam Next Fest under the weight of surging submissions. Lower production barriers are colliding head-on with distribution bottlenecks.",
+        "points": "Today's headlines expose a striking split across the games industry. On the production side, AI infrastructure spending is accelerating at full speed: Krafton disclosed a combined 527 billion KRW investment—5.59% of its total consolidated assets—covering 277B KRW in GPU hardware and 250B KRW to establish AI data center subsidiary KRAFTON GRID. Meanwhile, Tencent launched Hy3D 3.6 for high-poly 3D game assets and PBR textures, and Korea's One Store rolled out an MCP plugin connecting AI coding tools directly to store publishing.\n\nYet storefront capacity has already hit a breaking point. Valve canceled February 2027's Steam Next Fest to overhaul its review and onboarding infrastructure after a substantial surge in game submissions—widely tied to AI-generated shovelware—created severe review backlogs, temporarily sidelining a vital discovery showcase for indie developers. At the top of the market, GTA 6 absorbed over 40% of all US PS5 and global Xbox Series playtime during launch week and became the first game soundtrack to hit #1 on the Billboard 200, while mid-tier studio Yager filed for insolvency and Capcom scheduled Exoprimal's shutdown—squeezing the middle market tighter than ever.\n\n**As generative AI drives the cost of making games toward zero, the cost of being discovered and trusted by players is rising exponentially.** Winning studios will no longer be defined by how fast they produce content, but by whether they can build unmistakable IP identity and loyal fandoms in a saturated storefront."
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "エランシア モバイル (Elancia Mobile)",
+        "releases.0.note": "1999年開始のネクソンの名作MMORPG『エランシア』を外部開発会社に開放する「ネクソン・リプレイ」プロジェクト第1弾として、12月1日にPC・モバイルで正式リリースされました。",
+        "releases.0.dev": "GameDuo / Nexon",
+        "releases.1.game": "シノビNEXUS -閃乱カグラ-",
+        "releases.1.note": "『閃乱カグラ』IPの新作スマートフォン向けタイトルが12月1日に正式サービスを開始し、全15人のシノビが登場するリリース記念イベントを開催中です。",
+        "releases.1.dev": "HONEY∞PARADE GAMES",
+        "releases.2.game": "Barotrauma - Home & Harbor Expansion",
+        "releases.2.note": "深海潜水艦協力サバイバルシミュレーション『Barotrauma』の大型拡張パック「Home & Harbor」が12月2日にSteamで配信されます。",
+        "releases.2.dev": "FakeFish / Daedalic Entertainment",
+        "releases.3.game": "ブラウンダスト2 - オペレーション・クリスマス",
+        "releases.3.note": "リリース3.5周年を記念し、冬イベントパック「オペレーション・クリスマス」や新キャラパック13「パルス・リバティ」、領地討伐などの大型アップデートが12月3日に実装されます。",
+        "releases.3.dev": "GAMFS N / NEOWIZ",
+        "releases.4.game": "プチプラネット (Petit Planet)",
+        "releases.4.note": "『原神』『崩壊：スターレイル』のHoYoverseが贈るライフシミュレーション新作。可愛い動物たちと交流しながら自分だけの小さな惑星を育てる本作が12月4日にPC・モバイルで登場します。",
+        "releases.4.dev": "HoYoverse",
+        "events.0.name": "PUBG Global Championship (PGC) 2026",
+        "events.0.note": "KRAFTON主催で世界32のプロチームが基本賞金総額150万ドル（優勝50万ドル）を懸けて激突する『PUBG』最高峰の国際大会",
+        "events.0.venue": "中国・上海",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "ネクソン『アズールプロミリア』ブースやJETRO（日本貿易振興機構）による日本インディーゲーム40作品展示など、日韓の主要ゲーム・サブカルチャーが集結する大型フェス",
+        "events.1.venue": "韓国・一山 KINTEX"
+      },
+      "briefing": {
+        "items.0.title": "Valve、登録作品の急増と審査遅延を受け2027年2月の「Steam Nextフェス」開催中止を発表",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-01",
+        "items.1.title": "KRAFTON、GPU調達とAIデータセンター新会社「KRAFTON GRID」設立に計5,270億ウォンを投資",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-01",
+        "items.2.title": "ネクソンゲームズ、「Dynamis Oneによる『ブルーアーカイブ』妨害工作の証拠を確保」と強硬対応を表明",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-01",
+        "items.3.title": "『GTA 6』サウンドトラック、ゲーム音楽アルバムとして史上初の米「ビルボード200」1位を獲得",
+        "items.3.source": "GamesIndustry.biz",
+        "items.3.time": "2026-11-30",
+        "items.4.title": "『Spec Ops: The Line』開発元のドイツYager Development、破産手続きを申請",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-11-30",
+        "items.5.title": "レベルファイブ、シリーズ初の日本が舞台となる新作『レイトン教授と月詠の輝夜姫』をサプライズ発表",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-01",
+        "items.6.title": "カプコン『エグゾプライマル』、2027年9月30日にサービス終了へ…来年3月31日で販売停止",
+        "items.6.source": "電撃オンライン",
+        "items.6.time": "2026-12-01"
+      },
+      "drk": {
+        "title": "AIに5,270億ウォンを投じるゲーム会社と、供給急増で開催中止を選んだSteam：市場二極化の現在地",
+        "intro": "KRAFTONがGPUとAIデータセンターに5,270億ウォンを投じ、Tencentが3Dアセット生成AI「Hy3D 3.6」を公開した日、Valveは審査ボトルネックの末に2027年2月のSteam Nextフェス中止を決めました。AIが制作の壁を下げた裏で、流通の目詰まりと市場の二極化が加速しています。",
+        "points": "本日の業界ニュースは、制作と流通の激しいねじれを浮き彫りにしました。供給側ではAIインフラへの巨額投資が止まりません。KRAFTONはGPU設備の確保（2,770億ウォン）とAIデータセンター運営を担う新会社「KRAFTON GRID」への出資（2,500億ウォン）を合わせ、連結総資産の5.59%に相当する5,270億ウォンの投資を公表しました。同じ日にTencentは高精細3Dモデル・PBRテクスチャ生成AI「Hy3D 3.6」をリリースし、韓国ONE storeもAIコーディング環境から直接リリース準備を進められるMCPプラグインを公開するなど、開発パイプラインの自動化が一段と進んでいます。\n\n一方でプラットフォームの受け皿はすでに限界に達しつつあります。Valveはゲームおよび関連コンテンツの大幅な増加に伴う審査・オンボーディング遅延を理由に、2027年2月のSteam Nextフェス開催を中止し、6月までに審査体制を刷新すると発表しました。AI粗製作品の氾濫が、結果的にインディー開発者の重要な登竜門を直撃した形です。さらに市場の頂点では『GTA 6』が発売初週に米国PS5および世界Xbox総プレイ時間の40%超を占有し、ゲーム音楽として史上初のビルボード200首位に輝いた一方、ドイツの中堅Yagerが破産申請を行い、カプコンの『エグゾプライマル』もサービス終了を発表するなど、中堅・ライブタイトルの生存競争はいっそう苛烈になっています。\n\n**生成AIによって「ゲームを作るコスト」が下がるほど、「プレイヤーに見つけられ、信頼されるコスト」は指数関数的に膨らんでいます。** これからの勝敗は制作スピードの速さではなく、飽和したストアと巨大IP寡占のなかで揺るぎないIPの個性とファン基盤を築けるかどうかにかかっています。"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "스팀 넥스트 페스트 전격 취소 & 크래프톤 5,270억 AI 베팅 ⚡",
+    "en": "Valve Cancels Steam Next Fest & Krafton Commits 527B KRW to AI ⚡",
+    "ja": "Steam Nextフェス中止＆KRAFTONが5,270億ウォンのAI投資へ ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "밸브가 신작 폭증·검수 지연으로 2027년 2월 스팀 넥스트 페스트를 취소한 날, 크래프톤은 AI 데이터센터에 5,270억 원을 베팅했네요! 🎮⚡\nhttps://www.gtplayer.net/edition-174/\n#스팀 #크래프톤 #GTA6 #GTPlayer",
+          "error": null
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 1일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 2027년 2월 스팀 넥스트 페스트 취소 · 크래프톤 AI 5,270억 투자 · GTA 6 OST 빌보드 200 1위\n📅 [출시] 일랜시아 모바일 · 시노비 NEXUS · 바로트라우마 확장팩 · 호요버스 쁘띠플래닛\n✍️ [인사이트] AI에 5,270억을 붓는 게임사와 AI 범람에 행사를 접은 스팀\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #스팀넥스트페스트 #크래프톤 #블루아카이브 #GTA6 #레이튼교수 #엑조프라이멀 #일랜시아모바일 #쁘띠플래닛 #호요버스 #브라운더스트2 #AGF2026 #PGC2026 #게임업계 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "Valve Cancels Steam Next Fest & Krafton Commits 527B KRW to AI ⚡\n\nValve has canceled February 2027's Steam Next Fest to tackle surging game submissions and review backlogs, on the very day Krafton announced a 527B KRW investment into GPUs and its new AI data center subsidiary KRAFTON GRID. Meanwhile, GTA 6's soundtrack became the first game album to top the Billboard 200 as Yager files for insolvency.\n\nRead the full edition:\nhttps://www.gtplayer.net/edition-174-en/\n\n#GameIndustry #Steam #AI #GTA6 #GTPlayer"
+      }
+    }
+  }
+}
