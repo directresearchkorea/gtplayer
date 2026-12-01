@@ -381,15 +381,31 @@
       "results": {
         "carousel": {
           "caption": "12월 1일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 2027년 2월 스팀 넥스트 페스트 취소 · 크래프톤 AI 5,270억 투자 · GTA 6 OST 빌보드 200 1위\n📅 [출시] 일랜시아 모바일 · 시노비 NEXUS · 바로트라우마 확장팩 · 호요버스 쁘띠플래닛\n✍️ [인사이트] AI에 5,270억을 붓는 게임사와 AI 범람에 행사를 접은 스팀\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #스팀넥스트페스트 #크래프톤 #블루아카이브 #GTA6 #레이튼교수 #엑조프라이멀 #일랜시아모바일 #쁘띠플래닛 #호요버스 #브라운더스트2 #AGF2026 #PGC2026 #게임업계 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_174/card_cover.png",
+            "web/instagram/edition_174/card_news.png",
+            "web/instagram/edition_174/card_calendar.png",
+            "web/instagram/edition_174/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-01T21:51:01.006671"
     },
     "linkedin": {
       "results": {
-        "posted": false,
-        "text": "Valve Cancels Steam Next Fest & Krafton Commits 527B KRW to AI ⚡\n\nValve has canceled February 2027's Steam Next Fest to tackle surging game submissions and review backlogs, on the very day Krafton announced a 527B KRW investment into GPUs and its new AI data center subsidiary KRAFTON GRID. Meanwhile, GTA 6's soundtrack became the first game album to top the Billboard 200 as Yager files for insolvency.\n\nRead the full edition:\nhttps://www.gtplayer.net/edition-174-en/\n\n#GameIndustry #Steam #AI #GTA6 #GTPlayer"
-      }
+        "posted": true,
+        "text": "Valve Cancels Steam Next Fest & Krafton Commits 527B KRW to AI ⚡\n\nValve has canceled February 2027's Steam Next Fest to tackle surging game submissions and review backlogs, on the very day Krafton announced a 527B KRW investment into GPUs and its new AI data center subsidiary KRAFTON GRID. Meanwhile, GTA 6's soundtrack became the first game album to top the Billboard 200 as Yager files for insolvency.\n\nRead the full edition:\nhttps://www.gtplayer.net/edition-174-en/\n\n#GameIndustry #Steam #AI #GTA6 #GTPlayer",
+        "error": null
+      },
+      "updated_at": "2026-12-01T21:51:33.811336"
     }
   }
 }
