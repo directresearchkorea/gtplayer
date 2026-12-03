@@ -421,22 +421,56 @@
     "instagram": {
       "results": {
         "carousel": {
-          "caption": "12월 4일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 붉은사막·아크 레이더스 PS 파트너 어워즈 수상 · 스팀 신작 83% 동접 10명 미만 · 트위치 CEO 사임 · 마블 아이언맨 2027년 출시 발표\n📅 [출시] 어 게임 어바웃 디깅 어 홀: 투게더 · 이더사이클 · 트레이딩 킹덤 · 트롤하임: 노움즈 · 더 리그리닝\n✍️ [인사이트] GTA 6의 중력과 스팀 신작 83%의 침묵: 양극화된 시장에서 살아남은 K-AAA의 증명\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #붉은사막 #펄어비스 #아크레이더스 #넥슨 #바이오하자드레퀴엠 #마블아이언맨 #GTA6 #트위치 #스팀 #스팀게임 #아케인스튜디오 #스트레인저댄헤븐 #AGF2026 #게임산업 #GTPlayer"
+          "caption": "12월 4일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 붉은사막·아크 레이더스 PS 파트너 어워즈 수상 · 스팀 신작 83% 동접 10명 미만 · 트위치 CEO 사임 · 마블 아이언맨 2027년 출시 발표\n📅 [출시] 어 게임 어바웃 디깅 어 홀: 투게더 · 이더사이클 · 트레이딩 킹덤 · 트롤하임: 노움즈 · 더 리그리닝\n✍️ [인사이트] GTA 6의 중력과 스팀 신작 83%의 침묵: 양극화된 시장에서 살아남은 K-AAA의 증명\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #붉은사막 #펄어비스 #아크레이더스 #넥슨 #바이오하자드레퀴엠 #마블아이언맨 #GTA6 #트위치 #스팀 #스팀게임 #아케인스튜디오 #스트레인저댄헤븐 #AGF2026 #게임산업 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_176/card_cover.png",
+            "web/instagram/edition_176/card_news.png",
+            "web/instagram/edition_176/card_calendar.png",
+            "web/instagram/edition_176/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
       },
       "freegames_results": {
-        "caption": "12월 4일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n이번 주 에픽게임즈 스토어에서는 인기 오컬트 퍼즐 후속작 Strange Antiquities를 무료로 배포하고 있습니다! 12월 11일 오전 1시(KST)까지 라이브러리에 담으면 영구 소장할 수 있으며, 다음 주부터는 연말 홀리데이 세일 미스터리 게임 1탄이 공개될 예정입니다. 🔮\n\n함께 스팀에서는 오픈월드 대작 Red Dead Redemption 2가 75% 특가 할인 중이니 주말 플레이 리스트를 풍성하게 채워보세요! (12월 8일 오전 3시 KST까지) 🤠\n\n👉 옆으로 넘겨서 상세 무료·특가 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀할인 #스팀특가 #주말게임 #게임추천 #StrangeAntiquities #RedDeadRedemption2 #레데리2 #에픽게임즈 #스팀게임 #게임뉴스 #인디게임 #오픈월드 #퍼즐게임 #어드벤처게임 #PC게임 #게임소식 #주말할인 #GTPlayer"
-      }
+        "success": false,
+        "id": null,
+        "url": null,
+        "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+      },
+      "updated_at": "2026-12-04T06:11:43.357352",
+      "freegames_updated_at": "2026-12-04T06:12:05.226759"
     },
     "linkedin": {
       "results": {
-        "text": "83% of New Steam Games Under 10 CCU, Twitch CEO Steps Down & Korean AAA Wins PS Awards ⚡\n\nNew data from Alinea Analytics shows 83% of November's 11,127 Steam releases failed to surpass 10 concurrent players as AI-disclosed titles surged nearly 6x—while Sensor Tower reports GTA 6 pulled 38% of PlayStation and 25% of Xbox daily users away from other games. Amid Twitch CEO Dan Clancy stepping down and Xbox moving to divest Arkane Studios, Pearl Abyss's Crimson Desert and Nexon/Embark's ARC Raiders won Grand Awards at PlayStation Partner Awards 2026 alongside Capcom's Resident Evil Requiem.\n\nRead GTPlayer Edition #176:\nhttps://www.gtplayer.net/edition-176-en/\n\n#GameIndustry #Steam #CrimsonDesert #ARCRaiders #GTA6 #Twitch #GTPlayer"
-      }
+        "posted": true,
+        "text": "83% of New Steam Games Under 10 CCU, Twitch CEO Steps Down & Korean AAA Wins PS Awards ⚡\n\nNew data from Alinea Analytics shows 83% of November's 11,127 Steam releases failed to surpass 10 concurrent players as AI-disclosed titles surged nearly 6x—while Sensor Tower reports GTA 6 pulled 38% of PlayStation and 25% of Xbox daily users away from other games. Amid Twitch CEO Dan Clancy stepping down and Xbox moving to divest Arkane Studios, Pearl Abyss's Crimson Desert and Nexon/Embark's ARC Raiders won Grand Awards at PlayStation Partner Awards 2026 alongside Capcom's Resident Evil Requiem.\n\nRead GTPlayer Edition #176:\nhttps://www.gtplayer.net/edition-176-en/\n\n#GameIndustry #Steam #CrimsonDesert #ARCRaiders #GTA6 #Twitch #GTPlayer",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Soyoun Eom님에게 1촌 신청",
+            "강태승님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-04T06:13:07.777528"
     },
     "youtube_community": {
       "results": {
-        "text": "🔥 11월 스팀 신작 83%가 동접 10명을 넘지 못한 가운데, PS 파트너 어워즈 2026에서는 『붉은사막』과 『아크 레이더스』가 최고상인 그랜드 어워드를 수상했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』·넥슨 『아크 레이더스』·캡콤 『바이오하자드 레퀴엠』, PS 파트너 어워즈 그랜드 어워드 수상\n- 스팀 11월 신작 83% 동접 10명 미만…AI 고지 출시작 6배 급증 속 발견성 위기\n- 센서타워 \"GTA 6 출시 후 타 게임 이용자 PS 38%·Xbox 25% 급감\"\n- 트위치 CEO 댄 클랜시 사임 & MS Xbox 아케인 스튜디오 매각 임박\n- EA 모티브×마블 『마블 아이언맨』 2027년 출시 공식 발표\n- 이번 주 에픽 무료 게임 『Strange Antiquities』 & 스팀 『레데리2』 75% 특가까지!\n\n🎮 전체 출시 캘린더와 Dr. K 인사이트는 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-176/"
-      }
+        "posted": false,
+        "text": "🔥 11월 스팀 신작 83%가 동접 10명을 넘지 못한 가운데, PS 파트너 어워즈 2026에서는 『붉은사막』과 『아크 레이더스』가 최고상인 그랜드 어워드를 수상했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』·넥슨 『아크 레이더스』·캡콤 『바이오하자드 레퀴엠』, PS 파트너 어워즈 그랜드 어워드 수상\n- 스팀 11월 신작 83% 동접 10명 미만…AI 고지 출시작 6배 급증 속 발견성 위기\n- 센서타워 \"GTA 6 출시 후 타 게임 이용자 PS 38%·Xbox 25% 급감\"\n- 트위치 CEO 댄 클랜시 사임 & MS Xbox 아케인 스튜디오 매각 임박\n- EA 모티브×마블 『마블 아이언맨』 2027년 출시 공식 발표\n- 이번 주 에픽 무료 게임 『Strange Antiquities』 & 스팀 『레데리2』 75% 특가까지!\n\n🎮 전체 출시 캘린더와 Dr. K 인사이트는 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-176/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-04T06:13:15.367150"
     }
   }
 }
