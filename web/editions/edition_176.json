@@ -1,0 +1,442 @@
+{
+  "num": "176",
+  "date": "2026-12-04",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-04",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_176.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Extreme market gravity and the battle for player attention in modern gaming. Composition: In a dramatic cosmic digital arena, a colossal glowing neon metropolis vortex pulls streams of golden player-light toward its center, while thousands of floating indie game cartridges drift through a crowded cyan asteroid belt struggling to shine; on an elevated sunlit obsidian stage in the foreground, three radiant golden trophy monoliths beam triumphantly with crimson desert embers, retro-futuristic arc beacons, and survival-horror crests. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "어 게임 어바웃 디깅 어 홀: 투게더 (A Game About Digging A Hole™ Together)",
+          "dev": "Mi'pu'mi Games / rokaplay Select, Shochiku",
+          "date": "12월 4일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "해변에서 끝없이 땅을 파고 자원을 모아 장비를 업그레이드하며 모래 깊숙이 묻힌 보물을 찾는 미니멀 채굴 어드벤처의 1~4인 크로스플레이 협동 신작이 12월 4일 스팀으로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "이더사이클 (AetherCycle)",
+          "dev": "DEEP INTERACTIVE",
+          "date": "12월 4일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "빠른 템포의 1인칭 전투와 스킬 성장, 전리품 기반 장비 파밍을 결합해 솔로 및 협동으로 던전을 공략하는 액션 RPG 신작이 12월 4일 스팀으로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4504970/AetherCycle/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "트레이딩 킹덤 (Trading Kingdom)",
+          "dev": "99 Interactive",
+          "date": "12월 4일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "15세기 베네치아의 평범한 농부로 시작해 경쟁 상인들과 교역 패권을 다투며 부와 영향력을 쌓아 올리는 무역 시뮬레이션 게임이 12월 4일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3193990/Trading_Kingdom/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "트롤하임: 노움즈 (TROLLHEIM: GNOMES)",
+          "dev": "Off-leash Interactive / Fireshine Games",
+          "date": "12월 7일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "북유럽 신화 속 고대 숲을 배경으로 작은 노움이 되어 나무 꼭대기에 거점을 짓고 최대 8인이 함께 신화 속 존재들과 맞서는 협동 PVE 생존 제작 게임이 12월 7일 스팀으로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "더 리그리닝 (The Regreening)",
+          "dev": "Positive Impact Games / ByteRockers' Games",
+          "date": "12월 7일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "황폐해진 땅을 되살리고 동물들의 서식지를 복원하며 자연의 정령들과 교감하는 치유형 환경 복원 시뮬레이션 게임이 12월 7일 스팀으로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3419080/The_Regreening/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "PUBG 글로벌 챔피언십 (PGC 2026)",
+          "note": "크래프톤 주최로 전 세계 32개 프로팀이 기본 총상금 150만 달러(우승 50만 달러)를 놓고 격돌하는 배틀그라운드 최상위 국제 e스포츠 대회",
+          "venue": "중국 상하이",
+          "date": "2026-12-01~2026-12-06",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324010"
+        },
+        {
+          "name": "AGF 2026 (Anime X Game Festival)",
+          "note": "스마일게이트·넥슨 등 주요 게임사와 서브컬처 브랜드가 참여해 체험 부스, OST 공연, 코스프레 무대를 선보이는 국내 대표 페스티벌",
+          "venue": "한국 일산 킨텍스",
+          "date": "2026-12-04~2026-12-06",
+          "tag": "오프라인 행사",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324171"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "펄어비스 『붉은사막』·넥슨 『아크 레이더스』·캡콤 『바이오하자드 레퀴엠』, PS 파트너 어워즈 2026 그랜드 어워드 수상",
+          "source": "인벤",
+          "time": "2026-12-03",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324173"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "스팀 11월 신작 83%가 동접 10명 미만…AI 고지 출시작 6배 급증 속 '발견성 위기' 심화",
+          "source": "인벤",
+          "time": "2026-12-03",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324184"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "센서타워 \"『GTA 6』 출시 후 11일간 타 게임 일일 이용자 PS 38%·Xbox 25% 급감…일평균 3,550만 명 집결\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-03",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "트위치 CEO 댄 클랜시, 취임 3년 만에 전격 사임 발표…후임 선임까지 경영 전환 지원",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-03",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "MS Xbox, 아케인 스튜디오 매수자 사실상 확보…『마블 블레이드』 게임 패스 데이원 출시는 유지",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-02",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period"
+        },
+        {
+          "category": "release",
+          "tag": "발표",
+          "title": "EA 모티브 스튜디오×마블 『마블 아이언맨』 2027년 출시 공식 발표…내년 1월 20일 쇼케이스 예고",
+          "source": "Famitsu",
+          "time": "2026-12-04",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/96057"
+        },
+        {
+          "category": "release",
+          "tag": "트레일러",
+          "title": "세가·용과 같이 스튜디오 신작 『스트레인저 댄 헤븐』 오사카·미나미 편 스토리 트레일러 공개",
+          "source": "4Gamer",
+          "time": "2026-12-03",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/865/G086590/20261203036/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "GTA 6의 중력과 스팀 신작 83%의 침묵: 양극화된 시장에서 살아남은 K-AAA의 증명",
+      "intro": "11월 스팀 출시작의 83%가 동시접속자 10명을 넘기지 못하고, 콘솔 시장에서는 『GTA 6』가 타 게임 이용자 시간을 블랙홀처럼 빨아들이고 있습니다. 플랫폼과 대형 퍼블리셔의 재편이 가속화되는 가운데, '플레이스테이션 파트너 어워즈 2026'에서는 한국산 AAA 타이틀 2종이 나란히 최고상을 거머쥐며 해법을 증명했습니다.",
+      "points": "오늘 발표된 데이터들은 글로벌 게임 시장의 '관심 집중과 발견성 병목'이 임계점에 달했음을 수치로 보여줍니다. 시장조사기관 Alinea Analytics에 따르면 11월 한 달간 스팀에 등록된 게임·체험판·DLC 1만 1,127개 중 동시접속자 10명을 넘긴 작품은 1,925개(약 17%)에 불과했습니다. 생성형 AI 사용을 고지한 출시작만 월 230개로 2025년 초 대비 6배 가까이 늘며 저품질 복제·양산작이 신작의 노출 통로를 막고 있습니다. 콘솔 시장 역시 센서타워 집계 기준 『GTA 6』 출시 후 11일간 타 게임 일일 이용자(DAU)가 PS에서 38%, Xbox에서 25% 급감할 정도로 초대형 타이틀 한 편에 플레이 타임이 쏠리는 현상이 뚜렷합니다.\n\n유통·플랫폼 진영의 체질 전환도 긴박하게 돌아가고 있습니다. 트위치에서는 에밋 시어의 뒤를 이었던 댄 클랜시 CEO가 3년 만에 사임을 발표했고, 마이크로소프트 Xbox는 구조조정 연장선에서 『마블 블레이드』를 개발 중인 리옹의 아케인 스튜디오 매각 협상을 마무리 단계로 끌어올렸습니다. 다만 게임 패스 데이원 출시 조건을 유지하려 하는 점에서 자사 스튜디오 고정비 부담은 덜어내면서도 플랫폼 구독 라이브러리의 핵심 라인업은 지키려는 실리적 재편 의도가 읽힙니다.\n\n**이토록 좁아진 생존 관문 속에서도 '검증된 완성도와 글로벌 기술 경쟁력'은 국적을 불문하고 통한다는 사실이 '플레이스테이션 파트너 어워즈 2026'에서 입증됐습니다.** 펄어비스의 『붉은사막』과 넥슨·엠바크 스튜디오의 『아크 레이더스』가 캡콤의 『바이오하자드 레퀴엠』과 함께 최고상인 그랜드 어워드를 동반 수상했고, 『붉은사막』은 PS5 Pro 인티그레이션 어워드까지 거머쥐며 글로벌 콘솔 시장 주류로 자리매김했습니다. AI 양산작 홍수와 메가 히트 독식 시대에 살아남을 해법은 결국 흉내 낼 수 없는 완성도와 확실한 브랜드 정체성뿐입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": true,
+      "title": "Strange Antiquities",
+      "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "comment": "🎁 **이번 주 에픽 무료 배포**: **Strange Antiquities** (2026-12-11 01:00 KST까지)\n인기 오컬트 퍼즐 『Strange Horticulture』의 후속작으로, 언더미어 마을의 견습 마술사가 되어 기이한 골동품을 감정하고 어두운 미스터리를 풀어가는 탐험 어드벤처입니다.\n⏭️ **Next Week**: 에픽 연말 홀리데이 세일 **미스터리 게임 #1**이 12월 11일 01:00 KST부터 베일을 벗습니다!\n\n🔥 **스팀 주말 특가**: 락스타 게임즈의 오픈월드 명작 『Red Dead Redemption 2』가 75% 파격 할인 중이니 주말 모험으로 놓치지 마세요! (2026-12-08 03:00 KST까지)",
+      "steam_deal": {
+        "type": "deal",
+        "name": "Red Dead Redemption 2",
+        "app_id": 1174180,
+        "url": "https://store.steampowered.com/app/1174180",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+        "discount_percent": 75,
+        "original_price": 7300000,
+        "final_price": 1825000,
+        "end_date": "2026-12-08 03:00"
+      },
+      "epic_current": [
+        {
+          "title": "Strange Antiquities",
+          "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+          "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+          "end_date": "2026-12-11 01:00"
+        }
+      ],
+      "epic_upcoming": [
+        {
+          "title": "Mystery Game 1 - Holiday Sale 2026",
+          "description": "Mystery Game 1 - Holiday Sale 2026",
+          "url": "https://store.epicgames.com/ko/p/[]",
+          "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+          "start_date": "2026-12-11 01:00"
+        }
+      ],
+      "epic_discounted": [
+        {
+          "title": "TerraScape",
+          "description": "아늑한 중세 도시 건설 퍼즐에서 건물을 전략적으로 배치해 하늘에 떠 있는 섬에 아름다운 왕국을 건설하세요. 숨겨진 조합을 발견하고, 주간 도전에 도전하며, 다양한 싱글플레이 및 멀티플레이 모드에서 무작위로 생성되는 맵을 탐험할 수 있습니다.",
+          "url": "https://store.epicgames.com/ko/p/terrascape-2b12b1",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png",
+          "end_date": "2026-12-22 01:00",
+          "discount_percent": 70
+        }
+      ]
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "A Game About Digging A Hole™ Together",
+        "releases.0.note": "A 1-to-4 player cross-play co-op sequel to the minimalist beach-digging hit—where you dig down, sell resources, upgrade gear, and hunt buried treasures—launches on Steam on December 4.",
+        "releases.0.dev": "Mi'pu'mi Games / rokaplay Select, Shochiku",
+        "releases.1.game": "AetherCycle",
+        "releases.1.note": "A fast-paced first-person action RPG blending frantic combat, ability leveling, and loot-driven gear progression for solo or co-op dungeon runs launches on Steam on December 4.",
+        "releases.1.dev": "DEEP INTERACTIVE",
+        "releases.2.game": "Trading Kingdom",
+        "releases.2.note": "A historical trade simulation where you rise from a humble farmer to a powerhouse merchant in 15th-century Venice launches on Steam on December 4.",
+        "releases.2.dev": "99 Interactive",
+        "releases.3.game": "TROLLHEIM: GNOMES",
+        "releases.3.note": "A Norse-mythology-inspired co-op PvE survival crafting adventure where up to 8 gnomes build treetop homes and face mythical creatures launches on Steam on December 7.",
+        "releases.3.dev": "Off-leash Interactive / Fireshine Games",
+        "releases.4.game": "The Regreening",
+        "releases.4.note": "A cozy ecological restoration sim where you revive barren landscapes, restore animal habitats, and befriend nature spirits launches on Steam on December 7.",
+        "releases.4.dev": "Positive Impact Games / ByteRockers' Games",
+        "events.0.name": "PUBG Global Championship (PGC 2026)",
+        "events.0.note": "Krafton's premier global PUBG esports tournament featuring 32 pro teams competing for a $1.5M base prize pool ($500K for first place)",
+        "events.0.venue": "Shanghai, China",
+        "events.1.name": "AGF 2026 (Anime X Game Festival)",
+        "events.1.note": "Korea's flagship anime and game festival featuring Smilegate, Nexon, and major subculture studio booths, OST concerts, and cosplay stages",
+        "events.1.venue": "KINTEX, Ilsan, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Crimson Desert, ARC Raiders, and Resident Evil Requiem Win Grand Awards at PlayStation Partner Awards 2026",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-03",
+        "items.1.title": "83% of Steam's November Releases Failed to Exceed 10 Concurrent Players Amid Deepening Discoverability Crisis",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-03",
+        "items.2.title": "Sensor Tower: Non-GTA 6 Console Players Dropped 38% on PlayStation and 25% on Xbox Within 11 Days of Launch",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-03",
+        "items.3.title": "Twitch CEO Dan Clancy Steps Down After Three Years, Will Assist Transition to Successor",
+        "items.3.source": "GamesIndustry.biz",
+        "items.3.time": "2026-12-03",
+        "items.4.title": "Xbox Reportedly Finds Buyer for Arkane Studios While Keeping Marvel's Blade as Day-One Game Pass Launch",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-02",
+        "items.5.title": "EA Motive Studio and Marvel Officially Reveal Marvel's Iron Man for 2027 Release; Gameplay Direct Set for January 20",
+        "items.5.source": "Famitsu",
+        "items.5.time": "2026-12-04",
+        "items.6.title": "Ryu Ga Gotoku Studio Unveils Osaka Minami Story Trailer for Yakuza Prequel Stranger Than Heaven",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-03"
+      },
+      "drk": {
+        "title": "GTA 6's Gravity and Steam's Silent 83%: How Korean AAA Titles Proved Resilience in a Polarized Market",
+        "intro": "While 83% of November Steam releases failed to surpass 10 concurrent players and GTA 6 drains console playtime from rivals, platforms and publishers are restructuring rapidly. Yet at PlayStation Partner Awards 2026, two Korean AAA titles claimed top honors alongside Capcom.",
+        "points": "Today's market data underscores just how severe attention concentration and storefront congestion have become. According to Alinea Analytics, out of 11,127 games, demos, and DLC released on Steam in November, only 1,925—about 17%—exceeded 10 concurrent players, leaving 83% virtually unseen. Releases disclosing generative AI surged nearly sixfold to 230 per month, intensifying cloning and review bottlenecks. On consoles, Sensor Tower reports that in the 11 days following GTA 6's debut, daily active players for other titles fell 38% on PlayStation and 25% on Xbox as GTA 6 commanded an average of 27.6M PlayStation and 7.9M Xbox daily players.\n\nMajor platforms and publishers are responding with swift structural shifts. At Twitch, CEO Dan Clancy announced his departure after three years at the helm to pursue new ventures while staying through the leadership transition. Meanwhile, Microsoft's Xbox has reportedly lined up a buyer for Lyon-based Arkane Studios following restructuring consultations, yet plans to keep Marvel's Blade as a day-one Xbox Game Pass release—signaling a pragmatic push to shed fixed studio overhead without sacrificing flagship subscription content.\n\n**Even through this narrowing gate, unmistakable craft and global technical execution still break through—as proven at PlayStation Partner Awards 2026.** Pearl Abyss's Crimson Desert and Nexon/Embark Studios' ARC Raiders won Grand Awards alongside Capcom's Resident Evil Requiem, with Crimson Desert also earning the PS5 Pro Integration Award. In an era split between AI-fueled storefront clutter and mega-hit monopolies, uncompromised quality and distinct IP identity remain the only durable moat."
+      },
+      "epic": {
+        "comment": "🎁 **Epic Free Game This Week**: **Strange Antiquities** (Until December 10, 16:00 UTC)\nA sequel to Strange Horticulture, this atmospheric mystery puts you in the shoes of an apprentice thaumaturge identifying occult artifacts and helping Undermere's townsfolk.\n⏭️ **Next Week**: Epic's **Holiday Sale Mystery Game #1** unlocks starting December 10, 16:00 UTC!\n\n🔥 **Steam Weekend Deal**: Rockstar Games' acclaimed open-world epic Red Dead Redemption 2 is 75% off—don't miss it! (Until December 7, 18:00 UTC)"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "A Game About Digging A Hole™ Together",
+        "releases.0.note": "砂浜を掘り進めて資源を売り、装備を強化しながら地中の秘宝を探すシンプル採掘アドベンチャーの1〜4人クロスプレイ協力新作が、12月4日にSteamで発売されます。",
+        "releases.0.dev": "Mi'pu'mi Games / rokaplay Select, 松竹",
+        "releases.1.game": "AetherCycle",
+        "releases.1.note": "スピーディな一人称視点バトルとスキル育成、戦利品ベースの装備強化を組み合わせてソロや協力でダンジョンを攻略するアクションRPGが12月4日にSteamで発売されます。",
+        "releases.1.dev": "DEEP INTERACTIVE",
+        "releases.2.game": "Trading Kingdom",
+        "releases.2.note": "15世紀のヴェネツィアで平凡な農民からスタートし、ライバル商人との競争を勝ち抜いて一大商業帝国を築き上げる交易シミュレーションが12月4日にSteamで発売されます。",
+        "releases.2.dev": "99 Interactive",
+        "releases.3.game": "TROLLHEIM: GNOMES",
+        "releases.3.note": "北欧神話から着想を得た森を舞台に、小さなノームとなって樹上に拠点を築き、最大8人で神話の怪物たちと戦う協力PvEサバイバルクラフトが12月7日にSteamで発売されます。",
+        "releases.3.dev": "Off-leash Interactive / Fireshine Games",
+        "releases.4.game": "The Regreening",
+        "releases.4.note": "荒廃した大地を蘇らせ、動物たちの生息地を取り戻しながら自然の精霊たちと絆を深める癒やし系環境再生シミュレーションが12月7日にSteamで発売されます。",
+        "releases.4.dev": "Positive Impact Games / ByteRockers' Games",
+        "events.0.name": "PUBG Global Championship (PGC 2026)",
+        "events.0.note": "KRAFTON主催で世界32のプロチームが基本賞金総額150万ドル（優勝50万ドル）を懸けて激突する『PUBG』最高峰の国際大会",
+        "events.0.venue": "中国・上海",
+        "events.1.name": "AGF 2026（Anime X Game Festival）",
+        "events.1.note": "スマイルゲートやネクソンなど主要ゲーム社・サブカルチャーブランドが集結し、体験ブースやOSTライブ、コスプレステージを展開する韓国代表フェス",
+        "events.1.venue": "韓国・一山 KINTEX"
+      },
+      "briefing": {
+        "items.0.title": "『紅の砂漠』『ARC Raiders』『バイオハザード レクイエム』、PSパートナーアワード2026でグランドアワード受賞",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-03",
+        "items.1.title": "Steam11月新作の83%が同時接続10人未満に…生成AI申告作6倍増のなか「発見性危機」が深刻化",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-03",
+        "items.2.title": "Sensor Tower「『GTA 6』発売後11日間で他ゲームのDAUがPSで38%・Xboxで25%減少…日平均3,550万人が集中」",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-03",
+        "items.3.title": "Twitchのダン・クランシーCEO、就任3年で退任を発表…後任決定まで移行を支援",
+        "items.3.source": "GamesIndustry.biz",
+        "items.3.time": "2026-12-03",
+        "items.4.title": "MS Xbox、Arkane Studiosの売却先を事実上確保…『Marvel's Blade』のGame Pass発売初日対応は維持",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-02",
+        "items.5.title": "EA Motive×Marvel『マーベル アイアンマン』2027年発売を正式発表…1月20日にゲームプレイDirect配信へ",
+        "items.5.source": "ファミ通",
+        "items.5.time": "2026-12-04",
+        "items.6.title": "セガ・龍が如くスタジオ新作『STRANGER THAN HEAVEN』第三部 ミナミ編ストーリートレイラー公開",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-03"
+      },
+      "drk": {
+        "title": "『GTA 6』の重力とSteam新作83%の沈黙：二極化する市場で示した韓国AAAの証明",
+        "intro": "11月のSteam新作の83%が同時接続10人を超えられず、家庭用機市場では『GTA 6』が他タイトルのプレイ時間をブラックホールのように吸い上げています。プラットフォームと大手の再編が加速するなか、「PlayStation Partner Awards 2026」では韓国発のAAA2作品が最高賞に輝き、生き残りの条件を示しました。",
+        "points": "本日の市場データは、グローバルゲーム業界の「注目集中」と「発見性の目詰まり」が限界点に達していることを数字で示しています。調査会社Alinea Analyticsによると、11月にSteamへ投入されたゲーム・体験版・DLC計1万1,127本のうち、同時接続10人を上回った作品は1,925本（約17%）にとどまりました。生成AIの使用を申告した新作だけで月230本と2025年初頭比約6倍に膨らみ、低品質なクローンや量産タイトルが新作の露出経路を塞いでいます。家庭用ゲーム機でも、Sensor Towerの集計で『GTA 6』発売後11日間に他ゲームのDAUがPSで38%、Xboxで25%急減するなど、超大型タイトル1本への時間集中が鮮明です。\n\n流通・プラットフォーム陣営の構造転換も急ピッチで進んでいます。Twitchでは共同創業者エメット・シア氏の後を継いだダン・クランシーCEOが就任3年で退任を表明し、MicrosoftのXboxもリストラ協議の延長線上で『Marvel's Blade』開発元のリヨン拠点Arkane Studiosの売却交渉を最終段階へと進めました。ただし同作のXbox Game Passデイワン配信は維持する方針とされており、スタジオ固定費を抑えつつサブスクリプションの主力ラインナップは守る現実的な再編の意図が読み取れます。\n\n**これほど狭き門となった市場でも、「確かな完成度とグローバルな技術力」は国境を越えて評価されることを「PlayStation Partner Awards 2026」が証明しました。** Pearl Abyssの『紅の砂漠』とネクソン／Embark Studiosの『ARC Raiders』が、カプコン『バイオハザード レクイエム』と並んで最高賞グランドアワードを同時受賞し、『紅の砂漠』はPS5 Proインテグレーションアワードも獲得しました。AI量産作の氾濫とメガヒット一強が同居する今、模倣できない品質と確固たるIPの個性こそが唯一の防衛線となります。"
+      },
+      "epic": {
+        "comment": "🎁 **今週のEpic無料配布**: **Strange Antiquities**（2026年12月11日 01:00 JSTまで）\n高評価オカルトパズル『Strange Horticulture』の続編として、見習い魔術師となり怪奇な骨董品を鑑定して町の謎を解く探索アドベンチャーです。\n⏭️ **来週の予告**: Epicホリデーセールの**ミステリーゲーム第1弾**が12月11日 01:00 JSTより解禁されます！\n\n🔥 **Steam週末セール**: Rockstar Gamesの名作オープンワールド『Red Dead Redemption 2』が75%オフの特別価格で配信中！（2026年12月8日 03:00 JSTまで）"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "스팀 신작 83% 동접 10명 미만 충격, 트위치 CEO 사임 & 붉은사막·아크 레이더스 PS 어워드 석권 ⚡",
+    "en": "83% of New Steam Games Under 10 CCU, Twitch CEO Steps Down & Korean AAA Wins PS Awards ⚡",
+    "ja": "Steam新作83%が同接10人未満、Twitch CEO退任＆『紅の砂漠』『ARC Raiders』PSアワード受賞 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "스팀 11월 신작 83%가 동접 10명을 못 넘긴 가운데, PS 파트너 어워즈 2026에서는 『붉은사막』·『아크 레이더스』·『바하 레퀴엠』이 그랜드 어워드를 석권했습니다! 트위치 CEO 사임과 에픽·스팀 주말 혜택까지 한눈에 🎮⚡\nhttps://www.gtplayer.net/edition-176/\n#붉은사막 #아크레이더스 #GTA6 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 4일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 붉은사막·아크 레이더스 PS 파트너 어워즈 수상 · 스팀 신작 83% 동접 10명 미만 · 트위치 CEO 사임 · 마블 아이언맨 2027년 출시 발표\n📅 [출시] 어 게임 어바웃 디깅 어 홀: 투게더 · 이더사이클 · 트레이딩 킹덤 · 트롤하임: 노움즈 · 더 리그리닝\n✍️ [인사이트] GTA 6의 중력과 스팀 신작 83%의 침묵: 양극화된 시장에서 살아남은 K-AAA의 증명\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #붉은사막 #펄어비스 #아크레이더스 #넥슨 #바이오하자드레퀴엠 #마블아이언맨 #GTA6 #트위치 #스팀 #스팀게임 #아케인스튜디오 #스트레인저댄헤븐 #AGF2026 #게임산업 #GTPlayer"
+        }
+      },
+      "freegames_results": {
+        "caption": "12월 4일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n이번 주 에픽게임즈 스토어에서는 인기 오컬트 퍼즐 후속작 Strange Antiquities를 무료로 배포하고 있습니다! 12월 11일 오전 1시(KST)까지 라이브러리에 담으면 영구 소장할 수 있으며, 다음 주부터는 연말 홀리데이 세일 미스터리 게임 1탄이 공개될 예정입니다. 🔮\n\n함께 스팀에서는 오픈월드 대작 Red Dead Redemption 2가 75% 특가 할인 중이니 주말 플레이 리스트를 풍성하게 채워보세요! (12월 8일 오전 3시 KST까지) 🤠\n\n👉 옆으로 넘겨서 상세 무료·특가 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀할인 #스팀특가 #주말게임 #게임추천 #StrangeAntiquities #RedDeadRedemption2 #레데리2 #에픽게임즈 #스팀게임 #게임뉴스 #인디게임 #오픈월드 #퍼즐게임 #어드벤처게임 #PC게임 #게임소식 #주말할인 #GTPlayer"
+      }
+    },
+    "linkedin": {
+      "results": {
+        "text": "83% of New Steam Games Under 10 CCU, Twitch CEO Steps Down & Korean AAA Wins PS Awards ⚡\n\nNew data from Alinea Analytics shows 83% of November's 11,127 Steam releases failed to surpass 10 concurrent players as AI-disclosed titles surged nearly 6x—while Sensor Tower reports GTA 6 pulled 38% of PlayStation and 25% of Xbox daily users away from other games. Amid Twitch CEO Dan Clancy stepping down and Xbox moving to divest Arkane Studios, Pearl Abyss's Crimson Desert and Nexon/Embark's ARC Raiders won Grand Awards at PlayStation Partner Awards 2026 alongside Capcom's Resident Evil Requiem.\n\nRead GTPlayer Edition #176:\nhttps://www.gtplayer.net/edition-176-en/\n\n#GameIndustry #Steam #CrimsonDesert #ARCRaiders #GTA6 #Twitch #GTPlayer"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "text": "🔥 11월 스팀 신작 83%가 동접 10명을 넘지 못한 가운데, PS 파트너 어워즈 2026에서는 『붉은사막』과 『아크 레이더스』가 최고상인 그랜드 어워드를 수상했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』·넥슨 『아크 레이더스』·캡콤 『바이오하자드 레퀴엠』, PS 파트너 어워즈 그랜드 어워드 수상\n- 스팀 11월 신작 83% 동접 10명 미만…AI 고지 출시작 6배 급증 속 발견성 위기\n- 센서타워 \"GTA 6 출시 후 타 게임 이용자 PS 38%·Xbox 25% 급감\"\n- 트위치 CEO 댄 클랜시 사임 & MS Xbox 아케인 스튜디오 매각 임박\n- EA 모티브×마블 『마블 아이언맨』 2027년 출시 공식 발표\n- 이번 주 에픽 무료 게임 『Strange Antiquities』 & 스팀 『레데리2』 75% 특가까지!\n\n🎮 전체 출시 캘린더와 Dr. K 인사이트는 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-176/"
+      }
+    }
+  }
+}
