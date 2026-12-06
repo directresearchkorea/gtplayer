@@ -1,0 +1,425 @@
+{
+  "num": "177",
+  "date": "2026-12-07",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-07",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_177.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Extreme market polarization and the clash between human craftsmanship and generative AI in modern gaming. Composition: On a vast twilight horizon, a colossal radiant holographic concert stage beams golden player-streams skyward like a beacon, while on the opposite side a quiet abandoned brutalist game studio monolith fades into misty blue shadows; in the center foreground, an illuminated artisan drafting desk filled with hand-drawn game storyboards and glowing brass compasses wards off a swarm of fractured, identical neon wireframe cubes. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "무리: 와일드우즈 (Muri: Wildwoods)",
+          "dev": "Speldosa Interactive",
+          "date": "12월 7일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "호기심 많은 청소부 뮤리가 되어 동물 친구들과 교감하고 신비로운 유적을 탐사하며 오염을 정화해 숲의 정령을 구하는 포근한 청소 시뮬레이션 어드벤처가 12월 7일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3284200/Muri_Wildwoods/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "마인크래프트: 디프 프리즈 (Minecraft: Deep Freeze)",
+          "dev": "Mojang Studios",
+          "date": "12월 8일(화)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Switch",
+            "Xbox"
+          ],
+          "color": "#3b82f6",
+          "note": "한랭지 지하에 빙정이 비추는 신규 바이옴 '얼음 동굴'과 밟으면 갈라지는 부서지는 얼음 지형, 얼음 구슬을 던지는 변종 좀비 '프로스트바이트'를 추가하는 대형 게임 드롭이 12월 8일 배포됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/126/G012627/20261205012/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "건즈 오브 에스카톤 (Guns of Eschaton)",
+          "dev": "Eschatology Entertainment / 4Divinity",
+          "date": "12월 8일(화)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox"
+          ],
+          "color": "#10b981",
+          "note": "故 빅토르 안토노프가 아트 디렉션을 맡은 19세기 초자연 미국 서부 아포칼립스 세계관에서 탄약 관리와 화약·주술을 결합해 적을 상대하는 1인칭 소울라이크 액션 슈터가 12월 8일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "레이튼 교수와 증기의 신세계 (Professor Layton and the New World of Steam)",
+          "dev": "LEVEL5 Inc.",
+          "date": "12월 9일(수)",
+          "platforms": [
+            "PC",
+            "Switch",
+            "Switch 2",
+            "PS5"
+          ],
+          "color": "#10b981",
+          "note": "누적 판매 2,000만 장을 돌파한 수수께끼 판타지 어드벤처의 정식 신작으로, 증기 기관의 도시 '스팀 바이슨'에서 벌어지는 기이한 사건을 파헤치는 레이튼 교수와 루크의 새 모험이 12월 9일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "진격의 거인 3 (Attack on Titan 3 / A.O.T. 3)",
+          "dev": "오메가 포스 / 코에이 테크모 게임스",
+          "date": "12월 9일(수)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Switch 2",
+            "Xbox"
+          ],
+          "color": "#10b981",
+          "note": "원작 이야기의 시작부터 완결까지 모두 체험할 수 있는 시리즈 집대성으로, 한층 진화한 입체기동 액션을 선보이는 헌팅 액션 신작이 12월 9일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 PMGC (배틀그라운드 모바일 글로벌 챔피언십)",
+          "note": "크래프톤 주최로 전 세계 39개 팀이 총상금 300만 달러를 놓고 격돌하는 최상위 글로벌 모바일 e스포츠 대회",
+          "venue": "튀르키예 이스탄불",
+          "date": "2026-11-26~2026-12-13",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323886"
+        },
+        {
+          "name": "더 게임 어워드 2026 (The Game Awards 2026)",
+          "note": "제프 케일리가 진행하며 올해의 게임(GOTY) 시상과 대형 신작 월드 프리미어가 펼쳐지는 세계 최대 규모의 연말 게임 시상식·쇼케이스",
+          "venue": "미국 로스앤젤레스 피콕 시어터",
+          "date": "2026-12-10",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-3",
+          "website": "https://thegameawards.com"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『배틀그라운드』 아버지 브렌든 그린의 플레이어언노운 프로덕션, 지난 8월 조용히 파산 신청·폐업",
+          "source": "PC Gamer",
+          "time": "2026-12-04",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "에픽게임즈 『포트나이트』, 드레이크 가상 콘서트 효과로 동시접속자 1,943만 명 역대 신기록",
+          "source": "게임메카",
+          "time": "2026-12-06",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1784957"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "패러독스 『크루세이더 킹즈 3』, 확장팩 '실크 앤 실버' AI 대사 논란 인정…전면 재작성 착수",
+          "source": "게임메카",
+          "time": "2026-12-06",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1784944"
+        },
+        {
+          "category": "release",
+          "tag": "이슈",
+          "title": "라이엇 게임즈, 신규 IP 기반 3대3 아케이드 축구 신작 '그리핀' 플레이 영상 유출",
+          "source": "인벤",
+          "time": "2026-12-06",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324270"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "사이게임즈 『섀도우버스 월즈 비욘드』, AI 악용 랭킹 1위 의혹에 공식 성명…사실관계 조사 착수",
+          "source": "電撃オンライン",
+          "time": "2026-12-06",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/96352"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "락스타 게임즈 『GTA 6』, 메타스코어 99점으로 '역대 최고 평점 게임' 기네스 세계 기록 공인",
+          "source": "電撃オンライン",
+          "time": "2026-12-06",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/96346"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "EA 『마블 아이언맨』, 8월 게임플레이 유출 여파로 '더 게임 어워드 2026' 공개 무산 보도",
+          "source": "IGN",
+          "time": "2026-12-04",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업",
+      "intro": "『포트나이트』가 1,943만 명 동시접속이라는 전인미답의 기록을 세운 주말, 배틀로얄 장르의 개척자 브렌든 그린의 스튜디오는 파산으로 막을 내렸습니다. 동시에 『크루세이더 킹즈 3』와 『섀도우버스 월즈 비욘드』 등 개발과 플레이 현장 전반에서는 생성형 AI를 둘러싼 신뢰와 공정성의 시험대가 열렸습니다.",
+      "points": "글로벌 게임 시장의 체급 양극화가 한층 선명한 대비를 드러내고 있습니다. 에픽게임즈의 『포트나이트』는 챕터 7을 매듭짓는 '아웃 오브 타임' 이벤트와 드레이크 가상 콘서트로 동시접속자 약 1,943만 명이라는 역대 신기록을 세우며 곧바로 연승 체계와 1인칭 제로 빌드 모드를 앞세운 '포트나이트 인피니트' 시즌으로 전환했습니다. 같은 시기 『GTA 6』는 메타스코어 99점으로 기네스 세계 기록에 공인되며 초대형 메가 IP의 압도적 흡인력을 재확인했습니다. 반면 2021년 브렌든 그린이 야심 차게 세웠던 '플레이어언노운 프로덕션'은 행성 규모 월드 생성 기술 시연작과 생존 게임 『프롤로그: 고 웨이백』의 부진, 투자 유치 실패가 겹치며 지난 8월 네덜란드 당국에 파산을 신청하고 운영을 종료한 사실이 뒤늦게 확인됐습니다. 거장 이름값만으로는 초거대 플랫폼과 메가 히트가 지배하는 자본·주목도 경쟁을 버텨내기 어려워졌다는 냉엄한 현실입니다.\n\n동시에 업계 안팎에서는 '생성형 AI'가 개발의 효율화 수단을 넘어 창작 진정성과 공정성을 가르는 쟁점으로 떠올랐습니다. 패러독스 인터랙티브의 『크루세이더 킹즈 3』는 신규 확장팩 '실크 앤 실버'에 어색한 AI 생성 문구가 들어간 사실이 유저 커뮤니티에 적발되자 알렉산데르 올트너 디렉터가 내부 검수 누락을 시인하고 크리스마스 전 인간 작가의 대사로 전면 재작성하겠다고 고개를 숙였습니다. 드림헤이븐의 마이크 모하임 대표 역시 \"자사 퍼블리싱 작품에 AI 아트를 일절 쓰지 않았다\"며 AI 저품질 양산작 범람이 오히려 좋은 게임의 발견을 가로막고 있다고 지적했습니다. 나아가 『섀도우버스 월즈 비욘드』에서는 한 유저가 직접 개발한 카드게임 AI를 대전에 악용해 사흘 만에 4개 클래스 랭킹 1위를 휩쓸다 적발되며, 온라인 경쟁 환경의 공정성 방어라는 새로운 숙제까지 불거졌습니다.\n\n**메가 플랫폼이 유저의 시간을 빨아들이고 AI 생성물과 봇에 대한 피로감이 임계점에 다다른 지금, 게이머가 기꺼이 시간과 비용을 지불하는 기준은 다시 '인간의 손끝에서 나온 진정성과 검증된 공정성'으로 수렴하고 있습니다.** 더 게임 어워드를 앞둔 연말, 기술의 과시보다 유저 신뢰의 기반을 지키는 스튜디오만이 다음 사이클에서 살아남을 것입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": true,
+      "items": [],
+      "title": "My daughter got her first platinum trophy",
+      "score": 10851,
+      "url": "https://i.redd.it/g2ghkp0yct4i1.png",
+      "preview_img": "https://i.redd.it/g2ghkp0yct4i1.png",
+      "permalink": "https://www.reddit.com/comments/1y9jnvy",
+      "subreddit": "gaming",
+      "author": "ModernDayQuixote",
+      "num_comments": 0,
+      "what_happened": "레딧 r/gaming에서 추천 1만 8백 개를 넘기며 훈훈한 미소를 자아낸 게시물입니다. 작성자의 딸이 PlayStation용 『페파 피그: 월드 어드벤처(Peppa Pig: World Adventures)』의 모든 트로피를 달성해 생애 첫 플래티넘 트로피 '세상의 시민(Citizen of the world)'을 획득한 인증샷으로, 분홍색 우표 프레임 속 천진난만한 페파 피그 아이콘 아래 선명하게 뜬 '희귀도 매우 희귀(13.3%)' 배지가 유쾌한 반전을 선사합니다.",
+      "one_liner": "페파 피그로 '매우 희귀' 플래티넘을 따내는 진정한 트로피 헌터의 탄생! 오늘부터 집안 서열 1위 게이머 등극이네요 🏆🐷"
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Muri: Wildwoods",
+        "releases.0.note": "A cozy cleaning simulation adventure where you play as curious cleaner Muri, befriend woodland critters, explore ancient ruins, and purify corruption to rescue the forest spirit launches on Steam on December 7.",
+        "releases.0.dev": "Speldosa Interactive",
+        "releases.1.game": "Minecraft: Deep Freeze",
+        "releases.1.note": "A major Game Drop introducing the crystal-lit underground Ice Caves biome, fragile cracking ice terrain, and the Frostbite zombie variant launches across Java and Bedrock editions on December 8.",
+        "releases.1.dev": "Mojang Studios",
+        "releases.2.game": "Guns of Eschaton",
+        "releases.2.note": "A first-person soulslike action shooter set in an occult 19th-century American West apocalypse art-directed by the late Viktor Antonov launches on December 8.",
+        "releases.2.dev": "Eschatology Entertainment / 4Divinity",
+        "releases.3.game": "Professor Layton and the New World of Steam",
+        "releases.3.note": "The next mainline puzzle-fantasy entry following Professor Layton and Luke as they investigate mysterious incidents in the steam-powered city of Steam Bison launches on Steam on December 9.",
+        "releases.3.dev": "LEVEL5 Inc.",
+        "releases.4.game": "Attack on Titan 3 / A.O.T. 3",
+        "releases.4.note": "A culminating hunting action entry spanning the anime's entire story from start to finish with evolved omni-directional mobility combat launches on Steam on December 9.",
+        "releases.4.dev": "Omega Force / KOEI TECMO GAMES",
+        "events.0.name": "2026 PMGC (PUBG Mobile Global Championship)",
+        "events.0.note": "Krafton's premier global mobile esports championship featuring 39 top teams competing for a $3 million prize pool",
+        "events.0.venue": "Istanbul, Türkiye",
+        "events.1.name": "The Game Awards 2026",
+        "events.1.note": "The year's biggest global gaming awards show and world-premiere showcase hosted by Geoff Keighley",
+        "events.1.venue": "Peacock Theater, Los Angeles, USA"
+      },
+      "briefing": {
+        "items.0.title": "PUBG Creator Brendan Greene's PlayerUnknown Productions Quietly Filed for Bankruptcy in August",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-04",
+        "items.1.title": "Epic Games' Fortnite Sets All-Time Record of 19.43M Concurrent Players With Drake Virtual Concert",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-12-06",
+        "items.2.title": "Paradox's Crusader Kings 3 Admits AI Writing in 'Silk & Silver' DLC, Commits to Full Human Rewrite",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-06",
+        "items.3.title": "Riot Games' Unannounced New-IP 3v3 Arcade Soccer Game 'Griffin' Gameplay Leaks Online",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-06",
+        "items.4.title": "Cygames Launches Investigation After Player Uses AI to Hit #1 Across Four Classes in Shadowverse: Worlds Beyond",
+        "items.4.source": "Dengeki Online",
+        "items.4.time": "2026-12-06",
+        "items.5.title": "Rockstar's GTA 6 Recognized by Guinness World Records as Highest-Rated Video Game With 99 Metascore",
+        "items.5.source": "Dengeki Online",
+        "items.5.time": "2026-12-06",
+        "items.6.title": "EA's Marvel's Iron Man Reportedly Pulled From The Game Awards 2026 Following August Gameplay Leak",
+        "items.6.source": "IGN",
+        "items.6.time": "2026-12-04"
+      },
+      "drk": {
+        "title": "Fortnite's 19.43M Peak, PUBG Creator's Bankruptcy, and Gaming's AI Trust Test",
+        "intro": "On the same weekend Epic Games' Fortnite shattered records with 19.43 million concurrent players, battle royale pioneer Brendan Greene's studio quietly closed its doors in bankruptcy. Meanwhile, from Crusader Kings 3 to Shadowverse: Worlds Beyond, generative AI has become an urgent test of studio credibility and competitive integrity.",
+        "points": "The contrast at the top and bottom of the gaming market is growing sharper by the week. Epic Games' Fortnite closed Chapter 7 with its Out of Time event and Drake's virtual concert, drawing roughly 19.43 million concurrent players before rolling directly into Fortnite Infinite with win-streak mechanics and a first-person Zero Build mode. Around the same time, Rockstar's GTA 6 earned a Guinness World Record with its 99 Metascore, underscoring the gravitational pull of mega-IPs. Yet on the flip side, court filings revealed that PlayerUnknown Productions—founded by Brendan Greene in 2021 to pursue planet-scale ML worlds and Prologue: Go Wayback—quietly declared bankruptcy in August after failing to secure fresh funding. Even legendary pedigrees can no longer guarantee survival against extreme capital and attention concentration.\n\nMeanwhile, generative AI has moved from a background efficiency tool to a flashpoint for player trust across both development and live competition. Paradox Interactive's Crusader Kings 3 director Alexander Oltner admitted bypassing peer review and leaving AI-assisted event text in the Silk & Silver DLC, pledging a full human-written replacement before Christmas. Dreamhaven CEO Mike Morhaime similarly emphasized that none of his company's published titles use generative AI assets, warning that a flood of AI-made clutter is making quality games harder to discover. On the competitive front, Cygames opened an investigation into Shadowverse: Worlds Beyond after a player admitted using a custom card-game AI to sweep #1 rankings across four classes in three days.\n\n**As mega-platforms absorb player hours and skepticism toward AI shortcuts peaks, the durable moat is swinging back to unmistakably human craft and verifiable fair play.** Heading into The Game Awards week, studios that protect player trust will outlast those chasing automated hype."
+      },
+      "meme": {
+        "what_happened": "This heartwarming r/gaming post topped 10,800 upvotes after a father shared his daughter's very first PlayStation Platinum Trophy—'Citizen of the world' in Peppa Pig: World Adventures—complete with a cheerful pink Peppa Pig stamp icon proudly stamped 'Very rare 13.3%.'",
+        "one_liner": "Starting her trophy-hunting career with a 'Very Rare' Peppa Pig Platinum—a true gamer legend in the making! 🏆🐷"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Muri: Wildwoods",
+        "releases.0.note": "好奇心旺盛な掃除屋ムリとなり、森の動物たちと仲良くなりながら神秘的な遺跡を探索し、汚染を浄化して森の精霊を救う温かなお掃除シミュレーションアドベンチャーが12月7日にSteamで発売されます。",
+        "releases.0.dev": "Speldosa Interactive",
+        "releases.1.game": "Minecraft：ディープ・フリーズ",
+        "releases.1.note": "寒冷地の地下に氷晶が輝く新バイオーム「氷の洞窟」や踏み続けると割れる脆い氷、氷玉を投げるゾンビ亜種「フロストバイト」を追加する大型ゲームドロップが12月8日に配信されます。",
+        "releases.1.dev": "Mojang Studios",
+        "releases.2.game": "ガンズ・オブ・エスカトン（Guns of Eschaton）",
+        "releases.2.note": "故ヴィクトル・アントノフ氏がアートディレクションを手掛けた19世紀の超自然的アメリカ西部を舞台に、弾薬管理と呪術・銃撃を組み合わせて戦う一人称ソウルライクシューターが12月8日に発売されます。",
+        "releases.2.dev": "Eschatology Entertainment / 4Divinity",
+        "releases.3.game": "レイトン教授と蒸気の新世界",
+        "releases.3.note": "累計出荷2,000万本超のナゾトキ・ファンタジーアドベンチャー最新作として、蒸気機関が発展した都市「スチーム・バイソン」の怪事件にレイトン教授とルークが挑む冒険が12月9日にSteamで発売されます。",
+        "releases.3.dev": "レベルファイブ",
+        "releases.4.game": "進撃の巨人3（Attack on Titan 3 / A.O.T. 3）",
+        "releases.4.note": "物語の始まりから完結までを丸ごと体験できるシリーズ集大成として、さらなる進化を遂げた立体機動アクションが味わえるハンティングアクション最新作が12月9日にSteamで発売されます。",
+        "releases.4.dev": "オメガフォース / コーエーテクモゲームス",
+        "events.0.name": "2026 PMGC（PUBG Mobile Global Championship）",
+        "events.0.note": "KRAFTON主催で世界39チームが賞金総額300万ドルを懸けて競う『PUBG MOBILE』最高峰のグローバルeスポーツ大会",
+        "events.0.venue": "トルコ・イスタンブール",
+        "events.1.name": "The Game Awards 2026",
+        "events.1.note": "ジェフ・キーリー氏が司会を務め、年間最優秀ゲーム（GOTY）表彰と大型新作の世界初公開が行われる世界最大級の年末ゲーム祭典",
+        "events.1.venue": "米国ロサンゼルス・ピーコック・シアター"
+      },
+      "briefing": {
+        "items.0.title": "『PUBG』生みの親ブレンダン・グリーン氏のPlayerUnknown Productions、8月に静かに破産申請し事業終了",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-04",
+        "items.1.title": "Epic Games『フォートナイト』、ドレイク仮想ライブ効果で同時接続数1,943万人の過去最高記録を更新",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-12-06",
+        "items.2.title": "パラドックス『クルセイダーキングス3』、拡張パックのAI台詞使用を認めクリスマス前の全面書き直しを約束",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-06",
+        "items.3.title": "ライアットゲームズ、新規IPの3対3アーケードサッカー新作「Project Griffin」プレイ映像がリーク",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-06",
+        "items.4.title": "サイゲームズ『シャドウバース ワールズビヨンド』、AI悪用でランク1位獲得の疑惑に公式声明…調査に着手",
+        "items.4.source": "電撃オンライン",
+        "items.4.time": "2026-12-06",
+        "items.5.title": "Rockstar Games『GTA 6』、メタスコア99点で「批評家から最も高く評価されたゲーム」ギネス世界記録に認定",
+        "items.5.source": "電撃オンライン",
+        "items.5.time": "2026-12-06",
+        "items.6.title": "EA『マーベル アイアンマン』、8月の映像リークを受け「The Game Awards 2026」出展見送りと報道",
+        "items.6.source": "IGN",
+        "items.6.time": "2026-12-04"
+      },
+      "drk": {
+        "title": "1,943万人の『フォートナイト』と『PUBG』父の破産、そしてAI信頼危機に直面するゲーム業界",
+        "intro": "『フォートナイト』が同時接続1,943万人という前人未到の記録を打ち立てた週末、バトルロイヤルを開拓したブレンダン・グリーン氏のスタジオは破産で幕を閉じました。同時に『クルセイダーキングス3』や『シャドウバース ワールズビヨンド』など、開発と対戦の双方で生成AIをめぐる信頼と公正性の試練が浮き彫りになっています。",
+        "points": "グローバルゲーム市場の体格差と二極化が、これまで以上に鮮明な対比を見せています。Epic Gamesの『フォートナイト』はチャプター7を締めくくる「アウト・オブ・タイム」イベントとドレイクの仮想ライブで同時接続約1,943万人の過去最高記録を樹立し、勝利装備を引き継ぐ連勝システムや一人称ゼロビルドを備えた新シーズン「インフィニティ」へ突入しました。同時期に『GTA 6』もメタスコア99点でギネス世界記録に認定され、超大型IPの圧倒的な吸引力を改めて証明しています。一方で、2021年にブレンダン・グリーン氏が立ち上げたPlayerUnknown Productionsは、惑星規模のワールド生成技術デモや『Prologue: Go Wayback』の不振と資金調達難が重なり、今年8月にオランダで破産を申請し事業を終えていたことが判明しました。巨匠の肩書だけでは超巨大プラットフォームとメガヒットが支配する注目競争を乗り切れない現実が突きつけられています。\n\n同時に業界の内外では、生成AIが単なる効率化ツールを超え、創作の誠実さと競技の公正性を問う火種となりました。パラドックス・インタラクティブの『クルセイダーキングス3』では、拡張パック「Silk & Silver」のイベント文にAI生成テキストが混入したことがコミュニティの指摘で発覚し、ディレクターが社内チェック漏れを認めてクリスマスまでに人間の手で全面的に書き直すと表明しました。Dreamhavenのマイク・モーハイム代表も「自社の発売作にAIアセットは一切使っていない」と明言し、AI量産作の氾濫が良質なインディーや新作の発見を一段と難しくしていると警鐘を鳴らしています。さらに『シャドウバース ワールズビヨンド』では、自作のカードゲームAIを対戦に悪用したプレイヤーが3日間で4クラスのランキング1位を独占した末に謝罪・辞退し、オンライン競技の公平性を守る新たな課題も突きつけられました。\n\n**巨大プラットフォームがユーザーの時間を吸い上げ、AI生成物やボットへの疲労感が臨界点に達したいま、プレイヤーが時間とお金を投じる基準は再び「人の手による確かな品質と検証された公正さ」へと回帰しています。** The Game Awardsを控えた年末、技術の誇示よりもユーザーとの信頼基盤を守り抜くスタジオこそが、次のサイクルを勝ち残るでしょう。"
+      },
+      "meme": {
+        "what_happened": "Redditのr/gamingで1万800件以上の高評価を集め、ほっこりとした笑顔を誘った投稿です。投稿者の娘がPlayStation版『ペッパピッグ：ワールドアドベンチャー』の全トロフィーを達成し、人生初のプラチナトロフィー「Citizen of the world」を獲得したスクリーンショットで、ピンクの切手枠で微笑むペッパピッグの下に燦然と輝く「超レア 13.3%」の表示が絶妙な笑いを誘います。",
+        "one_liner": "『ペッパピッグ』で「超レア」プラチナを射止める真のトロフィーハンター爆誕！ 今日から家族内ゲーム序列1位ですね 🏆🐷"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "포트나이트 동접 1,943만 명 신기록, 크킹 3 AI 대사 전면 수정 & 배그 아버지 스튜디오 파산 ⚡ (feat. 오늘의 밈)",
+    "en": "Fortnite Hits 19.43M CCU Record, CK3 Scraps AI Dialogue & PUBG Creator's Studio Folds ⚡ (feat. Meme of the Day)",
+    "ja": "『フォートナイト』同接1,943万人突破、『CK3』AI台詞の全面書き直し＆PUBG生みの親のスタジオ破産 ⚡ (feat. 今日のミーム)"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "『포트나이트』가 드레이크 콘서트로 동접 1,943만 명 신기록을 세운 반면, 배그 아버지 브렌든 그린의 스튜디오는 파산으로 막을 내렸습니다. 크킹 3·섀도우버스의 AI 논란과 레딧 1만 추천 '페파 피그 플래티넘' 밈까지! 🎮⚡\nhttps://www.gtplayer.net/edition-177/\n#포트나이트 #크루세이더킹즈3 #배틀그라운드 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 7일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 포트나이트 동접 1,943만 명 신기록 · 크킹 3 AI 대사 전면 수정 · 배그 아버지 스튜디오 파산 · 섀도우버스 AI 악용 조사 · 라이엇 3대3 축구 신작 유출\n📅 [출시] 무리: 와일드우즈 · 마인크래프트 디프 프리즈 · 건즈 오브 에스카톤 · 레이튼 교수와 증기의 신세계 · 진격의 거인 3\n✍️ [인사이트] 1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #포트나이트 #크루세이더킹즈3 #배틀그라운드 #섀도우버스 #라이엇게임즈 #GTA6 #레이튼교수 #진격의거인3 #마인크래프트 #건즈오브에스카톤 #더게임어워드 #생성형AI #게임산업 #게임트렌드 #GTPlayer"
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업 ⚡\n\n에픽게임즈의 『포트나이트』가 드레이크 가상 콘서트와 함께 동시접속자 1,943만 명이라는 역대 신기록을 달성한 가운데, 배틀로얄 장르를 개척한 브렌든 그린의 플레이어언노운 프로덕션은 자금난 끝에 지난 8월 조용히 파산 신청을 마친 사실이 드러났습니다.\n\n동시에 『크루세이더 킹즈 3』 확장팩의 AI 대사 전면 수정 약속과 『섀도우버스 월즈 비욘드』의 AI 랭킹 악용 논란까지 겹치며, 개발과 플레이 현장 모두에서 '생성형 AI 시대의 신뢰와 공정성'이 핵심 화두로 떠올랐습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 주요 출시작(『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』 등), Dr. K 인사이트 전문을 GTPlayer 177호에서 확인하세요.\nhttps://www.gtplayer.net/edition-177/\n\n#게임산업 #게임뉴스 #포트나이트 #생성형AI #크루세이더킹즈3 #배틀그라운드 #게임트렌드 #GTPlayer"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 『포트나이트』가 드레이크 가상 콘서트로 동시접속자 1,943만 명이라는 역대 신기록을 세운 가운데, 배그 아버지 브렌든 그린의 스튜디오 파산 소식과 게임계 AI 논란이 이어지고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 『포트나이트』 동접 1,943만 명 돌파 & '인피니트' 시즌 개막\n- 배틀그라운드 창시자 브렌든 그린의 플레이어언노운 프로덕션 파산·폐업 확인\n- 패러독스 『크루세이더 킹즈 3』, 확장팩 AI 대사 논란 인정 및 전면 재작성 약속\n- 사이게임즈 『섀도우버스 월즈 비욘드』, AI 악용 랭킹 1위 의혹 공식 조사\n- 라이엇 게임즈 신규 IP 3대3 아케이드 축구 게임 '그리핀' 플레이 영상 유출\n- 이번 주 신작: 『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』, 『진격의 거인 3』\n\n🏆 레딧에서 화제가 된 '딸의 생애 첫 페파 피그 플래티넘 트로피' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-177/"
+      }
+    }
+  }
+}
