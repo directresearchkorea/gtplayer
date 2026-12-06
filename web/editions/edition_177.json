@@ -405,21 +405,72 @@
     "instagram": {
       "results": {
         "carousel": {
-          "caption": "12월 7일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 포트나이트 동접 1,943만 명 신기록 · 크킹 3 AI 대사 전면 수정 · 배그 아버지 스튜디오 파산 · 섀도우버스 AI 악용 조사 · 라이엇 3대3 축구 신작 유출\n📅 [출시] 무리: 와일드우즈 · 마인크래프트 디프 프리즈 · 건즈 오브 에스카톤 · 레이튼 교수와 증기의 신세계 · 진격의 거인 3\n✍️ [인사이트] 1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #포트나이트 #크루세이더킹즈3 #배틀그라운드 #섀도우버스 #라이엇게임즈 #GTA6 #레이튼교수 #진격의거인3 #마인크래프트 #건즈오브에스카톤 #더게임어워드 #생성형AI #게임산업 #게임트렌드 #GTPlayer"
+          "caption": "12월 7일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 포트나이트 동접 1,943만 명 신기록 · 크킹 3 AI 대사 전면 수정 · 배그 아버지 스튜디오 파산 · 섀도우버스 AI 악용 조사 · 라이엇 3대3 축구 신작 유출\n📅 [출시] 무리: 와일드우즈 · 마인크래프트 디프 프리즈 · 건즈 오브 에스카톤 · 레이튼 교수와 증기의 신세계 · 진격의 거인 3\n✍️ [인사이트] 1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #포트나이트 #크루세이더킹즈3 #배틀그라운드 #섀도우버스 #라이엇게임즈 #GTA6 #레이튼교수 #진격의거인3 #마인크래프트 #건즈오브에스카톤 #더게임어워드 #생성형AI #게임산업 #게임트렌드 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_177/card_cover.png",
+            "web/instagram/edition_177/card_news.png",
+            "web/instagram/edition_177/card_calendar.png",
+            "web/instagram/edition_177/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-07T06:11:33.181825"
     },
     "linkedin": {
       "results": {
-        "posted": false,
-        "text": "1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업 ⚡\n\n에픽게임즈의 『포트나이트』가 드레이크 가상 콘서트와 함께 동시접속자 1,943만 명이라는 역대 신기록을 달성한 가운데, 배틀로얄 장르를 개척한 브렌든 그린의 플레이어언노운 프로덕션은 자금난 끝에 지난 8월 조용히 파산 신청을 마친 사실이 드러났습니다.\n\n동시에 『크루세이더 킹즈 3』 확장팩의 AI 대사 전면 수정 약속과 『섀도우버스 월즈 비욘드』의 AI 랭킹 악용 논란까지 겹치며, 개발과 플레이 현장 모두에서 '생성형 AI 시대의 신뢰와 공정성'이 핵심 화두로 떠올랐습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 주요 출시작(『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』 등), Dr. K 인사이트 전문을 GTPlayer 177호에서 확인하세요.\nhttps://www.gtplayer.net/edition-177/\n\n#게임산업 #게임뉴스 #포트나이트 #생성형AI #크루세이더킹즈3 #배틀그라운드 #게임트렌드 #GTPlayer"
-      }
+        "posted": true,
+        "text": "1,943만 명의 포트나이트와 배그 아버지의 파산, 그리고 AI 신뢰 위기에 직면한 게임 산업 ⚡\n\n에픽게임즈의 『포트나이트』가 드레이크 가상 콘서트와 함께 동시접속자 1,943만 명이라는 역대 신기록을 달성한 가운데, 배틀로얄 장르를 개척한 브렌든 그린의 플레이어언노운 프로덕션은 자금난 끝에 지난 8월 조용히 파산 신청을 마친 사실이 드러났습니다.\n\n동시에 『크루세이더 킹즈 3』 확장팩의 AI 대사 전면 수정 약속과 『섀도우버스 월즈 비욘드』의 AI 랭킹 악용 논란까지 겹치며, 개발과 플레이 현장 모두에서 '생성형 AI 시대의 신뢰와 공정성'이 핵심 화두로 떠올랐습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 주요 출시작(『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』 등), Dr. K 인사이트 전문을 GTPlayer 177호에서 확인하세요.\nhttps://www.gtplayer.net/edition-177/\n\n#게임산업 #게임뉴스 #포트나이트 #생성형AI #크루세이더킹즈3 #배틀그라운드 #게임트렌드 #GTPlayer",
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7535451007233822721/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-07.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Sooyeon Kim님에게 1촌 신청",
+            "김수연님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-07T06:12:38.300589"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 『포트나이트』가 드레이크 가상 콘서트로 동시접속자 1,943만 명이라는 역대 신기록을 세운 가운데, 배그 아버지 브렌든 그린의 스튜디오 파산 소식과 게임계 AI 논란이 이어지고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 『포트나이트』 동접 1,943만 명 돌파 & '인피니트' 시즌 개막\n- 배틀그라운드 창시자 브렌든 그린의 플레이어언노운 프로덕션 파산·폐업 확인\n- 패러독스 『크루세이더 킹즈 3』, 확장팩 AI 대사 논란 인정 및 전면 재작성 약속\n- 사이게임즈 『섀도우버스 월즈 비욘드』, AI 악용 랭킹 1위 의혹 공식 조사\n- 라이엇 게임즈 신규 IP 3대3 아케이드 축구 게임 '그리핀' 플레이 영상 유출\n- 이번 주 신작: 『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』, 『진격의 거인 3』\n\n🏆 레딧에서 화제가 된 '딸의 생애 첫 페파 피그 플래티넘 트로피' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-177/"
-      }
+        "text": "🔥 『포트나이트』가 드레이크 가상 콘서트로 동시접속자 1,943만 명이라는 역대 신기록을 세운 가운데, 배그 아버지 브렌든 그린의 스튜디오 파산 소식과 게임계 AI 논란이 이어지고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 『포트나이트』 동접 1,943만 명 돌파 & '인피니트' 시즌 개막\n- 배틀그라운드 창시자 브렌든 그린의 플레이어언노운 프로덕션 파산·폐업 확인\n- 패러독스 『크루세이더 킹즈 3』, 확장팩 AI 대사 논란 인정 및 전면 재작성 약속\n- 사이게임즈 『섀도우버스 월즈 비욘드』, AI 악용 랭킹 1위 의혹 공식 조사\n- 라이엇 게임즈 신규 IP 3대3 아케이드 축구 게임 '그리핀' 플레이 영상 유출\n- 이번 주 신작: 『레이튼 교수와 증기의 신세계』, 『건즈 오브 에스카톤』, 『진격의 거인 3』\n\n🏆 레딧에서 화제가 된 '딸의 생애 첫 페파 피그 플래티넘 트로피' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-177/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-07T06:12:45.914317"
     }
+  },
+  "email_delivery": {
+    "edition_num": "177",
+    "date": "2026-12-07",
+    "by_lang": {
+      "ko": {
+        "sent": 7,
+        "target": 7
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 9,
+    "unique_subscribers": 7,
+    "recorded_at": "2026-12-07T06:11:08.820278"
   }
 }
