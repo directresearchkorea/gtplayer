@@ -1,0 +1,401 @@
+{
+  "num": "178",
+  "date": "2026-12-08",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-08",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_178.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Generative AI accelerating game creation and flooding digital storefronts while veteran studios weather closures and flagship core IPs endure. Composition: On the left, a glowing futuristic drafting table projects floating translucent 3D game worlds from a single hand-drawn sketch; in the center, a torrent of identical glowing game cartridges pours down toward a crowded digital bazaar gate; on the right, a heroic dark-fantasy knight stands beside a solitary illuminated studio beacon overlooking a misty horizon. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "워해머 40,000: 로그 트레이더 - 프로세셔널 오브 더 댐드",
+          "dev": "Owlcat Games",
+          "date": "12월 8일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "오울캣 게임즈의 CRPG 『워해머 40,000: 로그 트레이더』 네 번째 스토리 확장팩으로, 신규 동료와 광신자 아키타입, 격동하는 항성 궤도에 갇힌 함선 행렬을 배경으로 한 새 여정이 12월 8일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5247570/Warhammer_40000_Rogue_Trader_Processional_of_the_Damned/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "쥬라기 월드 에볼루션 3: 생추어리 확장팩",
+          "dev": "Frontier Developments",
+          "date": "12월 8일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "프론티어 디벨롭먼츠의 공룡 공원 경영 시뮬레이션 『쥬라기 월드 에볼루션 3』의 신규 확장팩으로, 공룡 생존의 미래를 다룬 새로운 보호구역 시나리오와 콘텐츠가 12월 8일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5354250/Jurassic_World_Evolution_3_Sanctuary_Expansion/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "에덴폴: 레거시 오브 더 퍼스트 워든스 (Edenfall: Legacy of the First Wardens)",
+          "dev": "Everflux Games",
+          "date": "12월 8일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "인간·늑대·라쿤·까마귀 형태로 변신해 유려한 콤보를 구사하며 영혼 여우 동료와 함께 대지의 오염을 정화하는 신비로운 액션 어드벤처 신작이 12월 8일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/2249060/Edenfall_Legacy_of_the_First_Wardens/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "레이튼 교수와 증기의 신세계 (Professor Layton and the New World of Steam)",
+          "dev": "LEVEL5 Inc.",
+          "date": "12월 9일(수)",
+          "platforms": [
+            "PC",
+            "Switch",
+            "Switch 2",
+            "PS5"
+          ],
+          "color": "#10b981",
+          "note": "누적 판매 2,000만 장을 돌파한 수수께끼 판타지 어드벤처 시리즈의 정식 신작으로, 증기 기관 도시 '스팀 바이슨'의 기이한 사건을 파헤치는 레이튼 교수와 루크의 모험이 12월 9일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "이력사서 (履歴死ョ)",
+          "dev": "ViRD",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "일손이 부족한 회사의 인사 담당자가 되어 51명의 지원자 이력서 속 30여 종의 이상 현상을 감별하고 10명을 채용해야 하는 일본 1인칭 공포 게임이 12월 10일 한국어 공식 지원과 함께 스팀에 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/064/G106439/20261207008/",
+          "source_name": "4Gamer"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 PMGC (배틀그라운드 모바일 글로벌 챔피언십)",
+          "note": "크래프톤 주최로 전 세계 39개 팀이 총상금 300만 달러를 놓고 격돌하는 최상위 글로벌 모바일 e스포츠 대회",
+          "venue": "튀르키예 이스탄불",
+          "date": "2026-11-26~2026-12-13",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323886"
+        },
+        {
+          "name": "더 게임 어워드 2026 (The Game Awards 2026)",
+          "note": "제프 케일리가 진행하며 올해의 게임(GOTY) 시상과 대형 신작 월드 프리미어가 펼쳐지는 세계 최대 규모의 연말 게임 시상식·쇼케이스",
+          "venue": "미국 로스앤젤레스 피콕 시어터",
+          "date": "2026-12-10",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-2",
+          "website": "https://thegameawards.com"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "펄어비스 『붉은사막』, DLC 제외한 본편 글로벌 누적 판매량 700만 장 돌파",
+          "source": "인벤",
+          "time": "2026-12-07",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324305"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "호요버스 『쁘띠플래닛』, AI 캐릭터 '날로' 한복 답변 논란에 \"언어 해석 오류 검토·개선 중\"",
+          "source": "인벤",
+          "time": "2026-12-07",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324304"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "구글 랩스, 제미나이 4 기반 AI 게임 제작 툴 '필로포트(Pillowfort)' 공개…실시간 수정·ZIP 추출 지원",
+          "source": "인벤",
+          "time": "2026-12-08",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324306"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "에픽게임즈 팀 스위니 대표, 『포트나이트』 AI 활용 의혹 속 \"에픽은 AI에 올인\" 재확인",
+          "source": "IGN",
+          "time": "2026-12-07",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "최근 4년간 전 세계 게임 스튜디오 200곳 이상 폐업…89%가 북미·유럽에 집중",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-07",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『GTA 6』 콘솔 선출시 여파로 스팀 11월 매출 사상 첫 역성장…신작 83%는 동접 10명 미달",
+          "source": "PC Gamer",
+          "time": "2026-12-06",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
+        },
+        {
+          "category": "release",
+          "tag": "출시",
+          "title": "겅호, 『퍼즐앤드래곤』 바탕 PC 데스크톱 방치형 디펜스 신작 『태스크바 & 드래곤즈』 12월 23일 얼리 액세스 발표",
+          "source": "Famitsu",
+          "time": "2026-12-07",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/96470"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "AI 제작 가속과 스팀 신작 83%의 침묵: '누구나 만드는 시대'에 더욱 냉혹해진 생존 법칙",
+      "intro": "구글이 스케치 한 장으로 게임을 짜주는 '필로포트'를 내놓고 에픽게임즈 팀 스위니 대표가 'AI 올인'을 선언한 사이, 호요버스 『쁘띠플래닛』은 AI 캐릭터 답변 논란에 휘말렸습니다. 같은 시각, 최근 4년간 200곳 넘는 스튜디오가 문을 닫고 스팀 신작의 83%가 동접 10명조차 넘기지 못한 현실이 수면 위로 떠올랐습니다.",
+      "points": "생성형 AI를 둘러싼 게임 제작의 속도전과 유저 신뢰의 충돌이 한층 거세지고 있습니다. 구글 랩스는 제미나이 4를 기반으로 스케치나 자연어만 입력해도 2D·3D 게임을 만들고 플레이 도중 화면을 표시해 즉시 수정·ZIP 추출까지 할 수 있는 '필로포트(Pillowfort)'를 공개했습니다. 에픽게임즈의 팀 스위니 대표 역시 『포트나이트 인피니트』 업데이트 이후 불거진 AI 아트워크·코드 활용 의혹에 대해 \"AI로 더 빠르고 나은 결과를 만들 수 있다면 무조건 쓸 것\"이라며 전폭적 도입 기조를 못 박았습니다. 반면 호요버스의 신작 『쁘띠플래닛』에서는 AI 캐릭터 '날로'가 한복을 '중국의 전통 복장'이라 답해 국내 커뮤니티의 강한 반발을 불렀고, 호요버스는 언어 해석 오류 가능성을 언급하며 긴급 개선에 나섰습니다. 제작 효율의 이면에 도사린 문화적 검수와 품질 관리 리스크가 실시간으로 드러난 사례입니다.\n\n동시에 시장의 생존 지표는 어느 때보다 냉혹한 양극화를 가리키고 있습니다. 아미르 사트바트(ASGC)의 집계에 따르면 최근 4년간 폐업한 게임 스튜디오는 200곳을 넘어섰으며(2017~2021년 58곳 대비 3배 이상 급증), 이 중 89%가 북미·유럽에 몰려 있었습니다. 폐업 스튜디오의 평균 업력은 11년, 평균 인력은 58명으로 총 2,200년이 넘는 중견 스튜디오의 축적된 조직 역량이 증발한 셈입니다. 플랫폼 쪽에서도 공급 과잉과 수요 쏠림이 극단적으로 나타났습니다. 알리네아 인사이트에 따르면 11월 스팀에는 11,127개의 신작·데모·DLC가 쏟아졌지만 83%가 동시접속자 10명 미만에 그쳤고, 콘솔로 선출시된 『GTA 6』의 여파로 스팀 11월 매출은 사상 처음으로 전년 동기 대비 역성장했습니다. 그 와중에 펄어비스 『붉은사막』이 DLC를 제외한 본편만으로 누적 700만 장을 돌파한 성과는, 탄탄한 완성도와 묵직한 코어 IP가 여전히 장기 흥행의 보증수표임을 보여줍니다.\n\n**AI가 게임을 만드는 문턱을 지울수록, 시장이 요구하는 완성도·문화적 감수성·IP 신뢰도의 기준선은 오히려 가파르게 높아지고 있습니다.** 기술로 양산할 수 없는 고유의 세계관과 플레이어와의 신뢰를 지켜내는 스튜디오만이 '공급 폭증의 시대'를 건너 다음 사이클의 승자가 될 것입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
+        "releases.0.note": "Owlcat Games' fourth story expansion for Warhammer 40,000: Rogue Trader launches on December 8, introducing a new companion, Zealot archetype, and a voyage through a drifting procession of lost vessels.",
+        "releases.0.dev": "Owlcat Games",
+        "releases.1.game": "Jurassic World Evolution 3: Sanctuary Expansion",
+        "releases.1.note": "A new major expansion for Frontier Developments' dinosaur park management sim centered on the future of dinosaur survival launches on December 8.",
+        "releases.1.dev": "Frontier Developments",
+        "releases.2.game": "Edenfall: Legacy of the First Wardens",
+        "releases.2.note": "A mystical action-adventure where you shapeshift seamlessly between human, wolf, raccoon, and raven forms alongside a spirit fox companion launches on Steam on December 8.",
+        "releases.2.dev": "Everflux Games",
+        "releases.3.game": "Professor Layton and the New World of Steam",
+        "releases.3.note": "The next mainline puzzle-fantasy entry following Professor Layton and Luke as they investigate mysterious incidents in the steam-powered city of Steam Bison launches on Steam on December 9.",
+        "releases.3.dev": "LEVEL5 Inc.",
+        "releases.4.game": "Rirekishisho",
+        "releases.4.note": "A Japanese first-person horror game where an overworked HR recruiter must screen 51 resumes filled with over 30 creepy anomalies to hire 10 candidates launches on Steam on December 10.",
+        "releases.4.dev": "ViRD",
+        "events.0.name": "2026 PMGC (PUBG Mobile Global Championship)",
+        "events.0.note": "Krafton's premier global mobile esports championship featuring 39 top teams competing for a $3 million prize pool",
+        "events.0.venue": "Istanbul, Türkiye",
+        "events.1.name": "The Game Awards 2026",
+        "events.1.note": "The year's biggest global gaming awards show and world-premiere showcase hosted by Geoff Keighley",
+        "events.1.venue": "Peacock Theater, Los Angeles, USA"
+      },
+      "briefing": {
+        "items.0.title": "Pearl Abyss's Crimson Desert Surpasses 7 Million Base-Game Copies Sold Worldwide",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-07",
+        "items.1.title": "HoYoverse Investigating AI Language Error After Petit Planet NPC Calls Hanbok 'Traditional Chinese Clothing'",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-07",
+        "items.2.title": "Google Labs Unveils Gemini 4-Powered AI Game Creation Tool 'Pillowfort' With Live Edits and ZIP Export",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-08",
+        "items.3.title": "Epic CEO Tim Sweeney Reaffirms Epic Is 'All in on AI' Amid Mounting Fortnite Accusations",
+        "items.3.source": "IGN",
+        "items.3.time": "2026-12-07",
+        "items.4.title": "Over 200 Game Studios Have Closed in the Past Four Years, With 89% in North America and Europe",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-07",
+        "items.5.title": "GTA 6 Console Launch Drives Steam's First-Ever YoY November Revenue Dip as 83% of New Releases Fail to Hit 10 CCU",
+        "items.5.source": "PC Gamer",
+        "items.5.time": "2026-12-06",
+        "items.6.title": "GungHo Announces Free-to-Play Desktop Idle Defense Game 'Taskbar & Dragons' Based on Puzzle & Dragons, Launching Dec 23",
+        "items.6.source": "Famitsu",
+        "items.6.time": "2026-12-07"
+      },
+      "drk": {
+        "title": "Faster AI Creation vs. 83% of Steam Releases Below 10 CCU: Survival Rules Tighten in an Era of Infinite Supply",
+        "intro": "On the same day Google unveiled Pillowfort to build games from a single sketch and Epic CEO Tim Sweeney declared the company 'all in on AI,' HoYoverse's Petit Planet ran into backlash over an AI NPC's cultural blunder. Meanwhile, data showing 200+ studio closures in four years and 83% of new Steam releases failing to reach 10 concurrent players underscores just how unforgiving the market has become.",
+        "points": "The clash between AI-driven production speed and player trust is intensifying across the industry. Google Labs introduced Pillowfort, a Gemini 4-powered tool that turns sketches or natural-language prompts into playable 2D and 3D games with live in-play annotations and full ZIP project exports. Epic Games CEO Tim Sweeney also doubled down in response to player criticism over suspected AI assets and code in Fortnite Infinite, stating that Epic will use AI wherever it makes development 'better and faster.' Yet the reputational hazards of unvetted automation surfaced immediately in HoYoverse's Petit Planet, where an AI character named Nalo mistakenly described Korea's traditional hanbok as Chinese attire, prompting an urgent review over alleged language-parsing errors.\n\nAt the same time, structural data reveals severe market polarization. According to figures shared by Amir Satvat's ASGC, more than 200 game studios have shut down over the past four years—more than triple the 58 closures recorded between 2017 and 2021—with 89% located in North America and Europe. Those shuttered studios averaged 11 years in operation and 58 employees, wiping out over 2,200 studio-years of institutional craft. On PC storefronts, Alinea Insight data shows 11,127 new games, demos, and DLC hit Steam in November, yet 83% failed to reach even 10 concurrent players, while GTA 6's console-only launch caused Steam's first-ever year-over-year November revenue decline. Against that backdrop, Pearl Abyss's Crimson Desert crossing 7 million base-game copies sold proves that high-craft flagship IPs still command enduring staying power.\n\n**The easier AI makes it to generate a game, the steeper the bar becomes for quality, cultural rigor, and earned player trust.** Studios that survive this wave of oversupply will be the ones defending distinctive worlds and human judgment rather than chasing raw output volume."
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
+        "releases.0.note": "Owlcat GamesのCRPG『Warhammer 40,000: Rogue Trader』第4弾ストーリー拡張パック。新たな仲間と狂信者アーキタイプ、迷える宇宙船の行列をめぐる冒険が12月8日に配信されます。",
+        "releases.0.dev": "Owlcat Games",
+        "releases.1.game": "ジュラシック・ワールド・エボリューション3：サンクチュアリ拡張パック",
+        "releases.1.note": "Frontier Developmentsによる恐竜パーク経営シミュレーション『ジュラシック・ワールド・エボリューション3』の新たな保護区シナリオを収録した拡張パックが12月8日に発売されます。",
+        "releases.1.dev": "Frontier Developments",
+        "releases.2.game": "Edenfall: Legacy of the First Wardens",
+        "releases.2.note": "人間・オオカミ・アライグマ・カラスへと自在に変身しながら連続コンボを繰り出し、精霊のキツネとともに汚染された大地を浄化するアクションアドベンチャーが12月8日にSteamで発売されます。",
+        "releases.2.dev": "Everflux Games",
+        "releases.3.game": "レイトン教授と蒸気の新世界",
+        "releases.3.note": "累計出荷2,000万本超のナゾトキ・ファンタジーアドベンチャー最新作として、蒸気機関が発展した都市「スチーム・バイソン」の怪事件にレイトン教授とルークが挑む冒険が12月9日にSteamで発売されます。",
+        "releases.3.dev": "レベルファイブ",
+        "releases.4.game": "履歴死ョ",
+        "releases.4.note": "人手不足の会社の人事担当となり、51人分の履歴書に潜む30種以上の怪異を見抜きながら10人を採用する日本発の一人称ホラーゲームが12月10日にSteamで発売されます。",
+        "releases.4.dev": "ViRD",
+        "events.0.name": "2026 PMGC（PUBG Mobile Global Championship）",
+        "events.0.note": "KRAFTON主催で世界39チームが賞金総額300万ドルを懸けて競う『PUBG MOBILE』最高峰のグローバルeスポーツ大会",
+        "events.0.venue": "トルコ・イスタンブール",
+        "events.1.name": "The Game Awards 2026",
+        "events.1.note": "ジェフ・キーリー氏が司会を務め、年間最優秀ゲーム（GOTY）表彰と大型新作の世界初公開が行われる世界最大級の年末ゲーム祭典",
+        "events.1.venue": "米国ロサンゼルス・ピーコック・シアター"
+      },
+      "briefing": {
+        "items.0.title": "パールアビス『赤い砂漠』、DLCを除く本編の全世界累計販売本数が700万本を突破",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-07",
+        "items.1.title": "HoYoverse『プチプラネット』、AIキャラの韓服をめぐる回答波紋に「言語解釈の誤りを検証・改善中」",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-07",
+        "items.2.title": "Google Labs、Gemini 4基盤のAIゲーム制作ツール「Pillowfort」を公開…リアルタイム修正やZIP書き出しに対応",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-08",
+        "items.3.title": "Epic Gamesティム・スウィーニーCEO、『フォートナイト』AI活用疑惑のなかで「EpicはAIにオールイン」と明言",
+        "items.3.source": "IGN",
+        "items.3.time": "2026-12-07",
+        "items.4.title": "過去4年間で世界のゲームスタジオ200社以上が閉鎖…89%が北米・欧州に集中",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-07",
+        "items.5.title": "『GTA 6』コンソール先行発売の余波でSteam11月売上が初の前年割れ…新作の83%は同時接続10人未満",
+        "items.5.source": "PC Gamer",
+        "items.5.time": "2026-12-06",
+        "items.6.title": "ガンホー、『パズドラ』シリーズのPCデスクトップ常駐型放置ディフェンス新作『タスクバー＆ドラゴンズ』を12月23日に配信へ",
+        "items.6.source": "ファミ通.com",
+        "items.6.time": "2026-12-07"
+      },
+      "drk": {
+        "title": "AIによる制作加速とSteam新作83%の沈黙：「誰でも作れる時代」に厳しさを増す生存法則",
+        "intro": "Googleがスケッチ1枚からゲームを作れる「Pillowfort」を公開し、Epic Gamesのティム・スウィーニーCEOが「AIにオールイン」と宣言した一方、HoYoverseの『プチプラネット』はAIキャラの回答をめぐる炎上に直面しました。さらに過去4年間で200社超のスタジオが閉鎖し、Steam新作の83%が同時接続10人に届かない厳しい市場データも浮き彫りになっています。",
+        "points": "生成AIをめぐるゲーム開発のスピード競争と、プレイヤーの信頼維持との衝突がいっそう激しさを増しています。Google LabsはGemini 4をベースに、手描きスケッチや自然言語から2D・3Dゲームを生成し、テストプレイ中に画面上で直接修正やZIP書き出しまで行える「Pillowfort」を発表しました。Epic Gamesのティム・スウィーニーCEOも、『フォートナイト インフィニット』をめぐるAIアセット・コード活用への批判に対し「より速く良いものが作れるならAIを全面的に使う」と強気の方針を再確認しています。その一方でHoYoverseの新作『プチプラネット』では、ゲーム内AIキャラが韓国の伝統衣装・韓服を中国の伝統衣装と答えたことで韓国コミュニティから強い反発を受け、同社は言語解釈エラーの有無を調査し改善を進めると表明しました。効率化を急ぐ裏で、文化的監修や品質管理の危うさが露呈した格好です。\n\n同時に、市場の生存指標はかつてないほど冷徹な二極化を示しています。アミール・サトヴァット氏（ASGC）の調査によると、過去4年間に閉鎖されたゲームスタジオは200社を超え（2017～2021年の58社から3倍以上に急増）、その89%が北米と欧州に集中しました。閉鎖スタジオの平均存続年数は11年、平均従業員数は58人に上り、通算2,200年分以上の組織的な開発知見が失われた計算です。ストアフロント側でも供給過多と需要集中が極端化しており、Alinea Insightのデータでは11月のSteam新規登録（本編・体験版・DLC含む）1万1,127本のうち83%が同時接続10人未満にとどまったほか、コンソール先行の『GTA 6』の影響でSteamの11月売上は統計開始以来初めて前年同月を下回りました。こうしたなかでパールアビスの『赤い砂漠』がDLCを除いた本編のみで累計700万本を突破したことは、骨太な大型IPと確かな完成度がいまなお長期ヒットの原動力であることを証明しています。\n\n**AIがゲーム制作の参入障壁を下げるほど、市場が求める完成度・文化的配慮・IPへの信頼基準はむしろ急激に引き上げられています。** 大量供給の波に飲み込まれず、人の手による独自の世界観とユーザーとの信頼を守り抜くスタジオこそが、次のサイクルを生き残るでしょう。"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "붉은사막 700만 장 돌파, 구글 AI 게임 툴 & 스팀 신작 83% 동접 10명 미달 ⚡",
+    "en": "Crimson Desert Hits 7M Sales, Google AI Game Tool & 83% of New Steam Games Under 10 CCU ⚡",
+    "ja": "『赤い砂漠』700万本突破、GoogleのAIゲーム制作ツール＆Steam新作83%が同接10人未満 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "펄어비스 『붉은사막』이 본편 700만 장을 돌파한 가운데, 구글 AI 게임 툴 '필로포트' 공개와 에픽의 'AI 올인' 선언, 스팀 신작 83% 동접 10명 미달 통계까지 오늘의 핵심 게임 산업 이슈를 정리했습니다! 🎮⚡\nhttps://www.gtplayer.net/edition-178/\n#붉은사막 #게임산업 #생성형AI #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 8일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 붉은사막 본편 700만 장 돌파 · 쁘띠플래닛 AI 한복 논란 · 구글 AI 게임 툴 '필로포트' 공개 · 팀 스위니 \"AI에 올인\" · 스팀 신작 83% 동접 10명 미달\n📅 [출시] 워해머 40K 로그 트레이더 DLC · 쥬라기 월드 에볼루션 3 확장팩 · 에덴폴 · 레이튼 교수와 증기의 신세계 · 이력사서\n✍️ [인사이트] AI 제작 가속과 스팀 신작 83%의 침묵: '누구나 만드는 시대'에 더욱 냉혹해진 생존 법칙\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #붉은사막 #펄어비스 #쁘띠플래닛 #구글AI #필로포트 #포트나이트 #에픽게임즈 #GTA6 #레이튼교수 #워해머40K #이력사서 #태스크바앤드래곤즈 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "AI 제작 가속과 스팀 신작 83%의 침묵: '누구나 만드는 시대'에 더욱 냉혹해진 게임 산업 생존 법칙 ⚡\n\n구글 랩스가 스케치 한 장으로 2D·3D 게임을 만들고 실시간 수정할 수 있는 제미나이 4 기반 툴 '필로포트(Pillowfort)'를 공개하고, 에픽게임즈 팀 스위니 CEO가 『포트나이트』 내 AI 활용 논란 속에서도 \"AI에 올인\"을 재확인했습니다. 반면 호요버스 『쁘띠플래닛』은 AI 캐릭터의 한복 답변 오류로 문화적 신뢰 리스크를 드러냈습니다.\n\n동시에 시장의 생존 통계는 더욱 냉혹해지고 있습니다. 최근 4년간 폐업한 스튜디오가 200곳을 넘어 평균 업력 11년의 중견 조직 역량이 사라졌고, 11월 스팀에 쏟아진 신작·DLC 11,127개 중 83%는 동시접속자 10명조차 넘기지 못했습니다. 그 속에서 펄어비스 『붉은사막』은 본편만으로 700만 장 판매를 돌파하며 탄탄한 코어 IP의 저력을 증명했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #붉은사막 #생성형AI #스팀 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-178/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 펄어비스 『붉은사막』이 DLC 제외 본편만으로 700만 장 판매를 돌파한 가운데, 게임 업계는 생성형 AI 가속과 스팀 신작 83% 동접 10명 미달이라는 공급 과잉의 파도를 동시에 맞고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』, 본편 글로벌 누적 판매량 700만 장 돌파\n- 호요버스 『쁘띠플래닛』, AI 캐릭터 한복 답변 논란에 \"언어 해석 오류 개선 중\"\n- 구글 랩스, 제미나이 4 기반 AI 게임 제작 툴 '필로포트(Pillowfort)' 공개\n- 에픽게임즈 팀 스위니 대표, 『포트나이트』 논란 속 \"에픽은 AI에 올인\" 재확인\n- 최근 4년간 전 세계 게임 스튜디오 200곳 이상 폐업 (북미·유럽 89%)\n- 스팀 11월 신작·DLC 11,127개 중 83% 동접 10명 미달 & GTA 6 여파로 11월 매출 첫 역성장\n- 겅호 『퍼즐앤드래곤』 바탕 PC 방치형 신작 『태스크바 & 드래곤즈』 발표\n\n🎮 이번 주 신작 캘린더(『레이튼 교수와 증기의 신세계』, 『이력사서』 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-178/"
+      }
+    }
+  }
+}
