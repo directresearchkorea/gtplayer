@@ -380,22 +380,73 @@
       "results": {
         "carousel": {
           "caption": "12월 8일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 붉은사막 본편 700만 장 돌파 · 쁘띠플래닛 AI 한복 논란 · 구글 AI 게임 툴 '필로포트' 공개 · 팀 스위니 \"AI에 올인\" · 스팀 신작 83% 동접 10명 미달\n📅 [출시] 워해머 40K 로그 트레이더 DLC · 쥬라기 월드 에볼루션 3 확장팩 · 에덴폴 · 레이튼 교수와 증기의 신세계 · 이력사서\n✍️ [인사이트] AI 제작 가속과 스팀 신작 83%의 침묵: '누구나 만드는 시대'에 더욱 냉혹해진 생존 법칙\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #붉은사막 #펄어비스 #쁘띠플래닛 #구글AI #필로포트 #포트나이트 #에픽게임즈 #GTA6 #레이튼교수 #워해머40K #이력사서 #태스크바앤드래곤즈 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_178/card_cover.png",
+            "web/instagram/edition_178/card_news.png",
+            "web/instagram/edition_178/card_calendar.png",
+            "web/instagram/edition_178/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-08T06:10:56.038615"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "AI 제작 가속과 스팀 신작 83%의 침묵: '누구나 만드는 시대'에 더욱 냉혹해진 게임 산업 생존 법칙 ⚡\n\n구글 랩스가 스케치 한 장으로 2D·3D 게임을 만들고 실시간 수정할 수 있는 제미나이 4 기반 툴 '필로포트(Pillowfort)'를 공개하고, 에픽게임즈 팀 스위니 CEO가 『포트나이트』 내 AI 활용 논란 속에서도 \"AI에 올인\"을 재확인했습니다. 반면 호요버스 『쁘띠플래닛』은 AI 캐릭터의 한복 답변 오류로 문화적 신뢰 리스크를 드러냈습니다.\n\n동시에 시장의 생존 통계는 더욱 냉혹해지고 있습니다. 최근 4년간 폐업한 스튜디오가 200곳을 넘어 평균 업력 11년의 중견 조직 역량이 사라졌고, 11월 스팀에 쏟아진 신작·DLC 11,127개 중 83%는 동시접속자 10명조차 넘기지 못했습니다. 그 속에서 펄어비스 『붉은사막』은 본편만으로 700만 장 판매를 돌파하며 탄탄한 코어 IP의 저력을 증명했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #붉은사막 #생성형AI #스팀 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-178/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-178/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7535813242481434624/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-08.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "이상영님에게 1촌 신청",
+            "Yemin Shin님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-08T06:12:09.620252"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 펄어비스 『붉은사막』이 DLC 제외 본편만으로 700만 장 판매를 돌파한 가운데, 게임 업계는 생성형 AI 가속과 스팀 신작 83% 동접 10명 미달이라는 공급 과잉의 파도를 동시에 맞고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』, 본편 글로벌 누적 판매량 700만 장 돌파\n- 호요버스 『쁘띠플래닛』, AI 캐릭터 한복 답변 논란에 \"언어 해석 오류 개선 중\"\n- 구글 랩스, 제미나이 4 기반 AI 게임 제작 툴 '필로포트(Pillowfort)' 공개\n- 에픽게임즈 팀 스위니 대표, 『포트나이트』 논란 속 \"에픽은 AI에 올인\" 재확인\n- 최근 4년간 전 세계 게임 스튜디오 200곳 이상 폐업 (북미·유럽 89%)\n- 스팀 11월 신작·DLC 11,127개 중 83% 동접 10명 미달 & GTA 6 여파로 11월 매출 첫 역성장\n- 겅호 『퍼즐앤드래곤』 바탕 PC 방치형 신작 『태스크바 & 드래곤즈』 발표\n\n🎮 이번 주 신작 캘린더(『레이튼 교수와 증기의 신세계』, 『이력사서』 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-178/"
-      }
+        "text": "🔥 펄어비스 『붉은사막』이 DLC 제외 본편만으로 700만 장 판매를 돌파한 가운데, 게임 업계는 생성형 AI 가속과 스팀 신작 83% 동접 10명 미달이라는 공급 과잉의 파도를 동시에 맞고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『붉은사막』, 본편 글로벌 누적 판매량 700만 장 돌파\n- 호요버스 『쁘띠플래닛』, AI 캐릭터 한복 답변 논란에 \"언어 해석 오류 개선 중\"\n- 구글 랩스, 제미나이 4 기반 AI 게임 제작 툴 '필로포트(Pillowfort)' 공개\n- 에픽게임즈 팀 스위니 대표, 『포트나이트』 논란 속 \"에픽은 AI에 올인\" 재확인\n- 최근 4년간 전 세계 게임 스튜디오 200곳 이상 폐업 (북미·유럽 89%)\n- 스팀 11월 신작·DLC 11,127개 중 83% 동접 10명 미달 & GTA 6 여파로 11월 매출 첫 역성장\n- 겅호 『퍼즐앤드래곤』 바탕 PC 방치형 신작 『태스크바 & 드래곤즈』 발표\n\n🎮 이번 주 신작 캘린더(『레이튼 교수와 증기의 신세계』, 『이력사서』 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-178/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-08T06:12:17.312265"
     }
+  },
+  "email_delivery": {
+    "edition_num": "178",
+    "date": "2026-12-08",
+    "by_lang": {
+      "ko": {
+        "sent": 7,
+        "target": 7
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 9,
+    "unique_subscribers": 7,
+    "recorded_at": "2026-12-08T06:10:30.399948"
   }
 }
