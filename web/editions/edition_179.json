@@ -397,22 +397,73 @@
       "results": {
         "carousel": {
           "caption": "12월 9일 오늘의 게임 소식 🎮\n\n📰 [뉴스] GTA 6 삼성 스마트 TV 클라우드 지원 · 본파이어 스튜디오 폐업 · 영국 16세 미만 트위치·디스코드 차단 · 규제합리화위 게임업계 9대 과제 접수 · 라이엇 로블록스 신작 2종 출시 · 사이게임즈 5종 긴급 점검\n📅 [출시] 진격의 거인 3 · 레이튼 교수와 증기의 신세계 · 오버워치 시즌 6 · 워프레임: 타우 · 시티스테이트 메트로폴리스\n✍️ [인사이트] 콘솔 밖으로 넘치는 유통 혁명과 막히는 홍보 관문: '본파이어 폐업'이 던진 생존의 역설\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #GTA6 #클라우드게이밍 #본파이어스튜디오 #라이엇게임즈 #로블록스 #사이게임즈 #오버워치 #워프레임 #레이튼교수 #진격의거인3 #레이맨레전드리톨드 #게임산업 #게임트렌드 #더게임어워드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_179/card_cover.png",
+            "web/instagram/edition_179/card_news.png",
+            "web/instagram/edition_179/card_calendar.png",
+            "web/instagram/edition_179/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: Manual verification required via Instagram native challenge flow. This checkpoint is not handled by challenge_code_handler or change_password_handler; complete it in the official Instagram app or web flow on a trusted device. Retry with the same saved client settings, device identifiers, and proxy/IP. | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-09T06:10:51.014737"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "콘솔 밖으로 넘치는 유통 혁명과 막히는 홍보 관문: '본파이어 폐업'이 던진 생존의 역설 ⚡\n\n『GTA 6』가 삼성 스마트 TV와 Xbox 클라우드 게이밍을 통해 콘솔 없이 플레이할 수 있게 되고, 라이엇 게임즈가 로블록스에 『LoL』·『TFT』 기반 신작 2종을 선보이며 게임 유통의 물리적 경계가 빠르게 허물어지고 있습니다.\n\n하지만 시장 안착의 문턱은 더욱 높아졌습니다. 전 블리자드 CCO 롭 팔도가 설립한 본파이어 스튜디오가 자금 고갈로 폐업 및 『알케론』 서비스 종료를 발표했고, 영국은 16세 미만 SNS 금지법에서 게임은 제외하면서도 정작 게임 홍보와 커뮤니티의 핵심 통로인 유튜브·트위치·디스코드를 차단하기로 했습니다. 한편 국내에서는 규제합리화위원회가 게임업계 9대 과제 개선에 착수했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #GTA6 #클라우드게이밍 #로블록스 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-179/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-179/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536175609593630722/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-09.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "MIN JEONG KIM님에게 1촌 신청",
+            "Ramy Helmy님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-09T06:12:02.531006"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 『GTA 6』가 삼성 스마트 TV·Xbox 클라우드로 콘솔 없이 플레이를 지원하는 가운데, 전 블리자드 CCO의 본파이어 스튜디오는 자금 고갈로 폐업을 발표했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 대통령직속 규제합리화위, 게임업계 9대 규제 개선 과제 착수\n- 라이엇 게임즈, 『LoL』·『TFT』 기반 로블록스 신작 2종 9일 글로벌 무료 출시\n- 『클라나드』·『헤븐 번즈 레드』 마에다 준 별세 (향년 52세)\n- 사이게임즈 『우마무스메』·『그랑블루 판타지』 등 5개 타이틀 무단 접속 여파 긴급 점검\n- 전 블리자드 CCO 롭 팔도의 '본파이어 스튜디오' 폐업…『알케론』 31일 종료\n- 『GTA 6』, 삼성 스마트 TV·Xbox 클라우드 게이밍 콘솔 없이 플레이 지원\n- 영국 16세 미만 SNS 금지법, 게임 제외하되 유튜브·트위치·디스코드 차단\n\n🎮 오늘 출시되는 『진격의 거인 3』·『레이튼 교수와 증기의 신세계』·『오버워치 시즌 6』 소식과 수요일 OST 추천, Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-179/"
-      }
+        "text": "🔥 『GTA 6』가 삼성 스마트 TV·Xbox 클라우드로 콘솔 없이 플레이를 지원하는 가운데, 전 블리자드 CCO의 본파이어 스튜디오는 자금 고갈로 폐업을 발표했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 대통령직속 규제합리화위, 게임업계 9대 규제 개선 과제 착수\n- 라이엇 게임즈, 『LoL』·『TFT』 기반 로블록스 신작 2종 9일 글로벌 무료 출시\n- 『클라나드』·『헤븐 번즈 레드』 마에다 준 별세 (향년 52세)\n- 사이게임즈 『우마무스메』·『그랑블루 판타지』 등 5개 타이틀 무단 접속 여파 긴급 점검\n- 전 블리자드 CCO 롭 팔도의 '본파이어 스튜디오' 폐업…『알케론』 31일 종료\n- 『GTA 6』, 삼성 스마트 TV·Xbox 클라우드 게이밍 콘솔 없이 플레이 지원\n- 영국 16세 미만 SNS 금지법, 게임 제외하되 유튜브·트위치·디스코드 차단\n\n🎮 오늘 출시되는 『진격의 거인 3』·『레이튼 교수와 증기의 신세계』·『오버워치 시즌 6』 소식과 수요일 OST 추천, Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-179/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-09T06:12:09.909631"
     }
+  },
+  "email_delivery": {
+    "edition_num": "179",
+    "date": "2026-12-09",
+    "by_lang": {
+      "ko": {
+        "sent": 7,
+        "target": 7
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 9,
+    "unique_subscribers": 7,
+    "recorded_at": "2026-12-09T06:10:26.884280"
   }
 }
