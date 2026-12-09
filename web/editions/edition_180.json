@@ -402,22 +402,67 @@
             "web/instagram/edition_180/card_calendar.png",
             "web/instagram/edition_180/card_drk.png"
           ],
-          "posted": false
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-10T06:11:27.071900"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "디스크 종말과 AI 개발 논쟁의 갈림길: '효율의 유혹'과 '인간의 서사' 사이에서 ⚡\n\n소니가 2028년 1월 플레이스테이션 신작 물리 디스크 생산 종료를 앞두고 2027년 12월 1일을 최종 발주 마감일로 확정했습니다. 같은 날 PC 디지털 유통의 핵심인 밸브의 스팀 반독점 집단소송은 5년 10개월 만에 2027년 5월 배심원 재판 일정이 잡히며 플랫폼 지배력을 둘러싼 변곡점을 맞았습니다.\n\n제작 현장에서는 AI 도입을 둔 온도 차가 선명하게 드러났습니다. 『레이맨 레전드 리톨드』 내부에서 경영진의 AI 전략을 비판하는 개발진 이스터에그가 발견된 가운데, 패러독스 개발진은 클로드(Claude) 활용을 옹호했고 CDPR은 \"유저가 경험하는 모든 것은 인간이 만든다\"며 선을 그었습니다. 한편 넥슨은 강대현 대표를 차기 수장으로 내정하며 핵심 IP와 AI 결합을 선언했고, 펄어비스 『도깨비』는 5년 만의 티저로 팬들의 기대를 다시 모았습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #플레이스테이션 #넥슨 #도깨비 #게임트렌드 #AI게임개발 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-180/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-180/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536538150924492802/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-10.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "조규진님에게 1촌 신청",
+            "Minhee Kim님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-10T06:12:38.013722"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 소니가 2028년 PS 신작 패키지 디스크 생산 종료를 앞두고 최종 발주 마감을 못 박은 가운데, 펄어비스 『도깨비』가 5년 만의 깜짝 티저로 돌아왔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『도깨비』 5년 만의 깜짝 티저 공개…16일 오후 11시 새 게임플레이 예고\n- 넥슨, 차기 대표이사에 강대현 넥슨코리아 대표 내정…핵심 IP·AI 결합 강조\n- 소니, PS 신작 디스크 발주 마감 2027년 12월 1일로 확정 (2028년 1월 생산 종료)\n- 소니 뮤직 엔터테인먼트, 겅호 지분 22.9% 인수 완료…최대주주 등극\n- DeNA·라이엇 게임즈, 2027년 '발로란트 e스포츠 재팬' 공식 대회 공동 개최\n- 패러독스 AI 도입 논란 속 클로드 활용 옹호 vs CDPR '창작 영역 불허' 선 긋기\n- 밸브 스팀 반독점 집단소송, 5년 10개월 만에 2027년 5월 배심원 재판 돌입\n\n🎮 『패스 오브 엑자일 2』 1.0 정식 출시와 목요일 추천 트레일러(『도깨비』 2026 티저), Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-180/"
-      }
+        "text": "🔥 소니가 2028년 PS 신작 패키지 디스크 생산 종료를 앞두고 최종 발주 마감을 못 박은 가운데, 펄어비스 『도깨비』가 5년 만의 깜짝 티저로 돌아왔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『도깨비』 5년 만의 깜짝 티저 공개…16일 오후 11시 새 게임플레이 예고\n- 넥슨, 차기 대표이사에 강대현 넥슨코리아 대표 내정…핵심 IP·AI 결합 강조\n- 소니, PS 신작 디스크 발주 마감 2027년 12월 1일로 확정 (2028년 1월 생산 종료)\n- 소니 뮤직 엔터테인먼트, 겅호 지분 22.9% 인수 완료…최대주주 등극\n- DeNA·라이엇 게임즈, 2027년 '발로란트 e스포츠 재팬' 공식 대회 공동 개최\n- 패러독스 AI 도입 논란 속 클로드 활용 옹호 vs CDPR '창작 영역 불허' 선 긋기\n- 밸브 스팀 반독점 집단소송, 5년 10개월 만에 2027년 5월 배심원 재판 돌입\n\n🎮 『패스 오브 엑자일 2』 1.0 정식 출시와 목요일 추천 트레일러(『도깨비』 2026 티저), Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-180/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-10T06:12:45.464579"
     }
+  },
+  "email_delivery": {
+    "edition_num": "180",
+    "date": "2026-12-10",
+    "by_lang": {
+      "ko": {
+        "sent": 7,
+        "target": 7
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 9,
+    "unique_subscribers": 7,
+    "recorded_at": "2026-12-10T06:11:17.650274"
   }
 }
