@@ -1,0 +1,423 @@
+{
+  "num": "180",
+  "date": "2026-12-10",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_180.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: A dramatic split between physical console heritage fading away and a fierce clash inside game studios over artificial intelligence versus human craftsmanship. Composition: On the left, luminous optical game discs dissolve into floating golden digital data streams above a sleek dark console monolith; in the center, human game artists and developers stand around glowing holographic storyboards and vibrant creature-collecting fantasy streetscapes illuminated by warm amber light; on the right, cold cyan neural network lattices and legal scales hover beside towering digital storefront gates. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "패스 오브 엑자일 2 (Path of Exile 2 1.0)",
+          "dev": "Grinding Gear Games",
+          "date": "12월 12일(토)",
+          "platforms": [
+            "PC",
+            "Mac",
+            "PS5",
+            "Xbox"
+          ],
+          "color": "#10b981",
+          "note": "약 2년간의 앞서 해보기를 마치고 액트 5~6, 신규 클래스 섀도우·듀얼리스트, 3만 6천 단어 분량의 대규모 밸런스 개편을 담은 1.0 정식 무료 버전이 한국시간 12월 12일 새벽(북미 11일) 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+          "source_name": "IGN"
+        },
+        {
+          "category": "release",
+          "game": "닌자 베이스볼 리그맨: 베이시스 로디드 (Ninja Baseball Bat Man: Bases Loaded)",
+          "dev": "시티 커넥션 / 아이렘",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox",
+            "Switch 2"
+          ],
+          "color": "#10b981",
+          "note": "1993년 오락실 명작 야구 벨트스크롤 액션을 현대적으로 재해석해 고난도 모드 '클라이맥스 시즌', 신규 플레이어블 캐릭터 '핑크', 최대 4인 로컬 협동 플레이를 담아 12월 10일 정식 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785228",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "A Wasteland Full of Cats",
+          "dev": "Devcats",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC",
+            "Linux"
+          ],
+          "color": "#10b981",
+          "note": "베데스다와의 협업으로 『폴아웃』 시리즈를 연상시키는 황무지 볼트 밖에서 길 잃은 고양이 동료들을 찾는 숨은 그림 찾기 어드벤처가 12월 10일 스팀에 출시되며 수익금 일부가 동물 보호 단체에 기부됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.4gamer.net/games/065/G106566/20261210003/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "update",
+          "game": "아세토 코르사 에보 버전 0.10 (Assetto Corsa EVO)",
+          "dev": "KUNOS Simulazioni / 505 Games",
+          "date": "12월 9일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "뉘르부르크링 일대를 자유롭게 주행할 수 있는 '프리 로밍' 첫 오픈월드 구역과 페라리 푸로산게 등 신규 차량 6종이 포함된 대형 업데이트 버전 0.10이 적용되었습니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.4gamer.net/games/813/G081347/20261209055/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "윈터 리조트 시뮬레이터 3 (Winter Resort Simulator 3)",
+          "dev": "Simuverse Interactive / Aerosoft",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "스키 리프트 운행과 슬로프 정설, 제설 관리까지 겨울 리조트 운영 전반을 시리즈 최대 규모 설원 월드에서 싱글·멀티플레이로 즐길 수 있는 시뮬레이션 신작이 12월 10일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3764730/Winter_Resort_Simulator_3/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "더 게임 어워드 2026 (The Game Awards 2026)",
+          "note": "제프 케일리가 진행하며 올해의 게임(GOTY) 시상과 대형 신작 월드 프리미어가 펼쳐지는 세계 최대 규모의 연말 게임 시상식·쇼케이스",
+          "venue": "미국 로스앤젤레스 피콕 시어터",
+          "date": "2026-12-10",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-Day",
+          "website": "https://thegameawards.com"
+        },
+        {
+          "name": "2026 PMGC (배틀그라운드 모바일 글로벌 챔피언십)",
+          "note": "크래프톤 주최로 전 세계 39개 팀이 총상금 300만 달러를 놓고 격돌하는 최상위 글로벌 모바일 e스포츠 대회",
+          "venue": "튀르키예 이스탄불",
+          "date": "2026-11-26~2026-12-13",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323886"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "펄어비스 『도깨비』 5년 만의 깜짝 티저 공개…16일 오후 11시 새 게임플레이 영상 예고",
+          "source": "인벤",
+          "time": "2026-12-09",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324389"
+        },
+        {
+          "category": "hr",
+          "tag": "인사이동",
+          "title": "넥슨, 차기 대표이사에 강대현 넥슨코리아 대표 내정…\"핵심 IP와 AI 결합해 성장 도모\"",
+          "source": "인벤",
+          "time": "2026-12-09",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324381"
+        },
+        {
+          "category": "ma",
+          "tag": "인수합병",
+          "title": "소니 뮤직 엔터테인먼트, 겅호 온라인 엔터테인먼트 지분 22.9% 인수 완료…최대주주 등극",
+          "source": "4Gamer",
+          "time": "2026-12-09",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/999/G999905/20261209032/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "DeNA·라이엇 게임즈, '발로란트 e스포츠 재팬' 파트너십 합의…2027년 공식 대회 공동 개최",
+          "source": "4Gamer",
+          "time": "2026-12-09",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/482/G048234/20261209027/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "소니, PS 신작 패키지 디스크 발주 마감 2027년 12월 1일로 확정…2028년 1월 생산 종료 수순",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-09",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "패러독스 개발진, 『EU5』·『CK3』 AI 도입 논란 속 클로드 활용 옹호…\"기업 탐욕 아닌 일자리 지키기\"",
+          "source": "PC Gamer",
+          "time": "2026-12-09",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
+        },
+        {
+          "category": "legal",
+          "tag": "법률",
+          "title": "밸브 상대로 제기된 스팀 반독점 집단소송, 5년 10개월 만에 2027년 5월 배심원 재판 돌입",
+          "source": "PC Gamer",
+          "time": "2026-12-09",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "디스크 종말과 AI 개발 논쟁의 갈림길: '효율의 유혹'과 '인간의 서사' 사이에서",
+      "intro": "소니가 플레이스테이션 신작 패키지 디스크 발주 마감일을 2027년 12월 1일로 못 박으며 실물 미디어 시대의 종언을 고한 날, 게임업계 내부에서는 AI 개발 도입을 둘러싼 거센 논쟁이 정면으로 충돌했습니다. 유통 인프라가 디지털 일극 체제로 재편되는 가운데, 제작 현장에서는 '도구로서의 효율'과 '인간 창작의 정통성'을 가르는 선 긋기가 치열해지고 있습니다.",
+      "points": "플랫폼 지형은 실물 유통의 퇴장과 디지털 독점에 대한 견제가 동시에 교차하는 분기점에 섰습니다. 소니는 2028년 1월 신작 물리 디스크 생산 종료를 앞두고 2027년 12월 1일을 최종 발주 시한으로 통보하며 완전 디지털 생태계로의 전환을 가속화했습니다. 반면 PC 디지털 유통의 절대 강자 밸브는 울프파이어 게임즈가 2021년 제기해 약 3만 2,000개 개발사·퍼블리셔가 참여한 스팀 30% 수수료·가격 정책 반독점 집단소송이 5년 10개월 만에 2027년 5월 배심원 재판으로 향하게 되면서, 플랫폼 지배력을 둘러싼 법적 심판대에 오르게 됐습니다.\n\n제작 현장에서는 AI 기술 도입을 둘러싼 업계의 온도 차가 적나라하게 드러났습니다. 유비소프트가 최근 출시한 『레이맨 레전드 리톨드』에서는 AI 전담 자회사 '마더브레인' 설립 기조와 경영진을 겨냥해 \"인간의 열정은 AI가 재현할 수 없다\"고 비판하는 개발자 이스터에그가 발견돼 파장을 일으켰습니다. 반대로 패러독스 인터랙티브는 『크루세이더 킹즈 3』 DLC 논란 이후 『유로파 유니버설리스 5』 디렉터가 일자리를 지키기 위한 클로드(Claude) 활용을 직접 옹호하고 내부 검수 강화를 약속했고, CD 프로젝트 레드(CDPR)는 내부 효율화 도구는 개발하되 \"유저가 보고 경험하는 모든 것은 인간이 만든다\"며 창작 영역과의 분명한 경계를 그었습니다. 국내에서는 넥슨이 인텔리전스랩스를 총괄해 온 강대현 대표를 차기 수장으로 내정하며 핵심 IP와 AI의 결합을 전면에 내세웠습니다.\n\n**실물 진열대가 사라지고 AI가 제작 문턱을 낮추는 시대일수록, 자본은 확실한 IP와 커뮤니티 생태계로, 플레이어는 '인간이 빚어낸 기대감'으로 쏠립니다.** 소니 뮤직 엔터테인먼트(SME)가 겅호 지분 22.9%를 확보해 최대주주에 오르고 DeNA가 라이엇 게임즈와 일본 발로란트 e스포츠 동맹을 맺은 가운데, 5년 만에 돌아온 펄어비스 『도깨비』와 정식 출시를 앞둔 『패스 오브 엑자일 2』가 증명하듯 결국 시장을 움직이는 힘은 기술 자체가 아니라 오랜 공을 들인 신뢰와 창작의 밀도입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": true,
+      "game": "도깨비 (DokeV)",
+      "title": "2026 Gameplay Teaser | DokeV",
+      "channel": "DokeV",
+      "videoId": "v3n_U61i72c",
+      "url": "https://www.youtube.com/watch?v=v3n_U61i72c",
+      "thumbnail": "https://i.ytimg.com/vi/v3n_U61i72c/hqdefault.jpg",
+      "comment": "약 5년 만의 깜짝 공개로 화제를 모으고 있는 『도깨비(DokeV)』의 공식 2026 게임플레이 티저 영상입니다. 해안 마을과 한옥 거리, 학교 운동장과 단풍 물가를 넘나드는 생동감 넘치는 배경을 짧은 티저 속에 담아냈습니다. 오는 16일 본편 게임플레이 공개에 앞서, 오랜만에 돌아온 티저 영상을 먼저 감상해 보세요! ✨🎮",
+      "search_query": "DokeV 2026 Gameplay Teaser",
+      "ai_game_name": "도깨비 (DokeV)",
+      "ai_reason": "펄어비스가 약 5년 만에 깜짝 공개한 오픈월드 액션 어드벤처 기대작 도깨비의 공식 2026 게임플레이 티저 영상"
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Path of Exile 2 (1.0 Launch)",
+        "releases.0.note": "Leaving Early Access after nearly two years, the full free-to-play 1.0 launch arrives on Dec 11 PST (Dec 12 KST) with Acts 5–6, Shadow and Duelist classes, and massive 36,000-word patch notes.",
+        "releases.0.dev": "Grinding Gear Games",
+        "releases.1.game": "Ninja Baseball Bat Man: Bases Loaded",
+        "releases.1.note": "A modern remake of the 1993 arcade beat-'em-up classic arrives on December 10 featuring the high-difficulty Climax Season mode, newly playable character Pink, and up to 4-player local co-op.",
+        "releases.1.dev": "CITY CONNECTION / IREM",
+        "releases.2.game": "A Wasteland Full of Cats",
+        "releases.2.note": "A Bethesda-collaborated hidden-object adventure set in a Fallout-inspired wasteland where you rescue stray feline companions launches on Steam on December 10, with part of proceeds donated to animal charities.",
+        "releases.2.dev": "Devcats",
+        "releases.3.game": "Assetto Corsa EVO (Version 0.10)",
+        "releases.3.note": "Major Version 0.10 update adds the first open-world 'Free Roam' area around the Nürburgring alongside six new vehicles including the Ferrari Purosangue.",
+        "releases.3.dev": "KUNOS Simulazioni / 505 Games",
+        "releases.4.game": "Winter Resort Simulator 3",
+        "releases.4.note": "Operate ski lifts, groom slopes, and manage snow across the series' largest alpine world in solo or multiplayer when Winter Resort Simulator 3 launches on Steam on December 10.",
+        "releases.4.dev": "Simuverse Interactive / Aerosoft",
+        "events.0.name": "The Game Awards 2026",
+        "events.0.note": "The year's biggest global gaming awards show and world-premiere showcase hosted by Geoff Keighley",
+        "events.0.venue": "Peacock Theater, Los Angeles, USA",
+        "events.1.name": "2026 PMGC (PUBG Mobile Global Championship)",
+        "events.1.note": "Krafton's premier global mobile esports championship featuring 39 top teams competing for a $3 million prize pool",
+        "events.1.venue": "Istanbul, Türkiye"
+      },
+      "briefing": {
+        "items.0.title": "Pearl Abyss Drops Surprise 'DokeV' Teaser After Five Years, Sets New Gameplay Reveal for Dec 16",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-09",
+        "items.1.title": "Nexon Appoints Nexon Korea CEO Kang Dae-hyun as Next Chief Executive to Pair Core IPs With AI",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-09",
+        "items.2.title": "Sony Music Entertainment Completes 22.9% Stake Acquisition in GungHo, Becoming Top Shareholder",
+        "items.2.source": "4Gamer",
+        "items.2.time": "2026-12-09",
+        "items.3.title": "DeNA and Riot Games Reach Agreement on 'VALORANT Esports Japan' Partnership for 2027 Official Tournaments",
+        "items.3.source": "4Gamer",
+        "items.3.time": "2026-12-09",
+        "items.4.title": "Sony Sets December 1, 2027 Deadline for Publishers to Order Discs for New PlayStation Games",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-09",
+        "items.5.title": "Paradox Devs Defend Using Claude Amid EU5 and CK3 AI Backlash: 'Trying to Save Jobs, Not Corporate Greed'",
+        "items.5.source": "PC Gamer",
+        "items.5.time": "2026-12-09",
+        "items.6.title": "Wolfire's Antitrust Lawsuit Against Valve Finally Headed to Jury Trial in May 2027 After Nearly Six Years",
+        "items.6.source": "PC Gamer",
+        "items.6.time": "2026-12-09"
+      },
+      "drk": {
+        "title": "Physical Media's Sunset and the Studio AI Fault Line: Navigating Between Efficiency and Human Craft",
+        "intro": "On the same day Sony set a December 1, 2027 deadline for ordering physical PlayStation discs ahead of ending new disc production in 2028, tensions over AI inside game development erupted into full view. As distribution locks into an all-digital order, studios are drawing sharp lines between workflow efficiency and human-led creativity.",
+        "points": "Platform power is reaching a defining crossroads between physical sunset and digital antitrust scrutiny. By giving publishers until December 1, 2027 to place final disc orders before halting new physical game production in January 2028, Sony cemented the transition toward an all-digital console future. Yet digital dominance brings mounting legal pressure: nearly six years and 700 court filings after Wolfire Games first sued Valve over Steam's 30% cut and pricing rules, the certified class action representing roughly 32,000 developers and publishers is finally bound for a three-week jury trial in May 2027.\n\nMeanwhile, the industry's internal divide over AI has grown impossible to ignore. Inside Ubisoft's newly released Rayman Legends Retold, players uncovered a hidden Easter egg criticizing management's AI subsidiary Motherbrain and declaring that AI cannot replicate human passion. By contrast, Paradox Interactive leaders defended using Claude for programming, bug-hunting, and prototyping after Crusader Kings 3 DLC backlash while tightening human review and Steam disclosures; CD Projekt Red pledged that while it builds internal efficiency tools, 'everything the player sees and experiences is created by people for people'; and Nexon tapped incoming CEO Kang Dae-hyun—veteran of MapleStory, Dungeon & Fighter, and Intelligence Labs—to unite core franchises with AI.\n\n**As physical shelves vanish and AI lowers baseline production friction, capital is consolidating around durable IP ecosystems while players rally behind unmistakable human craft.** From Sony Music Entertainment becoming GungHo's largest shareholder at 22.9% and DeNA teaming with Riot on VALORANT Esports Japan to the anticipation greeting Pearl Abyss's DokeV teaser and Path of Exile 2's 1.0 launch, tools may accelerate pipelines—but only patient, human conviction builds lasting fandom."
+      },
+      "trailer": {
+        "title": "2026 Gameplay Teaser | DokeV",
+        "comment": "Making waves with a surprise reveal after nearly five years, here is the official 2026 Gameplay Teaser for DokeV! In just a brief glimpse, it showcases vibrant scenes ranging from coastal villages and hanok streets to schoolyards and autumn lakesides. Ahead of the full gameplay showcase on December 16, enjoy this long-awaited teaser first! ✨🎮"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Path of Exile 2（1.0正式版）",
+        "releases.0.note": "約2年間の早期アクセスを経て、第5・6幕や新クラス「シャドウ」「デュエリスト」、3万6,000語におよぶ大規模バランス調整を収録した基本プレイ無料の1.0正式版が12月12日早朝（日本時間／米国時間11日）に配信されます。",
+        "releases.0.dev": "Grinding Gear Games",
+        "releases.1.game": "忍者ベースボール リーグマン：ベーシス・ローデッド",
+        "releases.1.note": "1993年のアーケード名作野球ベルトスクロールアクションを現代風にリメイクし、高難度モード「クライマックスシーズン」やプレイアブル化した「ピンク」、最大4人ローカル協力を収録して12月10日に発売されます。",
+        "releases.1.dev": "シティコネクション / アイレム",
+        "releases.2.game": "A Wasteland Full of Cats",
+        "releases.2.note": "ベセスダとのコラボにより『Fallout』風の世界で迷子の猫たちを探すアイテム探しアドベンチャーが12月10日にSteamで発売され、売上の一部は動物保護団体へ寄付されます。",
+        "releases.2.dev": "Devcats",
+        "releases.3.game": "Assetto Corsa EVO（Version 0.10）",
+        "releases.3.note": "ニュルブルクリンク周辺を自由に走行できる「フリーローム」第1弾エリアとフェラーリ・プロサングエなど6車種を追加する大型アップデートVersion 0.10が配信されました。",
+        "releases.3.dev": "KUNOS Simulazioni / 505 Games",
+        "releases.4.game": "Winter Resort Simulator 3",
+        "releases.4.note": "リフト運行やゲレンデ整備、降雪管理までシリーズ最大規模の雪山リゾート運営をソロやマルチプレイで楽しめるシミュレーション新作が12月10日にSteamで発売されます。",
+        "releases.4.dev": "Simuverse Interactive / Aerosoft",
+        "events.0.name": "The Game Awards 2026",
+        "events.0.note": "ジェフ・キーリー氏が司会を務め、年間最優秀ゲーム（GOTY）表彰と大型新作の世界初公開が行われる世界最大級の年末ゲーム祭典",
+        "events.0.venue": "米国ロサンゼルス・ピーコック・シアター",
+        "events.1.name": "2026 PMGC（PUBG Mobile Global Championship）",
+        "events.1.note": "KRAFTON主催で世界39チームが賞金総額300万ドルを懸けて競う『PUBG MOBILE』最高峰のグローバルeスポーツ大会",
+        "events.1.venue": "トルコ・イスタンブール"
+      },
+      "briefing": {
+        "items.0.title": "Pearl Abyss『DokeV』約5年ぶりのサプライズティザー公開…12月16日23時に新ゲームプレイ映像を予告",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-09",
+        "items.1.title": "ネクソン、次期代表取締役社長にカン・デヒョン氏を指名…「主力IPとAIの融合で成長を牽引」",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-09",
+        "items.2.title": "ソニー・ミュージックエンタテインメント、ガンホー株式約22.9％の取得を完了し筆頭株主に",
+        "items.2.source": "4Gamer",
+        "items.2.time": "2026-12-09",
+        "items.3.title": "DeNAとRiot Games、「VALORANT Esports Japan」パートナーシップに基本合意…2027年より国内大会を共催",
+        "items.3.source": "4Gamer",
+        "items.3.time": "2026-12-09",
+        "items.4.title": "ソニー、PS新作のパッケージ版ディスク発注期限を2027年12月1日に設定…2028年1月に生産終了へ",
+        "items.4.source": "GamesIndustry.biz",
+        "items.4.time": "2026-12-09",
+        "items.5.title": "Paradox開発陣、『EU5』『CK3』のAI活用批判に反論…「企業の強欲ではなく雇用を守るためのClaude活用」",
+        "items.5.source": "PC Gamer",
+        "items.5.time": "2026-12-09",
+        "items.6.title": "Valveに対するSteam反トラスト法集団訴訟、約5年10カ月を経て2027年5月に陪審員裁判へ",
+        "items.6.source": "PC Gamer",
+        "items.6.time": "2026-12-09"
+      },
+      "drk": {
+        "title": "パッケージ終焉とAI開発論争の分岐点：「効率の誘惑」と「人間の創作」の境界線",
+        "intro": "ソニーがPlayStation新作タイトルのパッケージ版ディスク最終発注期限を2027年12月1日に設定し、物理メディア時代の幕引きを鮮明にした同日、ゲーム開発現場におけるAI導入をめぐる対立が表面化しました。流通網が完全デジタルへと収斂するなか、スタジオ内では「開発効率」と「人間による創作の正統性」の線引きが激しく問われています。",
+        "points": "プラットフォーム勢力図は、パッケージ流通の退場とデジタル独占への法的監視が交錯する転換点にあります。ソニーは2028年1月の新作ディスク生産終了に向けて2027年12月1日を最終発注期限と通達し、完全デジタル経済への移行を決定づけました。一方でPC配信の絶対王者Valveは、2021年にWolfire Gamesが起こし約3万2,000の開発・販売元が加わったSteam手数料30％や価格統制をめぐる集団訴訟が、5年10カ月を経て2027年5月の陪審員裁判へ進むことになり、デジタル支配力への法的審判に直面しています。\n\n開発現場ではAI活用をめぐる温度差が鮮やかに浮かび上がりました。Ubisoftの新作『Rayman Legends Retold』では、AI子会社Motherbrainの設立など経営陣の方針に反発し「AIに人間の情熱は再現できない」と訴える開発者イースターエッグが発見されて波紋を広げました。対照的にParadox Interactiveは『Crusader Kings 3』DLCでの批判を受けつつも、プログラミングや不具合調査へのClaude活用を「雇用を守るため」と擁護したうえで人間の審査体制とSteam開示を強化すると表明。CD Projekt Redは社内効率化ツールを開発しつつも「プレイヤーが見て体験するすべては人が人のために作る」と明言し、ネクソンは『メイプルストーリー』やインテリジェンスラボを率いたカン・デヒョン氏の次期社長内定とともに主力IPとAIの融合を掲げました。\n\n**物理の陳列棚が消え、AIが開発の摩擦を下げる時代ほど、資本は強固なIPエコシステムへ集まり、プレイヤーは「人間の手で磨かれた期待感」に反応します。** ソニー・ミュージックエンタテインメントのガンホー筆頭株主化（22.9％）やDeNAとRiot Gamesの『VALORANT』日本大会共催が進む一方、5年ぶりに姿を現したPearl Abyss『DokeV』や正式版を迎える『Path of Exile 2』への熱狂が示す通り、ファンダムを動かすのは技術そのものではなく、時間をかけて築かれた信頼と創作の密度です。"
+      },
+      "trailer": {
+        "title": "2026 Gameplay Teaser | DokeV",
+        "comment": "約5年ぶりのサプライズ公開で大きな注目を集めている『DokeV（ドケビ）』の公式2026ゲームプレイティザー映像です！海辺の街や韓屋通り、学校の校庭や紅葉の水辺まで、躍動感あふれる世界観が短い映像の中に凝縮されています。12月16日のゲームプレイ本編公開に先駆け、久々に届いたティザーをぜひチェックしてみてください！✨🎮"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "소니 PS 디스크 2028년 생산 종료 수순, 펄어비스 『도깨비』 5년 만의 깜짝 티저 & 게임업계 AI 격론 ⚡",
+    "en": "Sony Sets PS5 Disc Order Cutoff, Pearl Abyss Revives 'DokeV' & Studios Clash Over AI ⚡",
+    "ja": "ソニーPSパッケージ生産終了へ、Pearl Abyss『DokeV』5年ぶりティザー＆ゲーム業界AI論争 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "소니가 2028년 PS 신작 디스크 생산 종료를 앞두고 2027년 12월 발주 마감을 못 박았습니다. 5년 만에 돌아온 펄어비스 『도깨비』 티저와 넥슨 차기 대표 내정, 게임업계 AI 개발 논쟁까지 오늘의 핵심 뉴스! 🎮⚡\nhttps://www.gtplayer.net/edition-180/\n#도깨비 #플레이스테이션 #넥슨 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 10일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 소니 PS 신작 디스크 2027년 12월 발주 마감 · 펄어비스 『도깨비』 5년 만의 깜짝 티저 · 넥슨 차기 대표 강대현 내정 · SME 겅호 최대주주 등극 · DeNA×라이엇 발로란트 재팬 파트너십 · 패러독스 AI 도입 격론 · 밸브 반독점 소송 2027년 배심원 재판\n📅 [출시] 패스 오브 엑자일 2 1.0 정식 출시 · 닌자 베이스볼 리그맨: 베이시스 로디드 · A Wasteland Full of Cats · 아세토 코르사 에보 v0.10 · 윈터 리조트 시뮬레이터 3\n✍️ [인사이트] 디스크 종말과 AI 개발 논쟁의 갈림길: '효율의 유혹'과 '인간의 서사' 사이에서\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #도깨비 #펄어비스 #플레이스테이션 #넥슨 #패스오브엑자일2 #유비소프트 #레이맨 #밸브 #스팀 #게임산업 #게임트렌드 #더게임어워드 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_180/card_cover.png",
+            "web/instagram/edition_180/card_news.png",
+            "web/instagram/edition_180/card_calendar.png",
+            "web/instagram/edition_180/card_drk.png"
+          ],
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "디스크 종말과 AI 개발 논쟁의 갈림길: '효율의 유혹'과 '인간의 서사' 사이에서 ⚡\n\n소니가 2028년 1월 플레이스테이션 신작 물리 디스크 생산 종료를 앞두고 2027년 12월 1일을 최종 발주 마감일로 확정했습니다. 같은 날 PC 디지털 유통의 핵심인 밸브의 스팀 반독점 집단소송은 5년 10개월 만에 2027년 5월 배심원 재판 일정이 잡히며 플랫폼 지배력을 둘러싼 변곡점을 맞았습니다.\n\n제작 현장에서는 AI 도입을 둔 온도 차가 선명하게 드러났습니다. 『레이맨 레전드 리톨드』 내부에서 경영진의 AI 전략을 비판하는 개발진 이스터에그가 발견된 가운데, 패러독스 개발진은 클로드(Claude) 활용을 옹호했고 CDPR은 \"유저가 경험하는 모든 것은 인간이 만든다\"며 선을 그었습니다. 한편 넥슨은 강대현 대표를 차기 수장으로 내정하며 핵심 IP와 AI 결합을 선언했고, 펄어비스 『도깨비』는 5년 만의 티저로 팬들의 기대를 다시 모았습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #플레이스테이션 #넥슨 #도깨비 #게임트렌드 #AI게임개발 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-180/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 소니가 2028년 PS 신작 패키지 디스크 생산 종료를 앞두고 최종 발주 마감을 못 박은 가운데, 펄어비스 『도깨비』가 5년 만의 깜짝 티저로 돌아왔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 펄어비스 『도깨비』 5년 만의 깜짝 티저 공개…16일 오후 11시 새 게임플레이 예고\n- 넥슨, 차기 대표이사에 강대현 넥슨코리아 대표 내정…핵심 IP·AI 결합 강조\n- 소니, PS 신작 디스크 발주 마감 2027년 12월 1일로 확정 (2028년 1월 생산 종료)\n- 소니 뮤직 엔터테인먼트, 겅호 지분 22.9% 인수 완료…최대주주 등극\n- DeNA·라이엇 게임즈, 2027년 '발로란트 e스포츠 재팬' 공식 대회 공동 개최\n- 패러독스 AI 도입 논란 속 클로드 활용 옹호 vs CDPR '창작 영역 불허' 선 긋기\n- 밸브 스팀 반독점 집단소송, 5년 10개월 만에 2027년 5월 배심원 재판 돌입\n\n🎮 『패스 오브 엑자일 2』 1.0 정식 출시와 목요일 추천 트레일러(『도깨비』 2026 티저), Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-180/"
+      }
+    }
+  }
+}
