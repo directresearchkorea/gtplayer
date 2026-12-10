@@ -466,25 +466,80 @@
       "results": {
         "carousel": {
           "caption": "12월 11일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 사우디 PIF·EA·새비 합병 초읽기 · 텐센트 유비소프트 4.48억 유로 추가 투자 · GTA 6발 PS5 업그레이드 35만 명 · 콘진원 2027 전망 및 붉은사막 700만 장 · AI 복제 방어 인디 100만 장 · 스파6 800만 장 · 사이게임즈 AWS 이전\n📅 [출시] 시티스테이트 메트로폴리스 · 스테이지 투어 · 식혼도: 블루 피에타 · 워프레임: 타우 · 실버 팰리스\n✍️ [인사이트] 자본의 거대 합종연횡과 AI 시대의 생존 공식: 메가 IP와 '모방 불가' 인디의 양면전선\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #EA #유비소프트 #텐센트 #GTA6 #붉은사막 #스트리트파이터6 #우마무스메 #워프레임 #식혼도 #시티스테이트 #실버팰리스 #스팀게임 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_181/card_cover.png",
+            "web/instagram/edition_181/card_news.png",
+            "web/instagram/edition_181/card_calendar.png",
+            "web/instagram/edition_181/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
       },
       "freegames_results": {
-        "caption": "12월 11일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n주말을 책임질 무료 배포와 역대급 할인 라인업을 지금 바로 챙겨가세요 🏴‍☠️🔥\n\n🚢 [에픽게임즈 무료 배포] Skull and Bones Deluxe Edition (12월 18일 01:00까지)\n인도양을 무대로 나만의 해적선을 건조하고 치열한 해상 전투와 약탈을 펼치는 오픈월드 해전 액션 RPG를 디럭스 에디션 혜택과 함께 무료로 영구 소장하세요!\n\n🧟 [스팀 주말 특가] Dying Light 2: Reloaded Edition 90% 할인 (12월 18일 03:00까지)\n화려한 파쿠르 액션과 좀비 생존이 어우러진 오픈월드 명작을 파격 할인 기간 내 놓치지 마세요!\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀무료게임 #스팀할인 #게임추천 #게임뉴스 #스컬앤본즈 #다잉라이트2 #에픽게임즈 #스팀게임 #PC게임 #주말게임 #할인정보 #인디게임 #오픈월드 #액션RPG #해적게임 #좀비게임 #게이머 #GTPlayer"
-      }
+        "success": false,
+        "id": null,
+        "url": null,
+        "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+      },
+      "updated_at": "2026-12-11T06:12:28.939491",
+      "freegames_updated_at": "2026-12-11T06:12:37.294656"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "자본의 거대 합종연횡과 AI 시대의 생존 공식: 메가 IP와 '모방 불가' 인디의 양면전선 ⚡\n\n사우디 국부펀드(PIF)가 550억 달러 LBO로 품은 EA와 새비 게임즈 그룹의 합병 협상을 마무리 단계로 끌어올렸고, 텐센트는 유비소프트와 핵심 자회사 밴티지 스튜디오에 4억 4,800만 유로를 추가 투자하며 글로벌 게임 자본의 거대 블록화가 가속되고 있습니다. 같은 날 플레이스테이션 스튜디오 CTO는 치솟는 AAA 제작비를 '위험 수위'로 진단하며 개발 파이프라인 효율화를 위한 AI 도입을 강조했습니다.\n\n시장 데이터는 극심한 양극화를 보여줍니다. 암페어 애널리시스에 따르면 『GTA 6』 출시 12일간 PS4 이용자 35만 명 이상이 PS5로 업그레이드했고, 한국콘텐츠진흥원(KOCCA) 발표에서도 국내 게임사 평균 매출(249억 원)과 중앙값(8억 3,000만 원)의 큰 격차 속에 『붉은사막』이 본편 누적 700만 장을 돌파했습니다. 한편 AI 복제를 막기 위해 체험판을 취소했던 일본 인디 게임은 출시 하루 만에 100만 장을 돌파하며 독창성의 힘을 입증했고, 사이게임즈는 해킹 피습 타이틀의 AWS 전면 이전을 결정하며 운영 신뢰의 중요성을 일깨웠습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #EA #유비소프트 #GTA6 #붉은사막 #AI게임개발 #인디게임 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-181/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-181/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536900826687053824/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-11.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Hanjoo Lee님에게 1촌 신청",
+            "Mikyung Kim님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-11T06:13:47.583066"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 사우디 PIF가 EA·새비 게임즈 합병 협상 막바지에 돌입하고, 텐센트가 유비소프트에 4억 4,800만 유로를 추가 투자하며 글로벌 게임 자본 재편이 가속화되고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 사우디 PIF, EA·새비 게임즈 그룹 합병 초읽기…앤드류 윌슨 CEO 통합 수장 유력\n- 텐센트, 유비소프트에 4억 4,800만 유로 추가 투자 (밴티지 스튜디오 3억 5,000만 유로 투입)\n- 암페어 애널리시스 \"『GTA 6』 출시 2주간 PS4→PS5 업그레이드 35만 명 돌파\"\n- 콘진원 2027 전망 '비즈 매트릭스'…게임 AI 활용률 77.5%·『붉은사막』 700만 장 돌파 속 양극화\n- AI 복제 막으려 데모 취소했던 인디 『퓨키 가디스 샷 트릭』, 출시 하루 만에 100만 장 돌파\n- 캡콤 『스트리트 파이터 6』 누적 판매 800만 장 돌파 & 사이게임즈 『우마무스메』 등 5종 AWS 이전\n- 이번 주 에픽 무료 배포 『Skull and Bones Deluxe Edition』 & 스팀 『Dying Light 2』 90% 특가!\n\n🎮 이번 주 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-181/"
-      }
+        "text": "🔥 사우디 PIF가 EA·새비 게임즈 합병 협상 막바지에 돌입하고, 텐센트가 유비소프트에 4억 4,800만 유로를 추가 투자하며 글로벌 게임 자본 재편이 가속화되고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 사우디 PIF, EA·새비 게임즈 그룹 합병 초읽기…앤드류 윌슨 CEO 통합 수장 유력\n- 텐센트, 유비소프트에 4억 4,800만 유로 추가 투자 (밴티지 스튜디오 3억 5,000만 유로 투입)\n- 암페어 애널리시스 \"『GTA 6』 출시 2주간 PS4→PS5 업그레이드 35만 명 돌파\"\n- 콘진원 2027 전망 '비즈 매트릭스'…게임 AI 활용률 77.5%·『붉은사막』 700만 장 돌파 속 양극화\n- AI 복제 막으려 데모 취소했던 인디 『퓨키 가디스 샷 트릭』, 출시 하루 만에 100만 장 돌파\n- 캡콤 『스트리트 파이터 6』 누적 판매 800만 장 돌파 & 사이게임즈 『우마무스메』 등 5종 AWS 이전\n- 이번 주 에픽 무료 배포 『Skull and Bones Deluxe Edition』 & 스팀 『Dying Light 2』 90% 특가!\n\n🎮 이번 주 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-181/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-11T06:13:55.213399"
     }
+  },
+  "email_delivery": {
+    "edition_num": "181",
+    "date": "2026-12-11",
+    "by_lang": {
+      "ko": {
+        "sent": 7,
+        "target": 7
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 9,
+    "unique_subscribers": 7,
+    "recorded_at": "2026-12-11T06:12:19.409960"
   }
 }
