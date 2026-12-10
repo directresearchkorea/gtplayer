@@ -1,0 +1,490 @@
+{
+  "num": "181",
+  "date": "2026-12-11",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-11",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_181.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Massive global capital consolidation colliding with next-generation console migration and studio survival in an AI-accelerated era. Composition: At the center, two colossal crystalline architectural towers—one glowing emerald-gold and the other deep sapphire—interlock over a luminous desert-meets-ocean horizon connected by golden fiber-optic bridges; on the left, waves of glowing next-gen console silhouettes and crimson desert emblems rise from older hardware ruins; on the right, human game developers and indie creators shield vibrant hand-crafted game worlds beneath a protective amber dome while streamlined cyan AI workflow streams orbit cleanly outside. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "시티스테이트 메트로폴리스 (Citystate Metropolis)",
+          "dev": "Andy Sztark",
+          "date": "12월 11일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "격자 없는 자유로운 도시 설계와 50종 이상의 도로망으로 100만 인구의 거대 도시를 구축하며 빈부격차와 젠트리피케이션 등 사회경제적 변화를 시뮬레이션하는 1인 개발 도시 건설 신작이 12월 11일 스팀 앞서 해보기로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785287",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "스테이지 투어 (Stage Tour)",
+          "dev": "RedOctane Games",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox",
+            "Switch 2"
+          ],
+          "color": "#10b981",
+          "note": "밴드 게임 전성기 제작진이 모여 6개 연대 95곡의 정식 라이선스 록 음악과 로그라이크 투어 모드, 180여 종의 실존 기타를 수록한 리듬액션 신작이 주요 PC 및 콘솔 플랫폼으로 정식 출시되었습니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785297",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "식혼도: 블루 피에타 (Shikhondo: Blue Pieta)",
+          "dev": "디어팜 / CFK",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "Switch",
+            "Switch 2",
+            "PS5"
+          ],
+          "color": "#10b981",
+          "note": "시리즈 최초의 횡스크롤 방식과 소울 콜렉트·카운터 봄 시스템을 도입하고, 국내 개발사 탄막 슈팅 최초로 닌텐도 스위치2 실물 패키지까지 선보인 판타지 탄막 슈팅 신작이 글로벌 동시 발매되었습니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785242",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "워프레임: 타우 (Warframe: Tau)",
+          "dev": "Digital Extremes",
+          "date": "12월 10일(목)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox",
+            "Switch",
+            "Mobile"
+          ],
+          "color": "#3b82f6",
+          "note": "67번째 워프레임 '브리스코'와 신규 지역 2곳, 매튜 머서가 참여한 탐정 스토리 퀘스트, 인게임 카드 게임 '포르타우'를 담은 대형 무료 업데이트가 전 플랫폼에 적용되었습니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324423",
+          "source_name": "인벤"
+        },
+        {
+          "category": "release",
+          "game": "실버 팰리스 (Silver Palace / 白銀の城)",
+          "dev": "Elementa",
+          "date": "12월 14일(월)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "iOS",
+            "Android"
+          ],
+          "color": "#10b981",
+          "note": "글로벌 사전예약자 3,500만 명을 돌파한 빅토리아풍 대도시 '실버니아' 배경의 오픈월드 추리 액션 RPG가 12월 11일 사전 다운로드를 거쳐 12월 14일 전 세계 동시 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/908/G090896/20261210053/",
+          "source_name": "4Gamer"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 PMGC (배틀그라운드 모바일 글로벌 챔피언십)",
+          "note": "크래프톤 주최로 전 세계 39개 팀이 총상금 300만 달러를 놓고 격돌하는 최상위 글로벌 모바일 e스포츠 대회",
+          "venue": "튀르키예 이스탄불",
+          "date": "2026-11-26~2026-12-13",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=323886"
+        },
+        {
+          "name": "코지마 프로덕션 10주년 전시회 '비욘드 더 스트랜드'",
+          "note": "코지마 프로덕션 설립 10주년을 맞아 『데스 스트랜딩』 초기 프로토타입부터 신작 『OD』 관련 전시, VR 오피스 투어까지 선보이는 오프라인 특별전",
+          "venue": "일본 도쿄 아자부다이 힐즈 갤러리",
+          "date": "2026-10-31~2026-12-20",
+          "tag": "오프라인 행사",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324330"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "ma",
+          "tag": "인수합병",
+          "title": "사우디 국부펀드(PIF), EA·새비 게임즈 그룹 합병 협상 막바지…앤드류 윌슨 CEO 통합 수장 유력",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-10",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "텐센트, 유비소프트에 4억 4,800만 유로 추가 투자…자회사 밴티지 스튜디오에 3억 5,000만 유로 투입",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-10",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "암페어 애널리시스 \"『GTA 6』 출시 후 2주간 PS4 이용자 35만 명 이상 PS5로 업그레이드…전년 대비 70% 급증\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-10",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "콘진원, 2027 화두 '비즈 매트릭스' 제시…\"게임 AI 활용률 77.5%·『붉은사막』 700만 장 돌파에도 양극화 심화\"",
+          "source": "인벤",
+          "time": "2026-12-10",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324435"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "AI 복제 우려로 데모 취소했던 인디 신작 『퓨키 가디스 샷 트릭』, 출시 하루 만에 100만 장·스팀 동접 12.8만 돌파",
+          "source": "IGN",
+          "time": "2026-12-10",
+          "country": "JP",
+          "article_url": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "캡콤 『스트리트 파이터 6』, 출시 약 3년 반 만에 전 세계 누적 판매량 800만 장 돌파…전작과 동률",
+          "source": "4Gamer",
+          "time": "2026-12-10",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/635/G063504/20261210056/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "사이게임즈, 해킹 피습 『우마무스메』 등 5종 AWS 클라우드 이전 결정…일부 이용 데이터 유출 확인 후 23일 재개 목표",
+          "source": "인벤",
+          "time": "2026-12-10",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324437"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "자본의 거대 합종연횡과 AI 시대의 생존 공식: 메가 IP와 '모방 불가' 인디의 양면전선",
+      "intro": "사우디 국부펀드(PIF)가 EA와 새비 게임즈 그룹의 합병을 눈앞에 두고, 텐센트가 유비소프트에 약 4억 4,800만 유로를 추가 수혈하며 글로벌 게임 자본의 거대 블록화가 정점으로 치닫고 있습니다. 한편 『GTA 6』가 구세대 콘솔 이용자 수십만 명을 끌어올리는 강력한 블랙홀로 작동하는 가운데, 한국과 일본의 현장에서는 AI 활용과 보안, 그리고 복제 방어 전략이 새로운 생존 변수로 떠올랐습니다.",
+      "points": "글로벌 대형 퍼블리셔의 지형은 '초거대 자본 통합'으로 재편되고 있습니다. 지난 8월 550억 달러 규모의 차입매수(LBO)로 EA의 최대주주에 오른 사우디 PIF는 스코플리·ESL·페이싯을 거느린 새비 게임즈 그룹과 EA의 합병을 수주 내 마무리할 전망이며, 앤드류 윌슨 EA CEO가 통합 법인을 이끄는 구도가 유력합니다. 텐센트 역시 유비소프트에 4억 4,800만 유로를 추가 투자하며 이 중 3억 5,000만 유로를 핵심 자회사 밴티지 스튜디오에 배정해 지분율을 29.56%(전환사채 전량 전환 시 32.53%)까지 끌어올렸습니다. 치솟는 AAA 제작비를 '위험 수위'로 진단한 플레이스테이션 스튜디오 루이스 비예가스 CTO가 AI를 인력 대체가 아닌 파이프라인 효율화 수단으로 지목한 것도 이러한 비용 압박과 맞닿아 있습니다.\n\n시장의 쏠림은 숫자로 더욱 선명해졌습니다. 암페어 애널리시스에 따르면 『GTA 6』 출시 12일 동안 35만 명 이상의 PS4 이용자가 PS5로 업그레이드했고, 지난 1년간 업그레이드 규모는 210만 명을 넘겼습니다. 한국콘텐츠진흥원의 '콘텐츠산업 2026 결산과 2027 전망' 세미나에서도 게임사 평균 매출은 249억 원인 반면 중앙값은 8억 3,000만 원에 그쳐 상·하위 양극화가 극심한 것으로 나타났습니다. 실제로 펄어비스 『붉은사막』이 해외 매출 비중 94%를 앞세워 본편 누적 700만 장을 돌파한 반면, 『GTA 6』 출시 여파 속에 초반 성적이 부진했던 본파이어 스튜디오는 폐쇄 예고 직후 유저 유입이 반등하자 『알케론』을 살리기 위해 24시간 릴레이 플레이 총력전에 나서는 등 중견·신생 스튜디오의 사투가 이어지고 있습니다.\n\n**자본과 메가 히트작의 중력이 커질수록, 개발사가 쥐어야 할 방패는 결국 '대체 불가능한 개성'과 '운영 신뢰도'입니다.** 일본 얼라이언스 아츠와 후유(WHO YOU)의 인디 신작 『퓨키 가디스 샷 트릭(영문명 Drunken Goddess Reflux)』은 AI 바이브 코더의 사전 복제를 막기 위해 체험판 공개를 과감히 취소하고 비공개 테스트만 진행한 끝에 출시 하루 만에 100만 장 판매와 스팀 동시접속자 12만 8,399명을 돌파하며 역발상 전략을 입증했습니다. 캡콤 『스트리트 파이터 6』가 3년 반 만에 800만 장을 넘기며 장기 흥행을 이어가는 한편, 서버 관리업체 침입으로 중단됐던 사이게임즈 『우마무스메』 등 5개 타이틀이 AWS 클라우드 이전을 결정하고 보상안을 마련한 사례 역시 '믿고 즐기는 라이브 신뢰'가 IP 수명을 결정짓는 핵심 자산임을 일깨워 줍니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": true,
+      "title": "Skull and Bones Deluxe Edition",
+      "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
+      "thumbnail": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "comment": "🎁 **이번 주 에픽 무료 배포**: **Skull and Bones Deluxe Edition** (2026-12-18 01:00 KST까지)\n인도양을 무대로 함선을 건조하고 개조해 치열한 해전과 약탈을 펼치며 악명 높은 해적왕으로 거듭나는 유비소프트의 오픈월드 해상 액션 RPG입니다. 디럭스 에디션 전용 치장 아이템과 추가 임무까지 함께 받아 가세요!\n⏭️ **Next Week**: 에픽 연말 홀리데이 세일 **미스터리 게임 #2**가 12월 18일 01:00 KST부터 베일을 벗습니다!\n\n🔥 **스팀 주말 특가**: 테크랜드의 파쿠르 좀비 액션 RPG 『Dying Light 2: Reloaded Edition』이 90% 파격 할인 중이니 주말 생존 모험으로 놓치지 마세요! (2026-12-18 03:00 KST까지)",
+      "steam_deal": {
+        "type": "deal",
+        "name": "Dying Light 2: Reloaded Edition",
+        "app_id": 129576,
+        "url": "https://store.steampowered.com/app/129576",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+        "discount_percent": 90,
+        "original_price": 6600000,
+        "final_price": 660000,
+        "end_date": "2026-12-18 03:00"
+      },
+      "epic_current": [
+        {
+          "title": "Skull and Bones Deluxe Edition",
+          "description": "Skull and Bones Deluxe Edition",
+          "url": "https://store.epicgames.com/ko/p/skull-and-bones--deluxe-edition",
+          "thumbnail": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+          "end_date": "2026-12-18 01:00"
+        }
+      ],
+      "epic_upcoming": [
+        {
+          "title": "Mystery Game 2 - Holiday Sale 2026",
+          "description": "Mystery Game 2 - Holiday Sale 2026",
+          "url": "https://store.epicgames.com/ko/p/[]",
+          "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+          "start_date": "2026-12-18 01:00"
+        }
+      ],
+      "epic_discounted": [
+        {
+          "title": "Eternal Threads",
+          "description": "Eternal Threads는 시간 조작과 선택, 그리고 이에 따른 결과에 관한 1인칭 스토리 전개 중심의 싱글 플레이어 퍼즐 게임입니다.",
+          "url": "https://store.epicgames.com/ko/p/eternal-threads-197169",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
+          "end_date": "2027-01-08 01:00",
+          "discount_percent": 20
+        },
+        {
+          "title": "고스트러너 2",
+          "description": "고스트러너 2는 포스트 아포칼립스 사이버펑크 세계관에서 펼쳐지는 하드코어 1인칭 슬래시 액션 명작입니다. 1편에서 호평을 받았던 요소들과 더불어 더 화려해진 보스전, 생동감 있는 스토리, 짜릿한 난이도의 모터바이크 스테이지, 한층 강력해진 닌자 액션을 만나보세요. ",
+          "url": "https://store.epicgames.com/ko/p/ghostrunner-2",
+          "thumbnail": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S1_2560x1440-15845148fae1d0cfd7f3e98c9b3ba6ba",
+          "end_date": "2027-01-08 08:59",
+          "discount_percent": 20
+        },
+        {
+          "title": "Castlevania Anniversary Collection",
+          "description": "Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
+          "url": "https://store.epicgames.com/ko/p/castlevania-anniversary-collection-a61f94",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-yex6f.jpg",
+          "end_date": "2027-01-08 01:00",
+          "discount_percent": 40
+        },
+        {
+          "title": "Monument Valley",
+          "description": "불가능한 환경과 환상적인 퍼즐 속에서 용서를 구하는 여정을 떠나세요. 모뉴먼트를 움직여 새롭고, 초현실적이고, 신비한 세계를 탐험하는 길을 만들어가며 몽환적이고 고요한 퍼즐 게임을 경험하세요.",
+          "url": "https://store.epicgames.com/ko/p/monument-valley-1d99d3",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg",
+          "end_date": "2027-01-08 01:00",
+          "discount_percent": 35
+        },
+        {
+          "title": "TerraScape",
+          "description": "아늑한 중세 도시 건설 퍼즐에서 건물을 전략적으로 배치해 하늘에 떠 있는 섬에 아름다운 왕국을 건설하세요. 숨겨진 조합을 발견하고, 주간 도전에 도전하며, 다양한 싱글플레이 및 멀티플레이 모드에서 무작위로 생성되는 맵을 탐험할 수 있습니다.",
+          "url": "https://store.epicgames.com/ko/p/terrascape-2b12b1",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png",
+          "end_date": "2026-12-22 01:00",
+          "discount_percent": 70
+        }
+      ]
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Citystate Metropolis",
+        "releases.0.note": "A solo-developed city builder featuring grid-less urban design, over 50 road types, million-citizen metropolises, and deep socio-economic simulations of inequality and gentrification launches into Steam Early Access on December 11.",
+        "releases.0.dev": "Andy Sztark",
+        "releases.1.game": "Stage Tour",
+        "releases.1.note": "Created by rhythm-game veterans, Stage Tour launches across PC and consoles featuring 95 licensed rock tracks spanning six decades, a roguelike Tour mode, and over 180 authentic guitars.",
+        "releases.1.dev": "RedOctane Games",
+        "releases.2.game": "Shikhondo: Blue Pieta",
+        "releases.2.note": "Introducing side-scrolling bullet-hell action, Soul Collect, and Counter Bomb mechanics—plus the first physical Nintendo Switch 2 release for a Korean shmup—launches globally on consoles.",
+        "releases.2.dev": "DeerFarm / CFK",
+        "releases.3.game": "Warframe: Tau",
+        "releases.3.note": "A major free update hits all platforms with the 67th Warframe Brisco, two new zones, a detective noir story quest featuring Matthew Mercer, and the in-game card game Fortau.",
+        "releases.3.dev": "Digital Extremes",
+        "releases.4.game": "Silver Palace",
+        "releases.4.note": "Having surpassed 35 million global pre-registrations, this Victorian metropolis open-world detective action RPG begins pre-loading on December 11 ahead of its December 14 worldwide launch.",
+        "releases.4.dev": "Elementa",
+        "events.0.name": "2026 PMGC (PUBG Mobile Global Championship)",
+        "events.0.note": "Krafton's premier global mobile esports championship featuring 39 top teams competing for a $3 million prize pool",
+        "events.0.venue": "Istanbul, Türkiye",
+        "events.1.name": "Kojima Productions 10th Anniversary Exhibition: Beyond the Strand",
+        "events.1.note": "A special 10th-anniversary exhibition showcasing everything from early Death Stranding prototypes to upcoming title OD and a VR studio tour",
+        "events.1.venue": "Azabudai Hills Gallery, Tokyo, Japan"
+      },
+      "briefing": {
+        "items.0.title": "Saudi Arabia's PIF Reportedly Nearing Deal to Merge EA and Savvy Games Group Under CEO Andrew Wilson",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-10",
+        "items.1.title": "Tencent Invests Additional €448M in Ubisoft, Putting €350M Into Subsidiary Vantage Studios",
+        "items.1.source": "GamesIndustry.biz",
+        "items.1.time": "2026-12-10",
+        "items.2.title": "Ampere Analysis: Over 350,000 PS4 Owners Upgraded to PS5 Within Two Weeks of GTA 6 Launch, Up 70% YoY",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-10",
+        "items.3.title": "KOCCA Highlights 'Biz Matrix' for 2027: Korean Game AI Adoption Hits 77.5% and Crimson Desert Tops 7M Copies Amid Growing Polarization",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-10",
+        "items.4.title": "Indie Hit Drunken Goddess Reflux Sells 1M Copies and Peaks at 128K Steam CCU After Canceling Demo to Deter AI Clones",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-12-10",
+        "items.5.title": "Capcom's Street Fighter 6 Surpasses 8 Million Units Sold Worldwide, Matching Street Fighter V in Roughly 3.5 Years",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-10",
+        "items.6.title": "Cygames Migrates Five Titles Including Umamusume to AWS Following Server Intrusion, Targeting Dec 23 Service Return",
+        "items.6.source": "Inven",
+        "items.6.time": "2026-12-10"
+      },
+      "drk": {
+        "title": "Mega-Capital Consolidation and the AI Survival Playbook: Navigating Between Blockbusters and Uncloneable Craft",
+        "intro": "As Saudi Arabia's PIF nears a merger between Electronic Arts and Savvy Games Group and Tencent injects another €448 million into Ubisoft, global gaming capital is consolidating into massive blocs. Meanwhile, GTA 6 is pulling hundreds of thousands of legacy console owners onto PS5, while studios in Korea and Japan confront AI cloning, rising budgets, and live-service security.",
+        "points": "The top tier of global publishing is rapidly converging into colossal capital alliances. After leading a $55 billion leveraged buyout of EA in August, Saudi Arabia's PIF is reportedly weeks away from merging EA with Savvy Games Group—whose portfolio spans Scopely, ESL, and FaceIt—with EA CEO Andrew Wilson expected to lead the combined entity. In Europe, Tencent has committed an additional €448 million to Ubisoft, channeling €350 million into subsidiary Vantage Studios to raise its stake to 29.56% (or 32.53% upon full bond conversion). Cost pressure sits behind these moves: PlayStation Studios CTO Luis Villegas warned that ballooning budgets have reached 'dangerous' levels, framing AI not as a headcount replacement but as an overdue pipeline efficiency lever.\n\nData released today underscores how brutally market attention is polarizing. According to Ampere Analysis, over 350,000 PS4 owners upgraded to PS5 during GTA 6's 12-day launch window—bringing annual GTA 6-driven PS4-to-PS5 upgrades past 2.1 million. In South Korea, KOCCA's 2026–2027 industry outlook revealed a stark divide between average game-company revenue (24.9 billion KRW) and the median (830 million KRW). While Pearl Abyss's Crimson Desert surpassed 7 million base-game copies sold with 94% overseas revenue, Bonfire Studios—whose Arkheron launched in GTA 6's shadow—launched a 24/7 developer play marathon after a post-closure-announcement player surge offered one last lifeline.\n\n**As mega-IP gravity intensifies, studios must fortify two moats: unmistakable creative identity and unshakable operational trust.** Japanese indie hit Drunken Goddess Reflux (also known as Pukey Goddess Shot Trick) canceled its public demo in October to prevent AI vibe-coding clones—and still sold 1 million copies in just over a day while peaking at 128,399 concurrent Steam players. Combined with Capcom's Street Fighter 6 hitting 8 million sales and Cygames migrating five breached titles including Umamusume to AWS with full player compensation ahead of a December 23 relaunch, long-term survival hinges equally on originality and player trust."
+      },
+      "epic": {
+        "comment": "🎁 **Epic Free Game This Week**: **Skull and Bones Deluxe Edition** (Until December 17, 16:00 UTC)\nBuild and customize your pirate fleet across the Indian Ocean in Ubisoft's open-world naval action RPG—complete with Deluxe Edition cosmetics and bonus missions!\n⏭️ **Next Week**: Epic's **Holiday Sale Mystery Game #2** unlocks starting December 17, 16:00 UTC!\n\n🔥 **Steam Weekend Deal**: Techland's parkour zombie action RPG Dying Light 2: Reloaded Edition is 90% off—don't miss it! (Until December 17, 18:00 UTC)"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Citystate Metropolis",
+        "releases.0.note": "グリッドに縛られない自由な都市設計と50種以上の道路網で100万人規模の巨大都市を築き、貧富の差やジェントリフィケーションまで描く個人開発の都市建設シムが12月11日にSteam早期アクセスで配信されます。",
+        "releases.0.dev": "Andy Sztark",
+        "releases.1.game": "Stage Tour",
+        "releases.1.note": "かつてのバンドゲーム全盛期を支えたスタッフが集結し、6つの年代にわたる95曲の公式ライセンスロック楽曲やローグライク型のツアーモード、180種以上の実在ギターを収録したリズムアクション新作が各機種で発売されました。",
+        "releases.1.dev": "RedOctane Games",
+        "releases.2.game": "式魂道：ブルーピエタ（Shikhondo: Blue Pieta）",
+        "releases.2.note": "シリーズ初の横スクロール採用に加え、ソウルコレクトやカウンターボムシステムを搭載し、韓国開発の弾幕シューティングとして初のNintendo Switch 2パッケージ版も用意された新作が世界同時発売されました。",
+        "releases.2.dev": "DeerFarm / CFK",
+        "releases.3.game": "Warframe: Tau",
+        "releases.3.note": "67体目のWARFRAME「ブリスコ」や新エリア2種、マシュー・マーサー参加の探偵ノワール風クエスト、カードゲーム「Fortau」を追加する大型無料アップデートが全プラットフォーム向けに配信されました。",
+        "releases.3.dev": "Digital Extremes",
+        "releases.4.game": "白銀の城（Silver Palace）",
+        "releases.4.note": "全世界事前登録者数3,500万人を突破したヴィクトリア朝風の大都市「シルバニア」を舞台とする次世代オープンワールド推理アクションRPGが、12月11日の事前ダウンロード開始を経て12月14日に全世界同時リリースされます。",
+        "releases.4.dev": "Elementa",
+        "events.0.name": "2026 PMGC（PUBG Mobile Global Championship）",
+        "events.0.note": "KRAFTON主催で世界39チームが賞金総額300万ドルを懸けて競う『PUBG MOBILE』最高峰のグローバルeスポーツ大会",
+        "events.0.venue": "トルコ・イスタンブール",
+        "events.1.name": "KOJIMA PRODUCTIONS 10周年記念展「BEYOND THE STRAND」",
+        "events.1.note": "設立10周年を記念し、『DEATH STRANDING』初期プロトタイプから新作『OD』関連展示、VRスタジオツアーまで体験できる特別展覧会",
+        "events.1.venue": "日本・東京 麻布台ヒルズ ギャラリー"
+      },
+      "briefing": {
+        "items.0.title": "サウジPIF、EAとSavvy Games Groupの合併合意に接近…アンドリュー・ウィルソンCEOの統合トップ就任が有力",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-10",
+        "items.1.title": "テンセント、Ubisoftへ4億4,800万ユーロを追加投資…子会社Vantage Studiosに3億5,000万ユーロを重点配分",
+        "items.1.source": "GamesIndustry.biz",
+        "items.1.time": "2026-12-10",
+        "items.2.title": "Ampere Analysis「『GTA 6』発売後2週間で35万人以上のPS4ユーザーがPS5へ移行…前年同期比70%増」",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-10",
+        "items.3.title": "韓国コンテンツ振興院、2027年のキーワードに「ビズ・マトリックス」提示…ゲームAI活用率77.5%・『紅の砂漠』700万本突破の陰で二極化",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-10",
+        "items.4.title": "AIクローン対策で体験版を中止した『ピューキー・ゴッデス・ショット・トリック』、発売1日強で100万本＆Steam同接12.8万人突破",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-12-10",
+        "items.5.title": "カプコン『ストリートファイター6』、発売から約3年半で全世界販売本数800万本を突破し前作と並ぶ",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-10",
+        "items.6.title": "Cygames、不正アクセス被害の『ウマ娘』など5タイトルをAWSへ移行決定…一部利用データ漏えい確認し12月23日再開目指す",
+        "items.6.source": "Inven",
+        "items.6.time": "2026-12-10"
+      },
+      "drk": {
+        "title": "巨大資本の合従連衡とAI時代の生存方程式：メガIPと「模倣不能」なインディーの二正面作戦",
+        "intro": "サウジアラビアの政府系ファンド（PIF）がElectronic Arts（EA）とSavvy Games Groupの合併合意に迫り、テンセントがUbisoftへ4億4,800万ユーロを追加出資するなど、世界のゲーム資本の巨大ブロック化が頂点に達しています。一方、『GTA 6』が前世代機ユーザーを一気にPS5へ引き上げるなか、日韓の現場ではAI活用やクローン防衛、ライブ運営のセキュリティが新たな競争軸として浮上しています。",
+        "points": "グローバル大手の勢力図は「超大型の資本統合」へと急加速しています。今年8月に550億ドル規模のLBOでEAの筆頭株主となったサウジPIFは、ScopelyやESL、FaceItを傘下に持つSavvy Games GroupとEAの合併を数週間以内にまとめる見通しで、EAのアンドリュー・ウィルソンCEOが統合後の新会社を率いる案が有力視されています。欧州ではテンセントがUbisoftに4億4,800万ユーロを追加投じ、そのうち3億5,000万ユーロを中核子会社Vantage Studiosへ振り向けて出資比率を29.56%（社債転換時は32.53%）へ引き上げました。PlayStation Studiosのルイス・ビジェガスCTOが肥大化するAAA開発費を「危険な水準」と警鐘を鳴らし、AIを人員削減ではなくパイプライン効率化の手段と位置づけた背景にも、こうしたコスト構造の限界があります。\n\n市場の集中はデータにも鮮明に表れています。Ampere Analysisによれば、『GTA 6』発売後12日間で35万人以上のPS4ユーザーがPS5へアップグレードし、過去1年間の同タイトル起因の移行者数は210万人を超えました。韓国コンテンツ振興院（KOCCA）の「2026年決算・2027年展望」セミナーでも、韓国ゲーム企業の平均売上249億ウォンに対し中央値は8億3,000万ウォンにとどまり、二極化が浮き彫りとなっています。Pearl Abyss『紅の砂漠』が海外売上比率94%を背景に本編累計700万本を突破した一方、『GTA 6』発売直後の逆風を受けたBonfire Studiosがスタジオ閉鎖発表後のユーザー急増を受け、『Arkheron』存続を懸けた24時間リレー配信に踏み切るなど、中堅・新興スタジオの生き残り戦は厳しさを増しています。\n\n**資本とメガヒットの重力が強まる時代ほど、スタジオが持つべき盾は「模倣できない個性」と「揺るがぬ運営信頼」です。** アライアンスアーツとWHO YOUの『ピューキー・ゴッデス・ショット・トリック（英題：Drunken Goddess Reflux）』は、AIによる模倣作の先行開発を防ぐため10月に体験版配信を中止するという異例の判断を下しながら、発売からわずか1日強で100万本を売り上げ、Steam最大同時接続12万8,399人を記録しました。カプコン『ストリートファイター6』の800万本達成や、管理会社への不正アクセスを受けたCygamesが『ウマ娘』など5作品のAWS移行と全面的な補填対応を打ち出した事例もまた、独創性と信頼の積み重ねこそがIPの寿命を支えることを示しています。"
+      },
+      "epic": {
+        "comment": "🎁 **今週のEpic無料配布**: **Skull and Bones Deluxe Edition**（2026年12月18日 01:00 JSTまで）\nインド洋を舞台に海賊船を建造・強化し、熾烈な海戦や略奪を経て悪名高き大海賊を目指すUbisoftのオープンワールド海戦アクションRPGです。デラックスエディション限定アイテムや追加ミッションも収録されています！\n⏭️ **来週の予告**: Epicホリデーセールの**ミステリーゲーム第2弾**が12月18日 01:00 JSTより解禁されます！\n\n🔥 **Steam週末セール**: TechlandのパルクールゾンビアクションRPG『Dying Light 2: Reloaded Edition』が90%オフの特別セール中！（2026年12月18日 03:00 JSTまで）"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "사우디 PIF·EA·새비 초대형 합병 초읽기, 텐센트 유비소프트 6,400억 투자 & 인디 100만 장의 AI 방어전 ⚡",
+    "en": "Saudi PIF Nears EA–Savvy Merger, Tencent Backs Ubisoft & Indie Hit Beats AI Clones to 1M Sales ⚡",
+    "ja": "サウジPIFがEA・Savvy合併へ、テンセントUbisoft追加出資＆AI対策インディー100万本突破 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "사우디 PIF가 EA·새비 게임즈 합병을 눈앞에 두고, 텐센트가 유비소프트에 4억 4,800만 유로를 추가 투자했습니다. 『GTA 6』발 PS5 업그레이드 35만 명 돌파부터 AI 복제를 피해 100만 장을 판 인디 신작, 주말 무료 게임까지! 🎮⚡\nhttps://www.gtplayer.net/edition-181/\n#EA #유비소프트 #GTA6 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 11일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 사우디 PIF·EA·새비 합병 초읽기 · 텐센트 유비소프트 4.48억 유로 추가 투자 · GTA 6발 PS5 업그레이드 35만 명 · 콘진원 2027 전망 및 붉은사막 700만 장 · AI 복제 방어 인디 100만 장 · 스파6 800만 장 · 사이게임즈 AWS 이전\n📅 [출시] 시티스테이트 메트로폴리스 · 스테이지 투어 · 식혼도: 블루 피에타 · 워프레임: 타우 · 실버 팰리스\n✍️ [인사이트] 자본의 거대 합종연횡과 AI 시대의 생존 공식: 메가 IP와 '모방 불가' 인디의 양면전선\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #인디게임 #EA #유비소프트 #텐센트 #GTA6 #붉은사막 #스트리트파이터6 #우마무스메 #워프레임 #식혼도 #시티스테이트 #실버팰리스 #스팀게임 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      },
+      "freegames_results": {
+        "caption": "12월 11일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n주말을 책임질 무료 배포와 역대급 할인 라인업을 지금 바로 챙겨가세요 🏴‍☠️🔥\n\n🚢 [에픽게임즈 무료 배포] Skull and Bones Deluxe Edition (12월 18일 01:00까지)\n인도양을 무대로 나만의 해적선을 건조하고 치열한 해상 전투와 약탈을 펼치는 오픈월드 해전 액션 RPG를 디럭스 에디션 혜택과 함께 무료로 영구 소장하세요!\n\n🧟 [스팀 주말 특가] Dying Light 2: Reloaded Edition 90% 할인 (12월 18일 03:00까지)\n화려한 파쿠르 액션과 좀비 생존이 어우러진 오픈월드 명작을 파격 할인 기간 내 놓치지 마세요!\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀무료게임 #스팀할인 #게임추천 #게임뉴스 #스컬앤본즈 #다잉라이트2 #에픽게임즈 #스팀게임 #PC게임 #주말게임 #할인정보 #인디게임 #오픈월드 #액션RPG #해적게임 #좀비게임 #게이머 #GTPlayer"
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "자본의 거대 합종연횡과 AI 시대의 생존 공식: 메가 IP와 '모방 불가' 인디의 양면전선 ⚡\n\n사우디 국부펀드(PIF)가 550억 달러 LBO로 품은 EA와 새비 게임즈 그룹의 합병 협상을 마무리 단계로 끌어올렸고, 텐센트는 유비소프트와 핵심 자회사 밴티지 스튜디오에 4억 4,800만 유로를 추가 투자하며 글로벌 게임 자본의 거대 블록화가 가속되고 있습니다. 같은 날 플레이스테이션 스튜디오 CTO는 치솟는 AAA 제작비를 '위험 수위'로 진단하며 개발 파이프라인 효율화를 위한 AI 도입을 강조했습니다.\n\n시장 데이터는 극심한 양극화를 보여줍니다. 암페어 애널리시스에 따르면 『GTA 6』 출시 12일간 PS4 이용자 35만 명 이상이 PS5로 업그레이드했고, 한국콘텐츠진흥원(KOCCA) 발표에서도 국내 게임사 평균 매출(249억 원)과 중앙값(8억 3,000만 원)의 큰 격차 속에 『붉은사막』이 본편 누적 700만 장을 돌파했습니다. 한편 AI 복제를 막기 위해 체험판을 취소했던 일본 인디 게임은 출시 하루 만에 100만 장을 돌파하며 독창성의 힘을 입증했고, 사이게임즈는 해킹 피습 타이틀의 AWS 전면 이전을 결정하며 운영 신뢰의 중요성을 일깨웠습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #EA #유비소프트 #GTA6 #붉은사막 #AI게임개발 #인디게임 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-181/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 사우디 PIF가 EA·새비 게임즈 합병 협상 막바지에 돌입하고, 텐센트가 유비소프트에 4억 4,800만 유로를 추가 투자하며 글로벌 게임 자본 재편이 가속화되고 있습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 사우디 PIF, EA·새비 게임즈 그룹 합병 초읽기…앤드류 윌슨 CEO 통합 수장 유력\n- 텐센트, 유비소프트에 4억 4,800만 유로 추가 투자 (밴티지 스튜디오 3억 5,000만 유로 투입)\n- 암페어 애널리시스 \"『GTA 6』 출시 2주간 PS4→PS5 업그레이드 35만 명 돌파\"\n- 콘진원 2027 전망 '비즈 매트릭스'…게임 AI 활용률 77.5%·『붉은사막』 700만 장 돌파 속 양극화\n- AI 복제 막으려 데모 취소했던 인디 『퓨키 가디스 샷 트릭』, 출시 하루 만에 100만 장 돌파\n- 캡콤 『스트리트 파이터 6』 누적 판매 800만 장 돌파 & 사이게임즈 『우마무스메』 등 5종 AWS 이전\n- 이번 주 에픽 무료 배포 『Skull and Bones Deluxe Edition』 & 스팀 『Dying Light 2』 90% 특가!\n\n🎮 이번 주 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-181/"
+      }
+    }
+  }
+}
