@@ -397,9 +397,23 @@
       "results": {
         "carousel": {
           "caption": "12월 14일 오늘의 게임 소식 🎮\n\n📰 [뉴스] CDPR \"창작물은 인간이 제작\" · 이브 온라인 개인정보 유출 · 테이크투 GTA 6 비공식 PC판 DMCA 삭제 · 언리얼 엔진 5.9 AI 탑재 · 패스 오브 엑자일 2 동접 67만 돌파 · 더 위쳐 4 찜 100만 · 삼국지 15 제작 발표\n📅 [출시] 팰월드 에픽판 · 검은사막 모바일 에이전트 · 메이플스토리 셀렉션 · 하트 트레저 스텔라 저니 · 새니태리엄 인핸스드\n✍️ [인사이트] AI 도구와 인간 창작의 경계선, 그리고 67만 동접·위시리스트 100만이 증명한 'IP 신뢰와 보안'의 무게\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #더위쳐4 #패스오브엑자일2 #언리얼엔진 #이브온라인 #GTA6 #삼국지15 #팰월드 #검은사막모바일 #메이플스토리 #게임개발 #생성형AI #게임보안 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_182/card_cover.png",
+            "web/instagram/edition_182/card_news.png",
+            "web/instagram/edition_182/card_calendar.png",
+            "web/instagram/edition_182/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-14T06:11:35.335188"
     },
     "linkedin": {
       "results": {
@@ -411,8 +425,31 @@
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 『더 위쳐 4』가 24시간 만에 스팀 위시리스트 100만 건을 돌파하고, 『패스 오브 엑자일 2』가 동접 67만 명을 넘기며 주말 게임계를 뜨겁게 달궜습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- CD 프로젝트 레드 CFO \"플레이어 경험 창작물은 인간이 제작…개발용 AI·신규 IP 인수 검토\"\n- 『이브 온라인』 개발사 펜리스 크리에이션즈, 로그인 정보 유출로 인게임 첩보망 타격 우려\n- 테이크투, 『GTA 6』 비공식 PC판 깃허브 저장소 약 1만 4,000개 DMCA 삭제 요청\n- 에픽게임즈, 생성형 AI 제작 도구·웹 구동 지원 담은 '언리얼 엔진 5.9' 출시\n- 『패스 오브 엑자일 2』 정식 출시 첫 주말 스팀 동접 67만 6,414명 돌파\n- 코에이 테크모, 40주년 맞아 6년 만의 정식 넘버링 『삼국지 15』 제작 공식 발표\n- 이번 주 주목 출시·업데이트: 『팰월드』 에픽판, 『검은사막 모바일』 에이전트, 『메이플스토리』 셀렉션\n\n🎮 레딧에서 2만 1천 추천을 받은 '스팀 847개 보유 중 12개만 플레이' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-182/"
-      }
+        "text": "🔥 『더 위쳐 4』가 24시간 만에 스팀 위시리스트 100만 건을 돌파하고, 『패스 오브 엑자일 2』가 동접 67만 명을 넘기며 주말 게임계를 뜨겁게 달궜습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- CD 프로젝트 레드 CFO \"플레이어 경험 창작물은 인간이 제작…개발용 AI·신규 IP 인수 검토\"\n- 『이브 온라인』 개발사 펜리스 크리에이션즈, 로그인 정보 유출로 인게임 첩보망 타격 우려\n- 테이크투, 『GTA 6』 비공식 PC판 깃허브 저장소 약 1만 4,000개 DMCA 삭제 요청\n- 에픽게임즈, 생성형 AI 제작 도구·웹 구동 지원 담은 '언리얼 엔진 5.9' 출시\n- 『패스 오브 엑자일 2』 정식 출시 첫 주말 스팀 동접 67만 6,414명 돌파\n- 코에이 테크모, 40주년 맞아 6년 만의 정식 넘버링 『삼국지 15』 제작 공식 발표\n- 이번 주 주목 출시·업데이트: 『팰월드』 에픽판, 『검은사막 모바일』 에이전트, 『메이플스토리』 셀렉션\n\n🎮 레딧에서 2만 1천 추천을 받은 '스팀 847개 보유 중 12개만 플레이' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-182/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-14T06:12:23.880941"
     }
+  },
+  "email_delivery": {
+    "edition_num": "182",
+    "date": "2026-12-14",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-14T06:11:25.617235"
   }
 }
