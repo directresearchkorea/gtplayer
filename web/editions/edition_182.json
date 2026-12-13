@@ -1,0 +1,418 @@
+{
+  "num": "182",
+  "date": "2026-12-14",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-14",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_182.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Human creative craftsmanship and AI-assisted game engineering alongside digital IP defense and cybersecurity in modern gaming. Composition: In the center, a warm, luminous artisan game studio desk filled with hand-painted fantasy maps, glowing silver sword sketches, and a human director's hand guiding holographic character wireframes; on the left, sleek neural-network node streams and floating web-browser engine viewports help build distant golden castles without touching the central canvas; on the right, a crystalline security shield and glowing digital vault protect player identity constellations from encroaching shadow tendrils. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "팰월드 (Palworld) 에픽게임즈 스토어판",
+          "dev": "Pocketpair",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "타워 보스 영입 등 대형 v1.1 업데이트와 함께 12월 15일 에픽게임즈 스토어에 정식 출시되며, 구매자에게는 『포트나이트』 '디프레소(ンダコアラ)' 의상·이모트 특전이 제공됩니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/97122",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "update",
+          "game": "검은사막 모바일 - 에이전트 (Black Desert Mobile)",
+          "dev": "펄어비스",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "'2026 칼페온 연회'에서 공개된 낫과 리볼버를 다루는 신규 클래스 '에이전트'와 신규 지역 '울루키타', 신성 등급 '태초의 장비'를 포함한 겨울 대규모 업데이트가 12월 15일 적용됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324530",
+          "source_name": "인벤"
+        },
+        {
+          "category": "update",
+          "game": "메이플스토리 - 셀렉션 (MapleStory)",
+          "dev": "넥슨",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "최고 레벨 350 확장과 신규 지역 '울티마 폴리스', 메카닉 리마스터 및 『오버워치』 컬래버레이션, 챌린저스 월드 시즌5를 담은 겨울 대규모 업데이트가 12월 17일 시작됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324526",
+          "source_name": "인벤"
+        },
+        {
+          "category": "release",
+          "game": "하트 트레저 스텔라 저니 (Heart Treasure: Stellar Journey)",
+          "dev": "G-MODE",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "Switch 2",
+            "Switch"
+          ],
+          "color": "#10b981",
+          "note": "팝업 그림책처럼 펼쳐지는 우주를 탐험하며 숨겨진 하트를 찾는 어드벤처 게임이 신규 행성 2종을 추가한 닌텐도 스위치 2 및 스위치 버전으로 12월 17일 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/066/G106606/20261210051/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "새니태리엄 인핸스드 (Sanitarium Enhanced)",
+          "dev": "QUByte Interactive / DreamForge Intertainment",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1998년 '올해의 어드벤처 게임'에 빛나는 클래식 심리 호러 포인트 앤 클릭 명작을 현대적 편의 기능과 함께 되살린 인핸스드 에디션이 12월 15일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4980620/Sanitarium_Enhanced/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 IESF 세계 e스포츠 선수권대회",
+          "note": "국제e스포츠연맹(IESF) 주최로 『카운터 스트라이크 2』, 『도타 2』, 『모바일 레전드: 뱅뱅』 등 주요 종목 국가대표팀이 맞붙는 글로벌 e스포츠 종합 대회",
+          "venue": "인도네시아",
+          "date": "2026-12-15~2026-12-20",
+          "tag": "e스포츠",
+          "d_day_str": "D-1",
+          "website": "https://iesf.org"
+        },
+        {
+          "name": "코지마 프로덕션 10주년 전시회 '비욘드 더 스트랜드'",
+          "note": "코지마 프로덕션 설립 10주년을 맞아 『데스 스트랜딩』 초기 프로토타입부터 신작 『OD』 관련 전시, VR 오피스 투어까지 선보이는 오프라인 특별전",
+          "venue": "일본 도쿄 아자부다이 힐즈 갤러리",
+          "date": "2026-10-31~2026-12-20",
+          "tag": "오프라인 행사",
+          "d_day_str": "진행 중",
+          "website": "https://www.inven.co.kr/webzine/news/?news=324330"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "CD 프로젝트 레드 CFO \"플레이어가 경험하는 모든 창작물은 인간이 제작…개발용 AI 도구 연구와 신규 IP 인수도 검토\"",
+          "source": "PC Gamer",
+          "time": "2026-12-12",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『이브 온라인』 개발사 펜리스 크리에이션즈, 로그인 인증정보 탈취로 계정·실명 등 개인정보 유출…인게임 첩보망 타격 우려",
+          "source": "PC Gamer",
+          "time": "2026-12-13",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+        },
+        {
+          "category": "legal",
+          "tag": "법률",
+          "title": "테이크투 인터랙티브, 『GTA 6』 비공식 PC 이식 프로젝트에 DMCA 철퇴…깃허브 저장소 약 1만 4,000개 삭제 조치",
+          "source": "게임메카",
+          "time": "2026-12-13",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785503"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "에픽게임즈, 생성형 AI 제작 도구·웹 브라우저 구동 지원 담은 '언리얼 엔진 5.9' 출시",
+          "source": "게임메카",
+          "time": "2026-12-13",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785475"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『패스 오브 엑자일 2』 정식 출시 첫 주말 스팀 동시접속자 67만 6,414명 돌파…얼리 액세스 최고 기록 경신",
+          "source": "게임메카",
+          "time": "2026-12-13",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785499"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "CD 프로젝트 레드 차기작 『더 위쳐 4』, TGA 2026 트레일러 공개 후 24시간 만에 스팀 위시리스트 100만 건 돌파",
+          "source": "4Gamer",
+          "time": "2026-12-13",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/066/G106678/20261213001/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "코에이 테크모, 시리즈 40주년 맞아 6년 만의 정식 넘버링 신작 『삼국지 15』 제작 공식 발표",
+          "source": "電撃オンライン",
+          "time": "2026-12-12",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/97195"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "AI 도구와 인간 창작의 경계선, 그리고 67만 동접·위시리스트 100만이 증명한 'IP 신뢰와 보안'의 무게",
+      "intro": "에픽게임즈가 생성형 AI 제작 도구를 내장한 '언리얼 엔진 5.9'를 내놓은 주말, CD 프로젝트 레드는 \"플레이어가 경험하는 모든 창작물은 끝까지 사람이 만든다\"고 선을 그으며 『더 위쳐 4』 위시리스트 100만 건 돌파라는 열광적인 응답을 얻었습니다. 한편 『패스 오브 엑자일 2』가 스팀 동시접속자 67만 명을 넘어선 가운데, 『이브 온라인』 개인정보 유출과 『GTA 6』 DMCA 단속은 대형 IP일수록 보안과 권리 방어가 생존의 핵심임을 일깨워 줍니다.",
+      "points": "생성형 AI를 둘러싼 게임 업계의 전략이 '무엇을 자동화하고 무엇을 지킬 것인가'라는 정교한 경계 긋기로 수렴하고 있습니다. 에픽게임즈는 지난 10일 텍스트·레퍼런스 기반 에셋 제작과 외부 AI 연동, 웹 브라우저 구동까지 품은 '언리얼 엔진 5.9'를 선보이며 개발 파이프라인의 생산성 한계를 밀어 올렸습니다. 플레이스테이션 스튜디오 루이스 빌레가스 CTO 역시 AAA 제작비가 2억 달러를 넘어선 현실을 짚으며, 모든 게임이 200~300시간 분량에 매달리기보다 AI로 반복 공정을 줄여 지속 가능성을 확보해야 한다고 진단했습니다. 반면 CD 프로젝트 레드의 피오트르 니엘루보비치 CFO는 로이터 인터뷰에서 개발용 AI 도구를 연구하면서도 \"스토리·그래픽·음성 등 플레이어가 마주하는 모든 경험은 철저히 인간이 창작한다\"고 못 박았습니다. 2027년 말까지 인력을 1,500명에서 1,800명 이상으로 늘리겠다는 선언까지 더해진 이 원칙은, 커뮤니티의 신뢰를 얻는 데 즉각적인 힘으로 작용했습니다.\n\n플레이어가 열광하는 지점은 결국 '검증된 장인정신과 오랜 IP 유산'입니다. 더 게임 어워드 2026에서 시리와 게롤트, 레이디 가가 출연 트레일러를 공개한 『더 위쳐 4』는 24시간도 되지 않아 스팀 위시리스트 100만 건을 돌파했습니다. 그라인딩 기어 게임즈의 『패스 오브 엑자일 2』 역시 정식 출시 첫 주말 스팀 동시접속자 67만 6,414명을 기록하며 얼리 액세스 당시 최고치(57만 8,569명)를 가볍게 넘어섰습니다. 일본에서는 코에이 테크모가 시리즈 40주년을 맞아 6년 만의 정식 넘버링 신작 『삼국지 15』 개발을 공식화하며 클래식 전략 IP의 건재함을 알렸습니다.\n\n**하지만 거대한 팬덤과 생태계가 모일수록, 그 신뢰를 위협하는 보안·IP 침해 리스크도 함께 커집니다.** 『이브 온라인』을 운영하는 펜리스 크리에이션즈(구 CCP 게임즈)는 로그인 서비스 인증정보 탈취로 계정명과 캐릭터명, 일부 실명과 생년월일이 유출되는 사고를 겪었습니다. 비밀번호와 결제 정보는 무사했지만, 수년간 부계정으로 적대 세력에 잠입해 온 첩보 메타가 핵심인 게임 특성상 유저 정체성 노출 우려가 치명타로 부각됐습니다. 테이크투 인터랙티브가 정식 PC판이 나오기 전 『GTA 6』를 PC로 구동하려던 비공식 프로젝트 관련 깃허브 저장소 약 1만 4,000개에 일괄 DMCA 삭제를 요청한 사건 역시, AI 시대에도 변치 않는 게임사의 최종 경쟁력은 '인간이 빚은 IP의 가치'와 '그 생태계를 지키는 보안·권리 수호 역량'에 있음을 분명히 보여줍니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": true,
+      "items": [],
+      "title": "steam needs to add this",
+      "score": 21040,
+      "url": "https://i.redd.it/mc55f7txga7i1.png",
+      "preview_img": "https://i.redd.it/mc55f7txga7i1.png",
+      "permalink": "https://www.reddit.com/comments/1yjqb4x",
+      "subreddit": "pcmasterrace",
+      "author": "PewCritic",
+      "num_comments": 0,
+      "what_happened": "레딧 r/pcmasterrace에서 추천 2만 1천 개를 넘기며 게이머들의 폭풍 공감을 끌어낸 '스팀에 꼭 추가돼야 할 기능' 밈입니다. 게임을 결제하려는 순간 \"보유한 847개 게임 중 12개만 플레이했는데 정말 사시겠습니까?\"라는 뼈 때리는 확인창이 뜨지만, 하단 버튼 두 개가 모두 '그래도 구매(Buy anyway)'로 채워져 있어 라이브러리 수집가들의 웃픈 현실을 유쾌하게 꼬집습니다.",
+      "one_liner": "양심 고백 경고창이 떠도 버튼이 둘 다 'Buy anyway'라면 결국 결제할 수밖에 없죠—오늘도 라이브러리만 두둑해집니다 💸🛒"
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Palworld (Epic Games Store Edition)",
+        "releases.0.note": "Arrives on the Epic Games Store on December 15 alongside the major v1.1 update adding tower boss recruitment, granting buyers the Fortnite Depresso Outfit and Depresso's Espresso Emote.",
+        "releases.0.dev": "Pocketpair",
+        "releases.1.game": "Black Desert Mobile - Agent",
+        "releases.1.note": "Unveiled at the 2026 Calpheon Ball, this major winter update brings the scythe-and-revolver wielding new class Agent, the Ulukita region, and Dawn-grade Primordial gear on December 15.",
+        "releases.1.dev": "Pearl Abyss",
+        "releases.2.game": "MapleStory - Selection",
+        "releases.2.note": "A massive winter update introducing a level cap raise to 350, the new Ultima Polis region, a Mechanic remaster with an Overwatch collaboration, and Challengers World Season 5 launches December 17.",
+        "releases.2.dev": "Nexon",
+        "releases.3.game": "Heart Treasure: Stellar Journey",
+        "releases.3.note": "A cozy cosmic hidden-heart adventure set across pop-up picture-book worlds launches on Nintendo Switch 2 and Switch on December 17 with two brand-new planets.",
+        "releases.3.dev": "G-MODE",
+        "releases.4.game": "Sanitarium Enhanced",
+        "releases.4.note": "An enhanced edition of the acclaimed 1998 psychological horror point-and-click classic modernized with quality-of-life improvements launches on Steam on December 15.",
+        "releases.4.dev": "QUByte Interactive / DreamForge Intertainment",
+        "events.0.name": "2026 IESF World Esports Championship",
+        "events.0.note": "The International Esports Federation's flagship national-team tournament featuring Counter-Strike 2, Dota 2, and Mobile Legends: Bang Bang",
+        "events.0.venue": "Indonesia",
+        "events.1.name": "Kojima Productions 10th Anniversary Exhibition 'Beyond the Strand'",
+        "events.1.note": "A special offline exhibition celebrating 10 years of Kojima Productions with Death Stranding prototypes, OD exhibits, and a VR studio tour",
+        "events.1.venue": "Azabudai Hills Gallery, Tokyo, Japan"
+      },
+      "briefing": {
+        "items.0.title": "CD Projekt Red CFO Says Everything Players Experience Will Stay 'Created by People' Despite Internal AI Tooling and IP M&A Plans",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-12",
+        "items.1.title": "EVE Online Developer Fenris Creations Suffers Login Data Breach Exposing Player Names, Emails, and Birthdates",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-13",
+        "items.2.title": "Take-Two Issues Sweeping DMCA Takedown Targeting Roughly 14,000 GitHub Repos Over Unofficial GTA 6 PC Ports",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-13",
+        "items.3.title": "Epic Games Releases Unreal Engine 5.9 With Built-In Generative AI Asset Tools and Web Browser Runtime Support",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-13",
+        "items.4.title": "Path of Exile 2 Surges Past 676,414 Concurrent Steam Players in Launch Weekend, Shattering Early Access Record",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-13",
+        "items.5.title": "CD Projekt Red's The Witcher 4 Tops 1 Million Wishlists in Under 24 Hours After The Game Awards 2026 Trailer",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-13",
+        "items.6.title": "Koei Tecmo Officially Announces Romance of the Three Kingdoms 15 for Series' 40th Anniversary",
+        "items.6.source": "Dengeki Online",
+        "items.6.time": "2026-12-12"
+      },
+      "drk": {
+        "title": "Drawing the Line Between AI Tooling and Human Craft—And Why IP Security Still Defines Market Leaders",
+        "intro": "On the same weekend Epic Games launched Unreal Engine 5.9 with native generative AI workflows, CD Projekt Red pledged that everything players experience in its games will remain crafted by humans—and watched The Witcher 4 cross 1 million wishlists in under 24 hours. Meanwhile, Path of Exile 2's 676K Steam surge, EVE Online's data breach, and Take-Two's 14,000-repo DMCA sweep show how fiercely studios must guard both player trust and IP boundaries.",
+        "points": "Game industry leaders are drawing a sharper boundary between back-end engineering efficiency and front-end creative authorship. Epic Games rolled out Unreal Engine 5.9 on December 10, integrating prompt-driven asset generation, external AI pipeline hooks, and experimental browser execution directly inside the editor. PlayStation Studios CTO Luis Villegas similarly warned that AAA budgets topping $200 million are unsustainable, arguing studios must curb 200-to-300-hour bloat and automate repetitive work with AI. Yet CD Projekt Red CFO Piotr Nielubowicz told Reuters that while the studio builds internal AI tools, every story beat, visual, and voice players encounter will stay strictly human-made—backed by plans to expand headcount from 1,500 to over 1,800 by late 2027.\n\nPlayers continue to reward proven craftsmanship and enduring IP heritage at massive scale. Following its Game Awards 2026 trailer featuring Ciri, Geralt, and Lady Gaga's character Aurelia, The Witcher 4 surpassed 1 million wishlists in less than a day. Grinding Gear Games' Path of Exile 2 also hit 676,414 concurrent Steam players on its full 1.0 launch weekend—easily eclipsing its 2024 Early Access peak of 578,569 even before counting console and standalone clients. In Japan, Koei Tecmo celebrated the 40th anniversary of Romance of the Three Kingdoms by officially greenlighting Romance of the Three Kingdoms 15 under longtime producer Kou Shibusawa, its first numbered entry in six years.\n\n**As ecosystems and fanbases grow larger, protecting player trust and intellectual property becomes just as decisive as shipping hit content.** EVE Online developer Fenris Creations (formerly CCP Games) disclosed a login-credential breach that exposed account names, character names, and some pre-2019 players' real names and birthdates—threatening the covert alt-account spy networks that define EVE's meta even though passwords and payment data remained safe. At the same time, Take-Two Interactive filed sweeping DMCA notices hitting roughly 14,000 GitHub repositories tied to unofficial GTA 6 PC port attempts. Even in an era of rapid AI tooling, durable winners will be the studios that pair unmistakably human creativity with airtight security and IP defense."
+      },
+      "meme": {
+        "what_happened": "This r/pcmasterrace post racked up over 21,000 upvotes with a mockup of a Steam 'Confirm purchase' popup that reads: 'You own 847 games. You have played 12 of them.'—while offering two identical green buttons that both say 'Buy anyway.'",
+        "one_liner": "Even a brutal reality check about our backlog can't stop a Steam sale when every button says 'Buy anyway' 💸🛒"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "パルワールド（Palworld）Epic Games Store版",
+        "releases.0.note": "塔ボスの仲間化などを盛り込んだ大型アップデートv1.1とともに12月15日にEpic Games Storeで配信開始。購入特典として『フォートナイト』の「ンダコアラ」衣装・エモートが付属します。",
+        "releases.0.dev": "ポケットペア",
+        "releases.1.game": "黒い砂漠モバイル - 新クラス「エージェント」",
+        "releases.1.note": "「2026 カルフェオン宴会」で発表された鎌とリボルバーを操る新クラス「エージェント」や新地域「ウルキタ」、神聖等級「太初の装備」を含む冬の大規模アップデートが12月15日に適用されます。",
+        "releases.1.dev": "Pearl Abyss",
+        "releases.2.game": "メイプルストーリー - 冬アップデート「セレクション」",
+        "releases.2.note": "レベル上限350への拡張や新地域「ウルティマポリス」、メカニックのリマスターと『オーバーウォッチ』コラボ、チャレンジャーズワールドSeason5を含む大型アップデートが12月17日より順次開始されます。",
+        "releases.2.dev": "ネクソン",
+        "releases.3.game": "ハートレジャー ステラージャーニー",
+        "releases.3.note": "しかけ絵本のような宇宙を旅しながら隠されたハートを探すハート探しゲームが、新たに2つの惑星を追加したNintendo Switch 2／Nintendo Switch版として12月17日に配信されます。",
+        "releases.3.dev": "ジー・モード",
+        "releases.4.game": "サニタリウム エンハンスト（Sanitarium Enhanced）",
+        "releases.4.note": "1998年に高い評価を受けた名作心理ホラー・ポイント＆クリックアドベンチャーを、現代向けの快適化機能とともに蘇らせたリマスター版が12月15日にSteamで発売されます。",
+        "releases.4.dev": "QUByte Interactive / DreamForge Intertainment",
+        "events.0.name": "2026 IESF 世界eスポーツ選手権",
+        "events.0.note": "国際eスポーツ連盟（IESF）が主催し、『Counter-Strike 2』『Dota 2』『モバイル・レジェンド：Bang Bang』などで各国代表が激突する総合eスポーツ大会",
+        "events.0.venue": "インドネシア",
+        "events.1.name": "コジマプロダクション10周年企画展「Beyond the Strand」",
+        "events.1.note": "コジマプロダクション設立10周年を記念し、『デス・ストランディング』初期プロトタイプから新作『OD』展示、VRオフィスツアーまで公開される特別展",
+        "events.1.venue": "東京・麻布台ヒルズギャラリー"
+      },
+      "briefing": {
+        "items.0.title": "CD PROJEKT REDのCFO「プレイヤーが体験する要素はすべて人が作る」…開発用AIツール研究と新規IP買収も検討",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-12",
+        "items.1.title": "『EVE Online』開発元Fenris Creationsで個人情報流出…アカウント名や一部本名・生年月日が露出しゲーム内諜報網へ懸念",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-13",
+        "items.2.title": "テイクツー、『GTA 6』非公式PC移植プロジェクトにDMCA削除要請…GitHub上の関連リポジトリ約1万4,000件が対象に",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-13",
+        "items.3.title": "Epic Games、生成AIアセット制作機能とブラウザ実行対応を備えた「Unreal Engine 5.9」をリリース",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-13",
+        "items.4.title": "『Path of Exile 2』正式版が初週末にSteam同時接続67万6,414人を突破…アーリーアクセス時の最高記録を更新",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-13",
+        "items.5.title": "CD PROJEKT RED新作『ウィッチャー4』、TGA 2026映像公開から24時間足らずでウィッシュリスト登録100万件を突破",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-13",
+        "items.6.title": "コーエーテクモ、シリーズ40周年に合わせて6年ぶりのナンバリング最新作『三國志15』の制作を正式発表",
+        "items.6.source": "電撃オンライン",
+        "items.6.time": "2026-12-12"
+      },
+      "drk": {
+        "title": "AIツールと人の手による創作の境界線、そして同接67万人・ウィッシュリスト100万件が示す「IPの信頼と防衛力」",
+        "intro": "Epic Gamesが生成AI制作ツールを組み込んだ「Unreal Engine 5.9」を公開した週末、CD PROJEKT REDは「プレイヤーが体験するものはすべて人が創る」と明言し、『ウィッチャー4』で24時間以内のウィッシュリスト100万件突破という熱狂的な反応を得ました。一方、『Path of Exile 2』の同時接続67万人突破や『EVE Online』の情報流出、テイクツーのDMCA一斉削除は、巨大IPほどセキュリティと権利防衛が不可欠であることを突きつけています。",
+        "points": "生成AIをめぐるゲーム業界の戦略は、「何を自動化し、何を守るべきか」という明確な線引きへと収斂しつつあります。Epic Gamesは12月10日、テキスト入力でのアセット生成や外部AI連携、Webブラウザ上での試験的な実行環境を備えた「Unreal Engine 5.9」を投入し、開発工程の効率化を一段と押し広げました。PlayStation Studiosのルイス・ビジェガスCTOも、AAA開発費が2億ドルを超える現状を踏まえ、200〜300時間規模の肥大化を見直して反復作業をAIで補う必要性を訴えています。対照的にCD PROJEKT REDのピオトル・ニエルボヴィッチCFOはロイターの取材に対し、開発支援AIを研究しつつも「ストーリーやグラフィック、音声などプレイヤーが体験する要素は完全に人間の手で作る」と断言し、2027年末までに開発体制を1,500人から1,800人超へ拡充する方針を示しました。\n\nプレイヤーが時間と期待を寄せる先にあるのは、やはり「確かな職人技と歴史あるIPへの信頼」です。「The Game Awards 2026」でシリやゲラルト、レディー・ガガ演じるアウレリアが登場する最新トレーラーを公開した『ウィッチャー4』は、24時間足らずでウィッシュリスト100万件を突破しました。Grinding Gear Gamesの『Path of Exile 2』も正式版ローンチ初週末にSteam最大同時接続67万6,414人を記録し、アーリーアクセス期の記録（57万8,569人）を大きく塗り替えています。日本でもコーエーテクモゲームスが『三國志』シリーズ40周年に合わせて6年ぶりの正統ナンバリング新作『三國志15』の制作を正式発表し、長寿戦略IPの底力を印象づけました。\n\n**しかしファンダムと経済圏が巨大化するほど、その信頼基盤を揺るがすセキュリティや権利侵害のリスクも増大します。** 『EVE Online』を運営するFenris Creations（旧CCP Games）ではログイン認証情報の不正取得によりアカウント名やキャラクター名、一部プレイヤーの本名・生年月日が流出し、パスワードや決済情報は無傷だったものの、サブキャラによる諜報活動が根幹をなす同作ならではのアイデンティティ露見が懸念されています。さらにテイクツー・インタラクティブは、PC版発売前の『GTA 6』非公式移植プロジェクトに関連する約1万4,000件のGitHubリポジトリへDMCA削除要請を突きつけました。AI活用が進む時代であっても、最終的に勝敗を分けるのは「人が生み出すIPの独自性」と「それを守り抜くセキュリティ・法務の防衛力」にほかなりません。"
+      },
+      "meme": {
+        "what_happened": "Redditのr/pcmasterraceで2万1,000件以上の高評価を集めた「Steamにぜひ実装してほしい購入確認画面」のミームです。「あなたは847本のゲームを所持していますが、実際に遊んだのは12本だけです。本当に買いますか？」と良心に問いかけながら、下部のボタンが2つとも「それでも買う（Buy anyway）」になっている絶妙な皮肉が笑いを誘います。",
+        "one_liner": "良心の警告ウィンドウが出ても選択肢が両方「Buy anyway」なら抗えませんね—今日も積みゲーが静かに増えていきます 💸🛒"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "위쳐 4 하루 만에 찜 100만 돌파 & 언리얼 5.9 AI 탑재, POE2 동접 67만·이브 온라인 유출 파장 ⚡ (feat. 오늘의 밈)",
+    "en": "The Witcher 4 Hits 1M Wishlists in 24 Hours, Unreal 5.9 Adds AI & PoE 2 Surges Past 676K ⚡ (feat. Meme of the Day)",
+    "ja": "『ウィッチャー4』24時間未満で100万登録＆UE5.9に生成AI搭載、『PoE 2』同接67万人・EVE情報流出 ⚡ (feat. 今日のミーム)"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "『더 위쳐 4』가 하루 만에 위시리스트 100만 건을 돌파하고 『패스 오브 엑자일 2』가 스팀 동접 67만 명을 넘어섰습니다! 언리얼 엔진 5.9의 생성형 AI 탑재, 이브 온라인 해킹 파장과 레딧 2.1만 추천 '스팀 847개 보유' 밈까지 🎮⚡\nhttps://www.gtplayer.net/edition-182/\n#더위쳐4 #패스오브엑자일2 #언리얼엔진 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 14일 오늘의 게임 소식 🎮\n\n📰 [뉴스] CDPR \"창작물은 인간이 제작\" · 이브 온라인 개인정보 유출 · 테이크투 GTA 6 비공식 PC판 DMCA 삭제 · 언리얼 엔진 5.9 AI 탑재 · 패스 오브 엑자일 2 동접 67만 돌파 · 더 위쳐 4 찜 100만 · 삼국지 15 제작 발표\n📅 [출시] 팰월드 에픽판 · 검은사막 모바일 에이전트 · 메이플스토리 셀렉션 · 하트 트레저 스텔라 저니 · 새니태리엄 인핸스드\n✍️ [인사이트] AI 도구와 인간 창작의 경계선, 그리고 67만 동접·위시리스트 100만이 증명한 'IP 신뢰와 보안'의 무게\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #더위쳐4 #패스오브엑자일2 #언리얼엔진 #이브온라인 #GTA6 #삼국지15 #팰월드 #검은사막모바일 #메이플스토리 #게임개발 #생성형AI #게임보안 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "AI 도구와 인간 창작의 경계선, 그리고 67만 동접·위시리스트 100만이 증명한 'IP 신뢰와 보안'의 무게 ⚡\n\n에픽게임즈가 생성형 AI 에셋 제작과 웹 브라우저 구동을 품은 '언리얼 엔진 5.9'를 공개한 가운데, CD 프로젝트 레드는 개발용 AI 도구를 연구하면서도 \"플레이어가 경험하는 모든 스토리와 그래픽은 끝까지 인간이 제작한다\"는 원칙을 분명히 했습니다. 이와 맞물려 『더 위쳐 4』가 트레일러 공개 24시간 만에 스팀 위시리스트 100만 건을 돌파하고, 『패스 오브 엑자일 2』가 정식 출시 첫 주말 동시접속자 67만 6,414명을 넘기며 검증된 장인정신과 IP의 힘을 증명했습니다.\n\n동시에 『이브 온라인』 운영사 펜리스 크리에이션즈의 로그인 인증정보 유출과 테이크투의 『GTA 6』 비공식 PC 이식 프로젝트 1만 4,000여 개 저장소 DMCA 삭제 조치는, 팬덤과 생태계가 커질수록 보안과 IP 권리 방어가 스튜디오 생존의 핵심 역량임을 보여줍니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 출시·업데이트 일정(『팰월드』 에픽판, 『검은사막 모바일』, 『메이플스토리』 등), Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인하세요 👇\n\n#게임산업 #게임뉴스 #더위쳐4 #패스오브엑자일2 #언리얼엔진 #생성형AI #게임보안 #삼국지15 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-182/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 『더 위쳐 4』가 24시간 만에 스팀 위시리스트 100만 건을 돌파하고, 『패스 오브 엑자일 2』가 동접 67만 명을 넘기며 주말 게임계를 뜨겁게 달궜습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- CD 프로젝트 레드 CFO \"플레이어 경험 창작물은 인간이 제작…개발용 AI·신규 IP 인수 검토\"\n- 『이브 온라인』 개발사 펜리스 크리에이션즈, 로그인 정보 유출로 인게임 첩보망 타격 우려\n- 테이크투, 『GTA 6』 비공식 PC판 깃허브 저장소 약 1만 4,000개 DMCA 삭제 요청\n- 에픽게임즈, 생성형 AI 제작 도구·웹 구동 지원 담은 '언리얼 엔진 5.9' 출시\n- 『패스 오브 엑자일 2』 정식 출시 첫 주말 스팀 동접 67만 6,414명 돌파\n- 코에이 테크모, 40주년 맞아 6년 만의 정식 넘버링 『삼국지 15』 제작 공식 발표\n- 이번 주 주목 출시·업데이트: 『팰월드』 에픽판, 『검은사막 모바일』 에이전트, 『메이플스토리』 셀렉션\n\n🎮 레딧에서 2만 1천 추천을 받은 '스팀 847개 보유 중 12개만 플레이' 밈과 Dr. K 인사이트까지 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-182/"
+      }
+    }
+  }
+}
