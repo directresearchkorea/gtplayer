@@ -417,10 +417,24 @@
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "AI 도구와 인간 창작의 경계선, 그리고 67만 동접·위시리스트 100만이 증명한 'IP 신뢰와 보안'의 무게 ⚡\n\n에픽게임즈가 생성형 AI 에셋 제작과 웹 브라우저 구동을 품은 '언리얼 엔진 5.9'를 공개한 가운데, CD 프로젝트 레드는 개발용 AI 도구를 연구하면서도 \"플레이어가 경험하는 모든 스토리와 그래픽은 끝까지 인간이 제작한다\"는 원칙을 분명히 했습니다. 이와 맞물려 『더 위쳐 4』가 트레일러 공개 24시간 만에 스팀 위시리스트 100만 건을 돌파하고, 『패스 오브 엑자일 2』가 정식 출시 첫 주말 동시접속자 67만 6,414명을 넘기며 검증된 장인정신과 IP의 힘을 증명했습니다.\n\n동시에 『이브 온라인』 운영사 펜리스 크리에이션즈의 로그인 인증정보 유출과 테이크투의 『GTA 6』 비공식 PC 이식 프로젝트 1만 4,000여 개 저장소 DMCA 삭제 조치는, 팬덤과 생태계가 커질수록 보안과 IP 권리 방어가 스튜디오 생존의 핵심 역량임을 보여줍니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 출시·업데이트 일정(『팰월드』 에픽판, 『검은사막 모바일』, 『메이플스토리』 등), Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인하세요 👇\n\n#게임산업 #게임뉴스 #더위쳐4 #패스오브엑자일2 #언리얼엔진 #생성형AI #게임보안 #삼국지15 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-182/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-182/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7538075424745168896/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-14.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Saher Mohamed님에게 1촌 신청",
+            "Nayoung Lee님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-14T12:01:14.598825"
     },
     "youtube_community": {
       "results": {

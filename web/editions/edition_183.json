@@ -1,0 +1,404 @@
+{
+  "num": "183",
+  "date": "2026-12-15",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-15",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_183.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Platform quality gatekeeping purging mass-produced shovelware while small creative indie teams and strategic alliances thrive in a disciplined market. Composition: On the left, a sleek luminous console storefront gate with a glowing crystalline filter scans and sweeps away a swarm of generic grey clone cartridges; in the center, a warm, vibrant indie creator conducts glowing celestial nebulae and starlight melodies with bare hands inside an intimate workshop; on the right, two intertwined golden bridges connect rising studio towers under a crisp dawn sky. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "도원암귀 크림슨 인페르노 (桃源暗鬼 Crimson Inferno)",
+          "dev": "Com2uS Japan",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "인기 애니메이션·만화 『도원암귀』를 원작으로 컴투스 재팬이 선보이는 턴제 RPG 신작으로, 12월 15일 앱스토어·구글 플레이 및 DMM GAMES 등 멀티 플랫폼으로 정식 서비스를 시작합니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/893/G089379/20261214037/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "휴버트 (Hubert) PS5판",
+          "dev": "브로캡스튜디오",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "PS5"
+          ],
+          "color": "#10b981",
+          "note": "냄새와 움직임, 본능으로 세상을 인식하는 양치기 개 휴버트와 소녀 릴리가 미지의 황야를 탐험하는 어드벤처 게임의 PS5 버전이 스팀 출시에 이어 12월 15일 정식 발매됩니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785221",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "아메리칸 트럭 시뮬레이터 - 로드 트립: RAM & 닷지",
+          "dev": "SCS Software",
+          "date": "12월 15일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "대형 트럭 대신 2025 RAM 1500 픽업트럭, 1970 닷지 차저, 2002 닷지 바이퍼, 2023 닷지 챌린저를 몰고 미국 전역을 달리는 신규 DLC가 12월 15일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3793190/American_Truck_Simulator_Road_Trip_RAM_Dodge/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "프로 사커 클럽을 만들자! 2027 (サカつく2027) Ver 3.0",
+          "dev": "SEGA",
+          "date": "12월 16일(수)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC",
+            "PS5",
+            "PS4"
+          ],
+          "color": "#3b82f6",
+          "note": "세가의 축구 클럽 경영 시뮬레이션이 12월 16일 Ver 3.0 대규모 업데이트를 통해 FC 바르셀로나·뉴캐슬 유나이티드 참전과 신규 시나리오 모드, 선수 초각성 시스템을 선보입니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/97354",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "release",
+          "game": "사쿠라의 시 -To Dance Over the Cherry Blossoms-",
+          "dev": "Makura",
+          "date": "12월 16일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "수많은 상을 휩쓴 마쿠라의 대표 비주얼 노벨 명작이 풀 HD 리컬러 아트워크와 풀 보이스(주인공 제외), 20시간 이상 분량의 서사를 담아 12월 16일 스팀으로 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 IESF 세계 e스포츠 선수권대회",
+          "note": "국제e스포츠연맹(IESF) 주최로 『카운터 스트라이크 2』, 『도타 2』, 『모바일 레전드: 뱅뱅』 등 주요 종목 국가대표팀이 맞붙는 글로벌 e스포츠 종합 대회",
+          "venue": "인도네시아",
+          "date": "2026-12-15~2026-12-20",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://iesf.org"
+        },
+        {
+          "name": "비버롹스 2026 (Beaver Rocks 2026)",
+          "note": "스마일게이트 퓨처랩이 주최하며 인디게임 전시와 『좀비고등학교』 팝업 스토어, G식백과 김성회 토크 무대 등이 펼쳐지는 수도권 최대 인디게임 축제",
+          "venue": "서울 강남구 세텍(SETEC) 제1·2전시장",
+          "date": "2026-12-18~2026-12-20",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-3",
+          "website": "https://www.gamemeca.com/view.php?gid=1785551"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "닌텐도, 내년 1월 6일부터 저품질·모방 'e숍 양산형 게임' 전면 단속…검색 차단 및 퍼블리셔 계정 해지까지",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-14",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『코인 마스터』 개발사 문 액티브, 역대 최대 매출 전망 속에서도 인력 10%인 200명 감원…올해 누적 365명 축소",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-14",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "명문 e스포츠 구단 '프나틱(Fnatic)', 적자·부채 누적에 법정관리 직후 창업자·기존 투자자 컨소시엄에 프리팩 인수",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-14",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "라인게임즈, 카카오게임즈 대상 270억 원 유상증자 결의…PC·콘솔 신작 및 『드래곤 플라이트』·『창세기전』 IP 공동 공략",
+          "source": "인벤",
+          "time": "2026-12-14",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324560"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "'룸즈' 김종화 개발자 VR 신작 『스페이스 마에스트로』, 7,000명 경쟁 뚫고 메타 VR 공모전 엔터테인먼트 부문 1위(상금 10만 달러)",
+          "source": "게임메카",
+          "time": "2026-12-14",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785534"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "2K, 『바이오쇼크 메멘토 모리』 및 2028년 출시 『바이오쇼크』 리메이크 메시지 공개…\"20년 전 못 다 이룬 요소 모두 구현\"",
+          "source": "4Gamer",
+          "time": "2026-12-14",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/067/G106715/20261214021/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "오픈소스 엔진 'Godot' 게임잼 100회 돌파…8년간 9,686편 출품되며 인디 창작작 누적 1만 편 목전",
+          "source": "4Gamer",
+          "time": "2026-12-14",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/032/G103266/20261214013/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "닌텐도 e숍의 '양산형 퇴출' 칼바람과 흑자 기업 감원: 2027년을 앞둔 게임 업계의 냉정한 구조 재편",
+      "intro": "닌텐도가 내년 1월부터 저품질·모방 게임을 e숍에서 전면 퇴출하겠다고 선언한 날, 역대 최대 매출을 눈앞에 둔 『코인 마스터』의 문 액티브는 인력 10%를 감원했고 명문 구단 프나틱은 법정관리를 거쳐 프리팩 매각을 택했습니다. 한편 한국에서는 라인게임즈와 카카오게임즈의 270억 원 전략 동맹, 그리고 미완의 졸업작품을 AI로 1주일 만에 되살려 메타 VR 공모전 정상에 오른 인디 개발자의 승전보가 엇갈렸습니다.",
+      "points": "디지털 스토어프론트의 '발견성 위기'가 결국 플랫폼의 강력한 수문장 복귀를 불러왔습니다. 닌텐도는 2027년 1월 6일부터 모든 등록작을 대상으로 새로운 e숍 콘텐츠 가이드라인을 적용합니다. 에셋을 무분별하게 재활용하거나 의미 있는 게임플레이를 제공하지 못하는 양산형 타이틀, 유명 IP를 교묘히 모방해 검색 노출을 노리는 오인 유도 게임은 '신작·할인' 탭 제외는 물론 검색 차단과 영구 삭제, 나아가 퍼블리셔 계정 해지 및 연관 계정 제재까지 받게 됩니다. 심사를 이미 통과한 타이틀에도 소급 적용되는 초강수로, 스팀 11월 신작의 83%가 동접 10명 미만에 머물고 2027년 2월 스팀 넥스트 페스트가 취소된 직후 콘솔 플랫폼마저 '질적 정화'에 나섰다는 점에서 시사하는 바가 큽니다.\n\n동시에 기업과 자본의 생존 문법은 외형 성장에서 '철저한 효율과 연대'로 급선회하고 있습니다. 이스라엘 모바일 게임사 문 액티브는 2026년 사상 최대 매출을 전망하면서도 올해만 세 번째 구조조정(이번 약 200명, 연간 누적 약 365명)을 단행하며 조직을 재편했습니다. 2023~2024년 연속 적자와 부채 압박을 겪던 e스포츠 구단 프나틱 역시 법정관리 신청 직후 기존 투자자 부트스트랩 유럽과 창업자 샘 매튜스 컨소시엄에 프리팩 방식으로 인수되며 무담보 채무를 털어내는 강도 높은 재무 수술을 거쳤습니다. 국내에서도 라인게임즈가 카카오게임즈를 대상으로 270억 원 규모의 제3자배정 유상증자를 결의해, 개발(라인게임즈)과 글로벌 PC·콘솔 퍼블리싱(카카오게임즈)을 분업하는 실리적 연합전선을 구축했습니다.\n\n**플랫폼의 문턱이 다시 높아지고 자본이 냉정해질수록, AI와 오픈소스 도구의 진짜 가치는 '양산'이 아닌 '독창적 비전의 증폭'에서 증명됩니다.** '룸즈'의 김종화 개발자가 2013년 대학원 미완성 졸업작품을 AI로 1주일간 보완·재구성한 『스페이스 마에스트로』로 전 세계 7,000여 개발자가 참가한 메타 VR 공모전에서 1위(상금 10만 달러)를 거머쥔 사례가 대표적입니다. 8년간 9,686편의 창작물을 쏟아내며 100회를 맞은 오픈소스 엔진 'Godot' 게임잼의 저력, 그리고 \"20년 전 못 다 이룬 요소를 모두 구현하겠다\"며 2028년 리메이크를 예고한 2K의 『바이오쇼크』 행보까지—앞으로 살아남는 것은 물량 공세가 아니라 대체 불가능한 창작의 밀도입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Tougen Anki: Crimson Inferno",
+        "releases.0.note": "A new turn-based RPG from Com2uS Japan adapted from the hit manga and anime Tougen Anki, launching December 15 across iOS, Android, and DMM GAMES on PC.",
+        "releases.0.dev": "Com2uS Japan",
+        "releases.1.game": "Hubert (PS5 Edition)",
+        "releases.1.note": "An atmospheric adventure seen through the instincts and senses of shepherd dog Hubert alongside young Lily as they brave a mysterious wilderness, arriving on PS5 on December 15 following its Steam debut.",
+        "releases.1.dev": "Brocap Studio",
+        "releases.2.game": "American Truck Simulator - Road Trip: RAM & Dodge",
+        "releases.2.note": "Swapping semi-trucks for American muscle and pickups—the 2025 RAM 1500, 1970 Dodge Charger, 2002 Dodge Viper, and 2023 Dodge Challenger—this road-trip DLC launches on Steam on December 15.",
+        "releases.2.dev": "SCS Software",
+        "releases.3.game": "Pro Soccer Club o Tsukurou! 2027 (SakaTsuku 2027) Ver 3.0",
+        "releases.3.note": "SEGA's football club management sim rolls out its massive Ver 3.0 update on December 16, adding FC Barcelona and Newcastle United alongside a new Scenario Mode and Super Awakening progression.",
+        "releases.3.dev": "SEGA",
+        "releases.4.game": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+        "releases.4.note": "Makura's multi-award-winning visual novel masterpiece arrives on Steam on December 16 featuring recolored Full HD visuals, full Japanese voice acting (excluding the protagonist), and 20+ hours of story.",
+        "releases.4.dev": "Makura",
+        "events.0.name": "2026 IESF World Esports Championship",
+        "events.0.note": "The International Esports Federation's flagship national-team tournament featuring Counter-Strike 2, Dota 2, and Mobile Legends: Bang Bang",
+        "events.0.venue": "Indonesia",
+        "events.1.name": "Beaver Rocks 2026",
+        "events.1.note": "Hosted by Smilegate Future Lab, Seoul's largest indie game festival bringing together playable indie showcases, a Zombie High School pop-up store, and creator talk stages",
+        "events.1.venue": "SETEC Exhibition Halls 1 & 2, Gangnam, Seoul, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Nintendo to Crack Down on Misleading and Low-Quality eShop Shovelware Starting January 6, Including Publisher Account Bans",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-14",
+        "items.1.title": "Coin Master Developer Moon Active Cutting 200 Jobs (10% of Staff) Despite Record Revenue Forecast, Reaching 365 Cuts in 2026",
+        "items.1.source": "GamesIndustry.biz",
+        "items.1.time": "2026-12-14",
+        "items.2.title": "Esports Giant Fnatic Bought Out of Administration in Pre-Pack Deal Backed by Bootstrap Europe and Founder Sam Mathews",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-14",
+        "items.3.title": "Line Games Approves KRW 27 Billion Third-Party Share Allotment to Kakao Games to Co-Push Global PC & Console Titles",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-14",
+        "items.4.title": "Korean Creator Jonghwa Kim's VR Title 'SPACE MAESTRO' Beats 7,000+ Entrants to Win $100K Top Prize at Meta VR Contest",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-14",
+        "items.5.title": "2K Shares Developer Message on BioShock Memento Mori and 2028 BioShock Remake: 'Achieving Everything We Couldn't 20 Years Ago'",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-14",
+        "items.6.title": "Open-Source Engine Godot's 'Godot Wild Jam' Hits 100th Edition, Nearing 10,000 Indie Games Created Over Eight Years",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-14"
+      },
+      "drk": {
+        "title": "Nintendo's eShop Shovelware Purge and Record-Revenue Layoffs: A Sobering Industry Reset Heading Into 2027",
+        "intro": "On the same day Nintendo unveiled strict rules to scrub low-quality and copycat games from the eShop starting January, Coin Master studio Moon Active cut 10% of its workforce despite record revenue projections, and esports stalwart Fnatic restructured through a pre-pack buyout out of administration. Meanwhile in Korea, Line Games and Kakao Games forged a KRW 27 billion publishing alliance while a solo developer revived a 2013 prototype with AI in one week to claim Meta's $100K VR crown.",
+        "points": "Digital storefront discoverability has reached a breaking point, forcing platform holders back into active gatekeeping. Effective January 6, 2027, Nintendo's updated developer guidelines target asset-flip repetition, titles lacking meaningful gameplay, and copycat listings engineered to game search rankings. Offending games—even those that already cleared lot check—face exclusion from New Releases and Great Deals, search removal, or total delisting, while repeat offenders risk losing their publisher accounts and affiliated entities altogether. Coming right after data showed 83% of November Steam releases failing to hit 10 concurrent players and the cancellation of February 2027's Steam Next Fest, console platforms are now drawing a hard line against low-effort oversupply.\n\nAt the corporate level, survival strategy has pivoted decisively from top-line expansion to ruthless discipline and strategic partnerships. Israeli mobile powerhouse Moon Active is executing its third layoff round of 2026—roughly 200 roles, bringing annual cuts to around 365—even as it forecasts its highest revenue year ever. In esports, Fnatic followed consecutive multi-million-pound losses by entering administration and completing a pre-pack sale to a consortium led by Bootstrap Europe and founder Sam Mathews, wiping out unsecured debt at heavy cost to earlier crowdfunders. In South Korea, Line Games and Kakao Games opted for structured risk-sharing via a KRW 27 billion equity tie-up: Line Games focuses on development—including Ember and Blade, QUIET, and new Dragon Flight and The War of Genesis projects—while Kakao Games leads global PC and console publishing.\n\n**As platform gates tighten and capital grows less forgiving, AI and open-source tools prove their worth not through mass production, but by amplifying focused human vision.** Korean developer Jonghwa Kim—best known for Rooms—spent one week using AI to polish and rebuild his unfinished 2013 graduate project SPACE MAESTRO, beating over 7,000 developers worldwide to win first place and $100,000 in Meta's VR Start Developer Competition. Alongside Godot Wild Jam reaching its 100th monthly edition with 9,686 indie entries over eight years and 2K vowing its 2028 BioShock remake will realize ideas impossible two decades ago, the winners of the next cycle will be defined by creative density, not volume."
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "桃源暗鬼 Crimson Inferno",
+        "releases.0.note": "人気漫画・アニメ『桃源暗鬼』を原作にCom2uS Japanが贈るターン制RPG新作。12月15日にApp Store、Google Play、DMM GAMESなどで正式サービスが開始されます。",
+        "releases.0.dev": "Com2uS Japan",
+        "releases.1.game": "Hubert（ヒューバート）PS5版",
+        "releases.1.note": "匂いや動き、本能を頼りに世界を捉える牧羊犬ヒューバートと少女リリーが未知の荒野を巡るアドベンチャーゲームのPS5版が、Steam版に続き12月15日に発売されます。",
+        "releases.1.dev": "Brocap Studio",
+        "releases.2.game": "American Truck Simulator - Road Trip: RAM & Dodge",
+        "releases.2.note": "大型トラックの代わりに2025年型RAM 1500や1970年型ダッジ・チャージャー、バイパーなど名門ピックアップ＆マッスルカー4車種でアメリカ横断ドライブを楽しめるDLCが12月15日にSteamで配信されます。",
+        "releases.2.dev": "SCS Software",
+        "releases.3.game": "プロサッカークラブをつくろう！2027（サカつく2027）Ver3.0",
+        "releases.3.note": "セガのサッカークラブ経営シミュレーションが12月16日にVer3.0大型アップデートを実施。FCバルセロナとニューカッスル・ユナイテッドの参戦に加え、新シナリオモードや超覚醒システムが実装されます。",
+        "releases.3.dev": "セガ",
+        "releases.4.game": "サクラノ詩 ―櫻の森の上を舞う―",
+        "releases.4.note": "数々の賞を受賞した枕（Makura）の名作ビジュアルノベルが、フルHDリカラーCGと主人公を除くフルボイス、20時間超の重厚な物語を収録して12月16日にSteamで発売されます。",
+        "releases.4.dev": "枕（Makura）",
+        "events.0.name": "2026 IESF 世界eスポーツ選手権",
+        "events.0.note": "国際eスポーツ連盟（IESF）が主催し、『Counter-Strike 2』『Dota 2』『モバイル・レジェンド：Bang Bang』などで各国代表が競う総合eスポーツ大会",
+        "events.0.venue": "インドネシア",
+        "events.1.name": "Beaver Rocks 2026（ビバーロックス2026）",
+        "events.1.note": "スマイルゲート・フューチャーラボ主催で、インディーゲーム展示や『ゾンビ高校』ポップアップストア、人気クリエイターのトークステージなどが集う韓国首都圏最大級のインディーゲーム祭典",
+        "events.1.venue": "韓国ソウル・江南SETEC第1・第2展示場"
+      },
+      "briefing": {
+        "items.0.title": "任天堂、来年1月6日から低品質・模倣「eショップ粗悪ゲーム」を全面規制…検索除外からパブリッシャー契約解除まで",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-14",
+        "items.1.title": "『コインマスター』開発元のMoon Active、過去最高売上見通しでも社員10%の約200人を人員削減…年間累計365人規模",
+        "items.1.source": "GamesIndustry.biz",
+        "items.1.time": "2026-12-14",
+        "items.2.title": "名門eスポーツチームFnatic、赤字と負債拡大で管財人管理下に…既存投資家と創業者コンソーシアムがプレパック買収",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-14",
+        "items.3.title": "LINE Games、カカオゲームズ向け約270億ウォンの第三者割当増資を決定…PC・コンソール新作と主要IPでグローバル協業へ",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-14",
+        "items.4.title": "韓国インディー開発者キム・ジョンファ氏のVR新作『SPACE MAESTRO』、7,000人超が参加したMeta VRコンテストで最優秀賞（賞金10万ドル）",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-14",
+        "items.5.title": "2K、『BioShock Memento Mori』および2028年発売のリメイク版『BioShock』メッセージを公表…「20年前に叶わなかった要素もすべて実現」",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-14",
+        "items.6.title": "オープンソースゲームエンジン「Godot」のゲームジャムが第100回に到達…8年間で9,686本が生まれ累計1万本突破が目前",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-14"
+      },
+      "drk": {
+        "title": "任天堂eショップの「粗悪品排除」と黒字企業の人員削減：2027年を前に進むゲーム業界の冷徹な構造再編",
+        "intro": "任天堂が来年1月から低品質・模倣ゲームのニンテンドーeショップ排除に踏み切るなか、過去最高売上を見込む『コインマスター』のMoon Activeが約200人の人員削減に踏み切り、名門eスポーツ組織Fnaticは管財手続を経てプレパック買収による再建を選びました。一方韓国ではLINE Gamesとカカオゲームズが270億ウォン規模の資本・パブリッシング連携を結び、2013年の未完成卒業制作をAIで1週間かけて蘇らせたインディー開発者がMetaのVRコンテスト頂点に立ちました。",
+        "points": "デジタルストアフロントの発見性危機がついに限界点に達し、プラットフォーマーによる厳格なゲートキーピングが復活しています。任天堂は2027年1月6日より、現在配信中を含む全タイトルを対象に新たなコンテンツガイドラインを適用します。アセットの安易な流用や実質的なゲーム性に欠ける量産タイトル、人気IPに便乗して検索順位を操作する誤認誘導タイトルは、「新着・セール」枠からの除外や検索非表示、配信停止に加え、悪質な場合はパブリッシャーアカウントや関連事業者の契約解除にまで踏み込みます。すでに審査を通過した作品にも遡及適用される異例の強硬策であり、Steamの11月新作の83%が同時接続10人未満に沈み、2027年2月のSteam Next Festが中止された直後にコンソール陣営も「質の浄化」へ舵を切った意味は極めて重く受け止めるべきです。\n\n同時に、企業の生存戦略は規模拡大から「徹底した効率化と戦略的連帯」へと急旋回しています。イスラエルのモバイル大手Moon Activeは、2026年に過去最高売上を見込みながらも今年3度目となる約200人（全社員の約10%、年間累計約365人）の人員削減を発表し、成長領域への資源集中を宣言しました。連続赤字と高金利負債に苦しんだFnaticも、管財人選任の直後に既存支援者のBootstrap Europeおよび創業者サム・マシューズ氏らのコンソーシアムへプレパック方式で事業売却され、無担保債務を整理する荒療治に踏み切っています。韓国ではLINE Gamesがカカオゲームズから約270億ウォンの出資を受け、LINE Gamesが開発に専念しカカオゲームズがグローバルPC・コンソール展開を担う実利的な分業体制を固めました。\n\n**プラットフォームの門戸が引き締められ資本がシビアになるほど、AIやオープンソース技術の真価は「大量生産」ではなく「個人の独創的なビジョンの増幅」で試されます。** 『ROOMS』シリーズで知られるキム・ジョンファ氏が、2013年の大学院時代の未完成作品をAIの助けを借りて1週間で再構築したVR作品『SPACE MAESTRO』で、世界7,000人以上の開発者が競ったMeta VRコンテストのエンタメ部門1位（賞金10万ドル）を射止めた事例はその象徴です。8年間で9,686本ものゲームを生み出し第100回を迎えた「Godot Wild Jam」の底力や、「20年前に実現できなかった要素をすべて盛り込む」と宣言した2Kの2028年リメイク版『BioShock』の姿勢も含め、次のサイクルを制するのは物量ではなく代替不可能な創作の密度です。"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "닌텐도 e숍 '양산형 게임' 전면 퇴출, 흑자 기업 감원·프나틱 법정관리 속 빛난 VR 인디 우승 ⚡",
+    "en": "Nintendo Purges eShop Shovelware, Moon Active Cuts 200 Amid Record Revenue & Fnatic Pre-Pack Buyout ⚡",
+    "ja": "任天堂eショップ「粗悪ゲーム」全面規制へ、黒字企業の人員削減＆Fnatic再建、VRインディー快挙 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "닌텐도가 내년 1월부터 저품질·모방 'e숍 양산형 게임'을 전면 퇴출합니다! 역대 최대 매출 속 문 액티브 200명 감원, 프나틱 프리팩 인수, 라인·카카오게임즈 270억 동맹, 김종화 개발자 메타 VR 우승까지 오늘의 핵심 게임 산업 브리핑 🎮⚡\nhttps://www.gtplayer.net/edition-183/\n#게임산업 #닌텐도 #인디게임 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 15일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 닌텐도 e숍 양산형 게임 퇴출 · 문 액티브 최대 매출 속 200명 감원 · 프나틱 법정관리 후 프리팩 인수 · 라인게임즈 카카오게임즈 270억 투자 · 김종화 VR '스페이스 마에스트로' 메타 1위 · 바이오쇼크 리메이크 개발 영상\n📅 [출시] 도원암귀 크림슨 인페르노 · 휴버트 PS5판 · 아메리칸 트럭 시뮬레이터 DLC · 사카츠쿠 2027 Ver 3.0 · 사쿠라의 시 스팀판\n✍️ [인사이트] 닌텐도 e숍의 '양산형 퇴출' 칼바람과 흑자 기업 감원: 2027년을 앞둔 게임 업계의 냉정한 구조 재편\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #닌텐도 #e숍 #프나틱 #라인게임즈 #카카오게임즈 #스페이스마에스트로 #바이오쇼크 #Godot #도원암귀 #휴버트 #아메리칸트럭시뮬레이터 #사카츠쿠 #비버롹스 #게임산업 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "닌텐도 e숍의 '양산형 퇴출' 칼바람과 흑자 기업 감원: 2027년을 앞둔 게임 업계의 냉정한 구조 재편 ⚡\n\n닌텐도가 내년 1월 6일부터 저품질·에셋 재활용·모방 게임에 대한 e숍 검색 차단 및 퍼블리셔 계정 해지까지 예고하며 스토어프론트 정화에 나섰습니다. 스팀 11월 신작의 83%가 동접 10명 미만에 머물고 2027년 2월 스팀 넥스트 페스트가 취소된 흐름에 이어, 콘솔 플랫폼 역시 양산형 공급 과잉에 제동을 건 것입니다.\n\n기업과 자본의 시선도 외형 확장보다 철저한 효율과 전략적 연대로 향하고 있습니다. 사상 최대 매출을 전망한 『코인 마스터』의 문 액티브가 인력 10%(약 200명)를 감원했고, 명문 e스포츠 구단 프나틱(Fnatic)은 법정관리 직후 기존 투자자·창업자 컨소시엄의 프리팩 인수로 채무 재조정에 들어갔습니다. 국내에서는 라인게임즈가 카카오게임즈 대상 270억 원 유상증자로 글로벌 PC·콘솔 퍼블리싱 분업 동맹을 맺었습니다.\n\n이처럼 문턱이 높아지는 시대일수록 '작은 창의력'의 밀도가 빛납니다. 2013년 미완성 졸업작품을 AI로 1주일 만에 재구성한 김종화 개발자의 『스페이스 마에스트로』가 전 세계 7,000명 경쟁을 뚫고 메타 VR 공모전 1위(상금 10만 달러)를 차지한 사례처럼, 결국 살아남는 것은 물량이 아닌 독창성입니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #닌텐도 #e스포츠 #프나틱 #인디게임 #VR #카카오게임즈 #라인게임즈 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-183/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 닌텐도가 내년 1월부터 저품질·모방 'e숍 양산형 게임'을 전면 퇴출합니다! 역대 최대 매출 속 문 액티브 감원, 프나틱 프리팩 인수, 라인·카카오게임즈 270억 동맹까지 오늘 게임계 핵심 이슈를 정리했습니다.\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, 내년 1월 6일부터 저품질·모방 e숍 게임 전면 단속 및 계정 해지 예고\n- 『코인 마스터』 문 액티브, 역대 최대 매출 전망 속에서도 200명 감원 (올해 누적 365명)\n- 명문 e스포츠 구단 프나틱(Fnatic), 법정관리 직후 기존 투자자·창업자 컨소시엄 프리팩 인수\n- 라인게임즈, 카카오게임즈 대상 270억 원 유상증자 결의…글로벌 PC·콘솔 공조\n- '룸즈' 김종화 개발자 VR 『스페이스 마에스트로』, 7,000명 참가 메타 공모전 1위(상금 10만 달러)\n- 2K 『바이오쇼크』 2028년 리메이크 메시지 공개 & Godot 게임잼 100회 돌파\n\n🎮 오늘의 신작 캘린더(『도원암귀 크림슨 인페르노』, 『휴버트』 PS5판 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-183/"
+      }
+    }
+  }
+}
