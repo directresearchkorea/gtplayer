@@ -383,22 +383,73 @@
       "results": {
         "carousel": {
           "caption": "12월 15일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 닌텐도 e숍 양산형 게임 퇴출 · 문 액티브 최대 매출 속 200명 감원 · 프나틱 법정관리 후 프리팩 인수 · 라인게임즈 카카오게임즈 270억 투자 · 김종화 VR '스페이스 마에스트로' 메타 1위 · 바이오쇼크 리메이크 개발 영상\n📅 [출시] 도원암귀 크림슨 인페르노 · 휴버트 PS5판 · 아메리칸 트럭 시뮬레이터 DLC · 사카츠쿠 2027 Ver 3.0 · 사쿠라의 시 스팀판\n✍️ [인사이트] 닌텐도 e숍의 '양산형 퇴출' 칼바람과 흑자 기업 감원: 2027년을 앞둔 게임 업계의 냉정한 구조 재편\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #닌텐도 #e숍 #프나틱 #라인게임즈 #카카오게임즈 #스페이스마에스트로 #바이오쇼크 #Godot #도원암귀 #휴버트 #아메리칸트럭시뮬레이터 #사카츠쿠 #비버롹스 #게임산업 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_183/card_cover.png",
+            "web/instagram/edition_183/card_news.png",
+            "web/instagram/edition_183/card_calendar.png",
+            "web/instagram/edition_183/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-15T06:11:38.199215"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "닌텐도 e숍의 '양산형 퇴출' 칼바람과 흑자 기업 감원: 2027년을 앞둔 게임 업계의 냉정한 구조 재편 ⚡\n\n닌텐도가 내년 1월 6일부터 저품질·에셋 재활용·모방 게임에 대한 e숍 검색 차단 및 퍼블리셔 계정 해지까지 예고하며 스토어프론트 정화에 나섰습니다. 스팀 11월 신작의 83%가 동접 10명 미만에 머물고 2027년 2월 스팀 넥스트 페스트가 취소된 흐름에 이어, 콘솔 플랫폼 역시 양산형 공급 과잉에 제동을 건 것입니다.\n\n기업과 자본의 시선도 외형 확장보다 철저한 효율과 전략적 연대로 향하고 있습니다. 사상 최대 매출을 전망한 『코인 마스터』의 문 액티브가 인력 10%(약 200명)를 감원했고, 명문 e스포츠 구단 프나틱(Fnatic)은 법정관리 직후 기존 투자자·창업자 컨소시엄의 프리팩 인수로 채무 재조정에 들어갔습니다. 국내에서는 라인게임즈가 카카오게임즈 대상 270억 원 유상증자로 글로벌 PC·콘솔 퍼블리싱 분업 동맹을 맺었습니다.\n\n이처럼 문턱이 높아지는 시대일수록 '작은 창의력'의 밀도가 빛납니다. 2013년 미완성 졸업작품을 AI로 1주일 만에 재구성한 김종화 개발자의 『스페이스 마에스트로』가 전 세계 7,000명 경쟁을 뚫고 메타 VR 공모전 1위(상금 10만 달러)를 차지한 사례처럼, 결국 살아남는 것은 물량이 아닌 독창성입니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #닌텐도 #e스포츠 #프나틱 #인디게임 #VR #카카오게임즈 #라인게임즈 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-183/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-183/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7538350132153466880/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-15.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "이지민님에게 1촌 신청",
+            "조용민님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-15T06:12:49.007252"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 닌텐도가 내년 1월부터 저품질·모방 'e숍 양산형 게임'을 전면 퇴출합니다! 역대 최대 매출 속 문 액티브 감원, 프나틱 프리팩 인수, 라인·카카오게임즈 270억 동맹까지 오늘 게임계 핵심 이슈를 정리했습니다.\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, 내년 1월 6일부터 저품질·모방 e숍 게임 전면 단속 및 계정 해지 예고\n- 『코인 마스터』 문 액티브, 역대 최대 매출 전망 속에서도 200명 감원 (올해 누적 365명)\n- 명문 e스포츠 구단 프나틱(Fnatic), 법정관리 직후 기존 투자자·창업자 컨소시엄 프리팩 인수\n- 라인게임즈, 카카오게임즈 대상 270억 원 유상증자 결의…글로벌 PC·콘솔 공조\n- '룸즈' 김종화 개발자 VR 『스페이스 마에스트로』, 7,000명 참가 메타 공모전 1위(상금 10만 달러)\n- 2K 『바이오쇼크』 2028년 리메이크 메시지 공개 & Godot 게임잼 100회 돌파\n\n🎮 오늘의 신작 캘린더(『도원암귀 크림슨 인페르노』, 『휴버트』 PS5판 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-183/"
-      }
+        "text": "🔥 닌텐도가 내년 1월부터 저품질·모방 'e숍 양산형 게임'을 전면 퇴출합니다! 역대 최대 매출 속 문 액티브 감원, 프나틱 프리팩 인수, 라인·카카오게임즈 270억 동맹까지 오늘 게임계 핵심 이슈를 정리했습니다.\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, 내년 1월 6일부터 저품질·모방 e숍 게임 전면 단속 및 계정 해지 예고\n- 『코인 마스터』 문 액티브, 역대 최대 매출 전망 속에서도 200명 감원 (올해 누적 365명)\n- 명문 e스포츠 구단 프나틱(Fnatic), 법정관리 직후 기존 투자자·창업자 컨소시엄 프리팩 인수\n- 라인게임즈, 카카오게임즈 대상 270억 원 유상증자 결의…글로벌 PC·콘솔 공조\n- '룸즈' 김종화 개발자 VR 『스페이스 마에스트로』, 7,000명 참가 메타 공모전 1위(상금 10만 달러)\n- 2K 『바이오쇼크』 2028년 리메이크 메시지 공개 & Godot 게임잼 100회 돌파\n\n🎮 오늘의 신작 캘린더(『도원암귀 크림슨 인페르노』, 『휴버트』 PS5판 등)와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-183/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-15T06:12:55.811150"
     }
+  },
+  "email_delivery": {
+    "edition_num": "183",
+    "date": "2026-12-15",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-15T06:11:28.690888"
   }
 }
