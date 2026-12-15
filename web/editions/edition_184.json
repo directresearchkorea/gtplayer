@@ -397,22 +397,73 @@
       "results": {
         "carousel": {
           "caption": "12월 16일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 에픽 COO 'AI로 GTA 6급 제작' 파장 · KOTOR 리메이크 코딩도 노-AI 선언 · 엔웨이(nWay) 15년 만에 폐업 · 위메이드 이사회 중국계 개편 · TGA 2026 동접 577만 돌파 · 패스 오브 엑자일 2 동접 95.8만 · CESA 2025 세계 시장 32.1조 엔\n📅 [출시·업데이트] 헤일로 캠페인 이볼브드 파이어파이트 · 앤토폴리스 · 하드팩 랠리 · 마비노기 모바일 시즌 3 · 포트나이트 둠스데이 섬\n🎵 [수요일 OST] 워해머 40,000: 던 오브 워 IV - Angels of Death 라이브 오케스트라\n✍️ [인사이트] '수개월 내 AI로 GTA 6급 제작' vs '코딩조차 노-AI': 게임 산업을 가른 창작 철학의 정면 충돌\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #에픽게임즈 #생성형AI #KOTOR #패스오브엑자일2 #PoE2 #위메이드 #더게임어워드 #헤일로 #마비노기모바일 #포트나이트 #워해머40K #던오브워4 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_184/card_cover.png",
+            "web/instagram/edition_184/card_news.png",
+            "web/instagram/edition_184/card_calendar.png",
+            "web/instagram/edition_184/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-16T06:11:42.091574"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "'수개월 내 AI로 GTA 6급 제작' vs '코딩조차 노-AI': 게임 산업을 가른 창작 철학의 정면 충돌 ⚡\n\n에픽게임즈 다니엘 보겔 COO가 OpenAI의 GPT-6.3 아스트라 모델을 언급하며 \"수개월 만에 『GTA 6』급 게임 제작이 가능하며 인간은 재미 검증만 맡게 될 것\"이라고 밝혀 업계에 거센 논쟁이 일었습니다. 반면 『스타워즈: 구 공화국의 기사단(KOTOR)』 리메이크 개발진은 \"코딩에조차 AI를 쓰지 않고 오직 인간만으로 개발 중\"이라고 선을 그었고, 『스파이로』 신작의 토이즈 포 밥 역시 AI 없이 오랜 팀 호흡으로 2년 만에 오픈월드 작품을 완성했다고 강조했습니다.\n\n동시에 과거 트렌드와 지배구조의 재편도 뚜렷합니다. Web3·NFT로 피벗했던 15년 차 개발사 엔웨이(nWay)가 결국 폐업을 선언했고, 위메이드는 창업 26년 만에 중국계 컨소시엄 중심으로 이사회를 전면 교체하는 임시주총을 예고했습니다. 그럼에도 시장을 움직이는 핵심은 결국 팬들이 모이는 검증된 재미입니다. '더 게임 어워드 2026'은 사상 첫 동시 시청자 500만 명을 넘어 577만 명을 돌파했고, 『패스 오브 엑자일 2』는 정식 출시 수일 만에 동접 95만 8,000명을 기록했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, 수요일 OST 추천, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #생성형AI #게임개발 #패스오브엑자일2 #위메이드 #더게임어워드 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-184/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-184/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7538712535777153024/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-16.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "이애리님에게 1촌 신청",
+            "Minbong Kim님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-16T06:12:53.033080"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 에픽게임즈 COO가 \"AI로 수개월 내 『GTA 6』급 제작이 가능하다\"고 밝혀 파장이 이는 가운데, 『KOTOR』 리메이크 개발진은 \"코딩조차 AI 미사용\"으로 맞섰습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽 COO \"GPT-6.3 아스트라로 수개월 내 『GTA 6』급 가능…인간은 재미 검증만\"\n- 세이버 인터랙티브 『KOTOR』 리메이크 개발진 \"코딩 포함 AI 일절 미사용\"\n- 『파워레인저』 개발사 엔웨이(nWay), Web3 피벗 끝에 15년 만에 폐업\n- 위메이드 이사회, 창업 26년 만에 중국계 컨소시엄 중심으로 전면 개편\n- '더 게임 어워드 2026', 최고 동시 시청자 577만 명 돌파 (사상 첫 500만↑)\n- 『패스 오브 엑자일 2』 동접 95만 8,000명 도달 & CESA 2025 세계 시장 32.1조 엔\n\n🎮 오늘의 출시·업데이트(『헤일로: 캠페인 이볼브드』 파이어파이트, 『마비노기 모바일』 시즌 3, 『포트나이트』 둠스데이 섬)와 수요일 『던 오브 워 IV』 오케스트라 OST, Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-184/"
-      }
+        "text": "🔥 에픽게임즈 COO가 \"AI로 수개월 내 『GTA 6』급 제작이 가능하다\"고 밝혀 파장이 이는 가운데, 『KOTOR』 리메이크 개발진은 \"코딩조차 AI 미사용\"으로 맞섰습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽 COO \"GPT-6.3 아스트라로 수개월 내 『GTA 6』급 가능…인간은 재미 검증만\"\n- 세이버 인터랙티브 『KOTOR』 리메이크 개발진 \"코딩 포함 AI 일절 미사용\"\n- 『파워레인저』 개발사 엔웨이(nWay), Web3 피벗 끝에 15년 만에 폐업\n- 위메이드 이사회, 창업 26년 만에 중국계 컨소시엄 중심으로 전면 개편\n- '더 게임 어워드 2026', 최고 동시 시청자 577만 명 돌파 (사상 첫 500만↑)\n- 『패스 오브 엑자일 2』 동접 95만 8,000명 도달 & CESA 2025 세계 시장 32.1조 엔\n\n🎮 오늘의 출시·업데이트(『헤일로: 캠페인 이볼브드』 파이어파이트, 『마비노기 모바일』 시즌 3, 『포트나이트』 둠스데이 섬)와 수요일 『던 오브 워 IV』 오케스트라 OST, Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-184/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-16T06:12:59.824320"
     }
+  },
+  "email_delivery": {
+    "edition_num": "184",
+    "date": "2026-12-16",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-16T06:11:32.501177"
   }
 }
