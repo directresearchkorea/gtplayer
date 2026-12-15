@@ -1,0 +1,418 @@
+{
+  "num": "184",
+  "date": "2026-12-16",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_184.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Clash between automated AI game generation hype and handcrafted human game craftsmanship amid shifting studio ownership and booming global live audiences. Composition: On the left, shimmering holographic neural grid towers project synthetic wireframe cityscapes into a glowing monitor; in the center, a dedicated team of human game artisans sculpt intricate glowing fantasy worlds and characters by hand around a warm illuminated workbench; on the right, a grand global amphitheater of radiant screens celebrates millions of cheering viewers while an old neon studio sign fades softly at the edge. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "헤일로: 캠페인 이볼브드 - 파이어파이트 (Halo: Campaign Evolved)",
+          "dev": "Halo Studios",
+          "date": "12월 16일(수)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S"
+          ],
+          "color": "#3b82f6",
+          "note": "최대 4인이 잔기를 공유하며 15웨이브의 적 공세를 버텨내는 협력형 PvE 모드 '파이어파이트'가 9종 규칙과 10종 맵을 담아 12월 16일 '파이어파이트 윈터 업데이트'로 추가됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.4gamer.net/games/956/G095668/20261216002/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "앤토폴리스: 개미 군락 시뮬레이터 (Antopolis: The Ant Colony Simulator)",
+          "dev": "Emily Horton",
+          "date": "12월 16일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "페로몬 길 개척, 계급 분업, 먹이 수집과 삼파전 군락 전쟁을 통해 뒷마당 생태계에서 살아남는 탑다운 개미 군락 시뮬레이션 신작이 12월 16일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4910350/Antopolis_The_Ant_Colony_Simulator/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "하드팩 랠리 (Hardpack Rally)",
+          "dev": "Andre Gomes",
+          "date": "12월 16일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "119개 숲길 스테이지를 달리는 커리어 모드와 화면 분할 멀티플레이, 직접 스테이지를 제작할 수 있는 아케이드 랠리 레이싱 신작이 12월 16일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5337420/Hardpack_Rally/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "마비노기 모바일 시즌 3: 용의 피",
+          "dev": "넥슨",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "메인 스토리 '여신강림 6장: 엇갈린 맹세'와 신규 지역 '글란', 신규 던전 '서리 계곡', 비접속 자동 플레이 '모험가 키우기 모드'가 12월 17일 시즌 3 업데이트로 적용됩니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785654",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "포트나이트 리로드: 둠스데이 섬 (Fortnite Reload)",
+          "dev": "에픽게임즈",
+          "date": "12월 18일(금)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox",
+            "Switch",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "영화 『어벤져스: 둠스데이』 극장 개봉을 기념해 '닥터 둠의 가마솥'과 '울트라 둠' 변신 기믹, '엑스 맨션' 등 마블 테마 전장을 담은 신규 맵 '둠스데이 섬'이 12월 18일 열립니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785648",
+          "source_name": "게임메카"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 IESF 세계 e스포츠 선수권대회",
+          "note": "국제e스포츠연맹(IESF) 주최로 『카운터 스트라이크 2』, 『도타 2』, 『모바일 레전드: 뱅뱅』 등 주요 종목 국가대표팀이 맞붙는 글로벌 e스포츠 종합 대회",
+          "venue": "인도네시아",
+          "date": "2026-12-15~2026-12-20",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://iesf.org"
+        },
+        {
+          "name": "비버롹스 2026 (Beaver Rocks 2026)",
+          "note": "스마일게이트 퓨처랩이 주최하며 인디게임 전시와 『좀비고등학교』 팝업 스토어, G식백과 김성회 토크 무대 등이 펼쳐지는 수도권 최대 인디게임 축제",
+          "venue": "서울 강남구 세텍(SETEC) 제1·2전시장",
+          "date": "2026-12-18~2026-12-20",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-2",
+          "website": "https://www.gamemeca.com/view.php?gid=1785551"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "에픽게임즈 COO \"GPT-6.3 아스트라로 수개월 내 『GTA 6』급 제작 가능…인간은 재미 검증만 맡을 것\" 파장",
+          "source": "PC Gamer",
+          "time": "2026-12-16",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "세이버 인터랙티브 『스타워즈: 구 공화국의 기사단』 리메이크 개발진 \"코딩조차 AI 미사용…오직 인간만 참여\"",
+          "source": "PC Gamer",
+          "time": "2026-12-16",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『파워레인저』·『크로노블레이드』 개발사 엔웨이(nWay), Web3·NFT 피벗 끝에 15년 만에 폐업 발표",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-15",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "위메이드 이사회, 창업 26년 만에 중국계 컨소시엄 중심으로 전면 개편…30일 임시주총서 6명 선임 표결",
+          "source": "인벤",
+          "time": "2026-12-15",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324587"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "'더 게임 어워드 2026', 최고 동시 시청자 577만 명 돌파…사상 첫 500만 고지 넘어 5년 연속 경신",
+          "source": "인벤",
+          "time": "2026-12-16",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324602"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『패스 오브 엑자일 2』, 정식 출시 수일 만에 동시 접속자 95만 8,000명 돌파…100만 고지 눈앞",
+          "source": "4Gamer",
+          "time": "2026-12-15",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/486/G048642/20261215044/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "CESA '게임 산업 리포트 2026' 발간…\"2025년 세계 게임 시장 전년 比 3.5% 성장한 32.1조 엔\"",
+          "source": "4Gamer",
+          "time": "2026-12-15",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/991/G999112/20261215020/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "'수개월 내 AI로 GTA 6급 제작' vs '코딩조차 노-AI': 게임 산업을 가른 창작 철학의 정면 충돌",
+      "intro": "에픽게임즈 최고운영책임자(COO)가 최신 AI 모델을 내세워 \"수개월 만에 『GTA 6』급 게임 제작이 가능하다\"고 공언한 날, 『스타워즈: 구 공화국의 기사단』 리메이크 개발진은 \"코딩에조차 AI를 쓰지 않는다\"며 정반대의 깃발을 들었습니다. 한편 국내에서는 창업 26년 만에 중국계 컨소시엄 중심으로 이사회를 재편하는 위메이드의 지각변동과, 동시 시청자 577만 명을 끌어모은 '더 게임 어워드 2026'의 흥행 열기가 교차했습니다.",
+      "points": "생성형 AI를 둘러싼 게임 업계의 균열이 이제는 단순한 비용 절감 논의를 넘어 '게임을 누가, 어떻게 만드는가'라는 정체성의 정면 충돌로 번지고 있습니다. 에픽게임즈 다니엘 보겔 COO는 OpenAI의 GPT-6.3 아스트라 모델 출시를 두고 3D 제작의 전환점이라며, 『GTA 6』 수준의 분해 가능한 요소들 역시 AI의 사정권에 들어왔고 인간은 몇 달간 '재미 검증'만 맡으면 된다고 주장해 업계 안팎의 거센 반발을 샀습니다. 게리 모드 후속작 『s&box』를 급거 무료화한 페이스펀치의 개리 뉴먼 역시 AI 양산형 논란이 쏟아지는 현재를 '엔진 출시 최악의 타이밍'이라 토로했습니다. 반대로 세이버 인터랙티브의 『KOTOR 리메이크』 공동 디렉터는 \"드로이드는 좋아하지만 AI는 쓰지 않는다\"고 선을 그었고, 『스파이로: 어 렐름 비욘드』의 토이즈 포 밥 역시 오랜 팀 호흡과 장인정신만으로 2년 만에 오픈월드 신작을 완성했다며 '손수 깎아낸 개발'의 가치를 강조했습니다.\n\n동시에 지난 수년간 업계를 흔들었던 과잉 유행과 자본 재편의 결산도 뚜렷합니다. 2011년 설립돼 1억 2,000만 다운로드에 육박한 『파워레인저: 레거시 워즈』 등을 선보였던 샌프란시스코 개발사 엔웨이(nWay)는 2020년 애니모카 브랜즈 인수 이후 Web3·NFT 게임으로 방향을 틀었다가 끝내 15년 만에 폐업과 서비스 종료를 선언했습니다. 국내에서는 창업자 박관호 의장의 지분 매각(약 9,200억 원)에 따라 위메이드가 오는 30일 임시주총을 열고 홍콩 투자자 목푸이밍과 킹넷·룽투 출신 인사 등 6명으로 이사회를 전면 교체하며 한·중 협업 체제로의 전환을 예고했습니다.\n\n**기술 낙관론과 자본의 부침 속에서도 결국 시장을 지배하는 힘은 플레이어가 자발적으로 모여드는 검증된 재미와 커뮤니티의 밀도입니다.** 2025년 세계 게임 시장이 전년 대비 3.5% 성장한 32.1조 엔을 기록한 가운데, '더 게임 어워드 2026'은 사상 첫 동시 시청자 500만 명을 넘어 577만 명을 돌파했고, 12월 12일 정식 출시한 『패스 오브 엑자일 2』는 수일 만에 동시 접속자 95만 8,000명에 도달하며 100만 고지를 바라보고 있습니다. '스팀 넥스트 페스트' 취소 공백을 메우기 위해 '인간 큐레이션'을 내걸고 출범한 2월 '디스커버리 게임즈 위크'의 등장이 말해주듯, AI가 콘텐츠를 무한 복제할수록 사람의 손길과 신뢰가 담긴 게임의 희소성은 오히려 더 커질 것입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": true,
+      "title": "Warhammer 40,000: Dawn of War IV - Angels of Death Live Orchestra",
+      "channel": "Warhammer 40,000",
+      "videoId": "Mn1V9Jc4DYA",
+      "url": "https://www.youtube.com/watch?v=Mn1V9Jc4DYA",
+      "thumbnail": "https://i.ytimg.com/vi/Mn1V9Jc4DYA/hqdefault.jpg",
+      "comment": "12월 3일 스팀 출시 후 뜨거운 관심을 모으고 있는 『워해머 40,000: 던 오브 워 IV』의 'Angels of Death' 라이브 오케스트라 연주입니다! 웅장한 선율과 함께 오늘 퇴근길을 힘차게 마무리해 보세요. 🎻⚔️",
+      "search_query": "Warhammer 40,000: Dawn of War IV Official Soundtrack OST",
+      "ai_game_name": "워해머 40,000: 던 오브 워 IV (Warhammer 40,000: Dawn of War IV)",
+      "ai_reason": "12월 3일 스팀 정식 출시 이후 인기 순위 상위권에서 화제를 모으고 있는 정통 RTS 후속작의 공식 채널 라이브 오케스트라 테마 연주"
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Halo: Campaign Evolved - Firefight Winter Update",
+        "releases.0.note": "A 4-player co-op PvE 'Firefight' mode where teammates share a pool of lives across 15 enemy waves arrives on December 16 with 9 rulesets and 10 maps.",
+        "releases.0.dev": "Halo Studios",
+        "releases.1.game": "Antopolis: The Ant Colony Simulator",
+        "releases.1.note": "A top-down ant colony simulation where you lay pheromone trails, assign castes, forage, and wage three-way insect wars in a giant backyard launches on Steam on December 16.",
+        "releases.1.dev": "Emily Horton",
+        "releases.2.game": "Hardpack Rally",
+        "releases.2.note": "An arcade rally racer featuring a 119-stage forest career, a stage builder, and split-screen multiplayer launches on Steam on December 16.",
+        "releases.2.dev": "Andre Gomes",
+        "releases.3.game": "Mabinogi Mobile Season 3: Blood of the Dragon",
+        "releases.3.note": "Season 3 launches on December 17 with Main Story Chapter 6, the new Glan region and Frost Valley dungeon, plus an offline idle progression mode.",
+        "releases.3.dev": "Nexon",
+        "releases.4.game": "Fortnite Reload: Doomsday Island",
+        "releases.4.note": "Celebrating the theatrical release of Avengers: Doomsday, Epic Games opens the Marvel-themed Doomsday Island map in Fortnite Reload on December 18 featuring Doctor Doom's Cauldron and X-Mansion.",
+        "releases.4.dev": "Epic Games",
+        "events.0.name": "2026 IESF World Esports Championship",
+        "events.0.note": "The International Esports Federation's flagship national-team tournament featuring Counter-Strike 2, Dota 2, and Mobile Legends: Bang Bang",
+        "events.0.venue": "Indonesia",
+        "events.1.name": "Beaver Rocks 2026",
+        "events.1.note": "Hosted by Smilegate Future Lab, Seoul's largest indie game festival bringing together playable indie showcases, a Zombie High School pop-up store, and creator talk stages",
+        "events.1.venue": "SETEC Exhibition Halls 1 & 2, Gangnam, Seoul, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Epic Games COO Sparks Backlash Claiming AI Can Build GTA 6-Scale Games in Months With Humans Only Validating Fun",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-16",
+        "items.1.title": "Saber Interactive's KOTOR Remake Devs Confirm Zero AI Usage—Even for Coding: 'Only Humans to Make This Game'",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-16",
+        "items.2.title": "Power Rangers and ChronoBlade Developer nWay Shuts Down After 15 Years Following Web3 and NFT Pivot",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-15",
+        "items.3.title": "Wemade Overhauls Board With China-Linked Consortium Nominees After 26 Years Ahead of Dec 30 Shareholder Vote",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-15",
+        "items.4.title": "The Game Awards 2026 Hits Record 5.77 Million Peak Concurrent Viewers, Surpassing 5M for the First Time",
+        "items.4.source": "Inven",
+        "items.4.time": "2026-12-16",
+        "items.5.title": "Path of Exile 2 Surges to 958,000 Concurrent Players Days After 1.0 Launch, Nearing the 1 Million Milestone",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-15",
+        "items.6.title": "CESA 2026 Report: Global Game Content Market Grew 3.5% in 2025 to JPY 32.1 Trillion Across Console, PC, and Mobile",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-15"
+      },
+      "drk": {
+        "title": "'GTA 6 by AI in Months' vs. 'Zero AI Even for Coding': The Clash Over Gaming's Creative Soul",
+        "intro": "On the same day Epic Games' COO argued that frontier AI models could assemble a GTA 6-scale experience in a matter of months, developers on the Star Wars: Knights of the Old Republic Remake declared they use no AI whatsoever—not even for coding. Meanwhile, Wemade's board overhaul toward a Chinese-backed consortium after 26 years contrasted sharply with The Game Awards 2026 pulling a record 5.77 million peak concurrent viewers.",
+        "points": "The industry's rift over generative AI has escalated beyond cost-cutting into a direct clash over who builds games and why craftsmanship matters. Epic Games COO Daniel Vogel drew sharp criticism after hailing OpenAI's GPT-6.3 Astra as a turning point for 3D production, arguing that GTA 6-style features are within AI's reach and could be shipped in months with humans mainly handling 'validation of fun.' Facepunch founder Garry Newman similarly lamented launching Garry's Mod successor s&box—which just went free-to-play—at 'the worst time in human history' amid AI slop backlash. In stark contrast, KOTOR Remake co-director Ivan Zorkić insisted 'only humans' are building the title, echoing Spyro: A Realm Beyond studio Toys for Bob, which credited years of team chemistry for shipping a massive open-world sequel in two years without generative AI.\n\nAt the same time, the consequences of chasing hype cycles and shifting capital are coming into sharp focus. San Francisco studio nWay—founded in 2011 and known for ChronoBlade and Power Rangers: Legacy Wars with nearly 120 million downloads—announced its closure and server shutdowns after pivoting heavily to Web3 and NFTs following its 2020 acquisition by Animoca Brands. In South Korea, Wemade scheduled an extraordinary shareholders' meeting for December 30 to replace its six-member board with executives tied to Hong Kong investor Mok Pui Ming, Kingnet, and Longtu Korea upon completion of founder Kwanho Park's KRW 920 billion stake sale.\n\n**Amid competing tech narratives and corporate shakeups, enduring market power still flows from authentic fun and trusted player communities.** With CESA reporting that global game content revenue rose 3.5% in 2025 to 32.1 trillion yen, The Game Awards 2026 broke 5 million peak concurrent viewers for the first time at 5.77 million, while Path of Exile 2 climbed to 958,000 concurrent players days after its full 1.0 launch. Just as Discovery Days Games Week emerged with a promise of 'human-curated' discovery after February's Steam Next Fest cancellation, the flood of synthetic content will only raise the premium on genuine human craft."
+      },
+      "soundtrack": {
+        "title": "Warhammer 40,000: Dawn of War IV - Angels of Death Live Orchestra",
+        "comment": "Drawing strong attention since its December 3 Steam launch, here is the official 'Angels of Death' Live Orchestra performance from Warhammer 40,000: Dawn of War IV! Wrap up your Wednesday evening commute with its sweeping, powerful score. 🎻⚔️"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Halo: Campaign Evolved「Firefight Winter Update」",
+        "releases.0.note": "最大4人で残機を共有しながら全15ウェーブの攻勢をしのぐ協力型PvEモード「Firefight」が、9種類のルールと10種類のマップを収録して12月16日に実装されます。",
+        "releases.0.dev": "Halo Studios",
+        "releases.1.game": "Antopolis: The Ant Colony Simulator",
+        "releases.1.note": "フェロモンの道標や役割分担、食料調達、三つ巴のコロニー抗争を通じて裏庭の生態系で生き抜く見下ろし型アリコロニーシミュレーションが12月16日にSteamで発売されます。",
+        "releases.1.dev": "Emily Horton",
+        "releases.2.game": "Hardpack Rally",
+        "releases.2.note": "119ステージの森を駆け抜けるキャリアモードやコース作成機能、画面分割マルチプレイを備えたアーケードラリーゲームが12月16日にSteamで発売されます。",
+        "releases.2.dev": "Andre Gomes",
+        "releases.3.game": "マビノギモバイル シーズン3：竜の血",
+        "releases.3.note": "メインストーリー「女神降臨 第6章」や新地域「グラン」、新ダンジョン「霜の渓谷」、オフライン自動進行機能などを盛り込んだシーズン3大型アップデートが12月17日に配信されます。",
+        "releases.3.dev": "ネクソン",
+        "releases.4.game": "フォートナイト リロード：ドゥームズデイ・アイランド",
+        "releases.4.note": "映画『アベンジャーズ／ドゥームズデイ』公開を記念し、「ドクター・ドゥームの大釜」や「ウルトラ・ドゥーム」変身要素、Xマンションを収録した新マップが12月18日に登場します。",
+        "releases.4.dev": "Epic Games",
+        "events.0.name": "2026 IESF 世界eスポーツ選手権",
+        "events.0.note": "国際eスポーツ連盟（IESF）が主催し、『Counter-Strike 2』『Dota 2』『モバイル・レジェンド：Bang Bang』などで各国代表が競う総合eスポーツ大会",
+        "events.0.venue": "インドネシア",
+        "events.1.name": "Beaver Rocks 2026（ビバーロックス2026）",
+        "events.1.note": "スマイルゲート・フューチャーラボ主催で、インディーゲーム展示や『ゾンビ高校』ポップアップストア、人気クリエイターのトークステージなどが集う韓国首都圏最大級のインディーゲーム祭典",
+        "events.1.venue": "韓国ソウル・江南SETEC第1・第2展示場"
+      },
+      "briefing": {
+        "items.0.title": "Epic Games COO、「GPT-6.3 Astraなら数カ月で『GTA 6』級の開発が可能…人間は楽しさの検証のみ」発言が波紋",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-16",
+        "items.1.title": "『KOTOR』リメイク開発陣、「コーディングにもAI不使用…人間の手だけで制作」と明言",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-16",
+        "items.2.title": "『パワーレンジャー』『ChronoBlade』のnWay、Web3・NFT転換の末に15年の歴史に幕…スタジオ閉鎖を発表",
+        "items.2.source": "GamesIndustry.biz",
+        "items.2.time": "2026-12-15",
+        "items.3.title": "Wemade、創業26年で中華系コンソーシアム中心の取締役会へ刷新…12月30日の臨時株主総会で6人選任案を採決",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-15",
+        "items.4.title": "「The Game Awards 2026」、最大同時視聴者数577万人を突破…初の500万人超えで5年連続記録更新",
+        "items.4.source": "Inven",
+        "items.4.time": "2026-12-16",
+        "items.5.title": "『Path of Exile 2』、正式リリースから数日で同時接続プレイヤー95万8,000人に到達…100万人の大台目前",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-15",
+        "items.6.title": "「CESAゲーム産業レポート2026」発売…2025年の世界ゲーム市場規模は前年比3.5％増の32.1兆円",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-15"
+      },
+      "drk": {
+        "title": "「数カ月でAIが『GTA 6』級を開発」vs「コーディングもAI不使用」：ゲーム創作哲学の正面衝突",
+        "intro": "Epic Gamesの最高執行責任者（COO）が最新AIモデルを挙げて「数カ月で『GTA 6』級のゲーム制作が可能」と主張したその日、『Star Wars: Knights of the Old Republic』リメイクの開発陣は「コーディングにすらAIを使っていない」と正反対の姿勢を打ち出しました。一方、創業26年を経て中華系投資家コンソーシアム中心へ経営陣を刷新するWemadeの資本再編と、最大同時視聴者数577万人を集めた「The Game Awards 2026」の熱狂が対照をなしています。",
+        "points": "生成AIをめぐるゲーム業界の亀裂は、単なるコスト削減論を超え「誰が何のためにゲームを作るのか」という創作の根幹を問う正面衝突へと発展しています。Epic Gamesのダニエル・フォーゲルCOOは、OpenAIのGPT-6.3 Astraの登場を3D制作の転換点と位置づけ、『GTA 6』級の大作要素もAIで代替でき、人間は数カ月間の「楽しさの検証」を担うだけになると発言して強い反発を招きました。基本プレイ無料化に踏み切った『Garry's Mod』後継『s&box』のギャリー・ニューマン氏も、AI粗製濫造への批判が渦巻く現在を「エンジン公開に最悪のタイミング」と吐露しています。対照的に『KOTOR』リメイクの共同ディレクターは「ドロイドは好きだがAIは使わない」と言い切り、『スパイロ』新作を2年で仕上げたToys for Bobも長年のチームワークによる「手作業のものづくり」を誇りました。\n\n同時に、過去のトレンド追随や資本構造の変化がもたらす決算も鮮明です。2011年創業で『パワーレンジャー：レガシーウォーズ』累計約1億2,000万ダウンロードなどを記録したサンフランシスコの開発スタジオnWayは、2020年のAnimoca Brandsによる買収後にWeb3・NFT分野へ軸足を移したものの、ついに15年目のスタジオ閉鎖とサービス終了を発表しました。韓国ではWemadeが創業者パク・グァンホ議長の持分売却（約9,200億ウォン）に伴い、12月30日の臨時株主総会で香港投資家やKingnet・Longtu出身の候補者6人を取締役に選任し、中韓連携体制へ大きく舵を切ります。\n\n**技術万能論と資本の浮沈が交錯するなかでも、最終的に市場を動かす原動力はプレイヤーが心から集まる確かな面白さとコミュニティの熱量です。** CESAの最新調査で2025年の世界ゲーム市場が前年比3.5％増の32.1兆円へ拡大するなか、「The Game Awards 2026」は同時視聴577万人の新記録を樹立し、12月12日に正式リリースされた『Path of Exile 2』も数日で同時接続95万8,000人を突破しました。来年2月のSteam Next Fest中止を受けて「人間によるキュレーション」を掲げる新イベント「Discovery Days Games Week」が立ち上がったように、AIがコンテンツを量産する時代ほど人間の手触りと信頼の価値は高まっていきます。"
+      },
+      "soundtrack": {
+        "title": "Warhammer 40,000: Dawn of War IV - Angels of Death Live Orchestra",
+        "comment": "12月3日のSteam発売以来大きな注目を集めている『Warhammer 40,000: Dawn of War IV』の公式「Angels of Death」ライブオーケストラ演奏です！壮大なオーケストラの調べとともに、水曜日の帰り道を力強く締めくくりましょう。🎻⚔️"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "에픽 COO 'AI로 GTA 6급 제작' 발언 파장, KOTOR '노-AI' 선언 & PoE 2 동접 95.8만 돌파 ⚡",
+    "en": "Epic COO's 'AI Can Build GTA 6' Claim Sparks Clash, KOTOR Devs Reject AI & PoE 2 Hits 958K Players ⚡",
+    "ja": "Epic COO「AIでGTA 6級制作」発言が波紋、KOTOR開発陣はAI完全否定＆PoE 2同接95.8万人突破 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "에픽게임즈 COO가 \"AI로 수개월 내 『GTA 6』급 제작 가능\"이라 밝힌 날, 『KOTOR』 리메이크 개발진은 \"코딩조차 AI 미사용\"으로 맞섰습니다. 위메이드 이사회 전면 교체, TGA 577만 시청, 『PoE 2』 동접 95.8만 명까지 오늘의 핵심 게임 산업 뉴스! 🎮⚡\nhttps://www.gtplayer.net/edition-184/\n#게임산업 #생성형AI #PoE2 #위메이드 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 16일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 에픽 COO 'AI로 GTA 6급 제작' 파장 · KOTOR 리메이크 코딩도 노-AI 선언 · 엔웨이(nWay) 15년 만에 폐업 · 위메이드 이사회 중국계 개편 · TGA 2026 동접 577만 돌파 · 패스 오브 엑자일 2 동접 95.8만 · CESA 2025 세계 시장 32.1조 엔\n📅 [출시·업데이트] 헤일로 캠페인 이볼브드 파이어파이트 · 앤토폴리스 · 하드팩 랠리 · 마비노기 모바일 시즌 3 · 포트나이트 둠스데이 섬\n🎵 [수요일 OST] 워해머 40,000: 던 오브 워 IV - Angels of Death 라이브 오케스트라\n✍️ [인사이트] '수개월 내 AI로 GTA 6급 제작' vs '코딩조차 노-AI': 게임 산업을 가른 창작 철학의 정면 충돌\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #에픽게임즈 #생성형AI #KOTOR #패스오브엑자일2 #PoE2 #위메이드 #더게임어워드 #헤일로 #마비노기모바일 #포트나이트 #워해머40K #던오브워4 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "'수개월 내 AI로 GTA 6급 제작' vs '코딩조차 노-AI': 게임 산업을 가른 창작 철학의 정면 충돌 ⚡\n\n에픽게임즈 다니엘 보겔 COO가 OpenAI의 GPT-6.3 아스트라 모델을 언급하며 \"수개월 만에 『GTA 6』급 게임 제작이 가능하며 인간은 재미 검증만 맡게 될 것\"이라고 밝혀 업계에 거센 논쟁이 일었습니다. 반면 『스타워즈: 구 공화국의 기사단(KOTOR)』 리메이크 개발진은 \"코딩에조차 AI를 쓰지 않고 오직 인간만으로 개발 중\"이라고 선을 그었고, 『스파이로』 신작의 토이즈 포 밥 역시 AI 없이 오랜 팀 호흡으로 2년 만에 오픈월드 작품을 완성했다고 강조했습니다.\n\n동시에 과거 트렌드와 지배구조의 재편도 뚜렷합니다. Web3·NFT로 피벗했던 15년 차 개발사 엔웨이(nWay)가 결국 폐업을 선언했고, 위메이드는 창업 26년 만에 중국계 컨소시엄 중심으로 이사회를 전면 교체하는 임시주총을 예고했습니다. 그럼에도 시장을 움직이는 핵심은 결국 팬들이 모이는 검증된 재미입니다. '더 게임 어워드 2026'은 사상 첫 동시 시청자 500만 명을 넘어 577만 명을 돌파했고, 『패스 오브 엑자일 2』는 정식 출시 수일 만에 동접 95만 8,000명을 기록했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, 수요일 OST 추천, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #생성형AI #게임개발 #패스오브엑자일2 #위메이드 #더게임어워드 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-184/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 에픽게임즈 COO가 \"AI로 수개월 내 『GTA 6』급 제작이 가능하다\"고 밝혀 파장이 이는 가운데, 『KOTOR』 리메이크 개발진은 \"코딩조차 AI 미사용\"으로 맞섰습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽 COO \"GPT-6.3 아스트라로 수개월 내 『GTA 6』급 가능…인간은 재미 검증만\"\n- 세이버 인터랙티브 『KOTOR』 리메이크 개발진 \"코딩 포함 AI 일절 미사용\"\n- 『파워레인저』 개발사 엔웨이(nWay), Web3 피벗 끝에 15년 만에 폐업\n- 위메이드 이사회, 창업 26년 만에 중국계 컨소시엄 중심으로 전면 개편\n- '더 게임 어워드 2026', 최고 동시 시청자 577만 명 돌파 (사상 첫 500만↑)\n- 『패스 오브 엑자일 2』 동접 95만 8,000명 도달 & CESA 2025 세계 시장 32.1조 엔\n\n🎮 오늘의 출시·업데이트(『헤일로: 캠페인 이볼브드』 파이어파이트, 『마비노기 모바일』 시즌 3, 『포트나이트』 둠스데이 섬)와 수요일 『던 오브 워 IV』 오케스트라 OST, Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-184/"
+      }
+    }
+  }
+}
