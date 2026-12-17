@@ -1,0 +1,447 @@
+{
+  "num": "186",
+  "date": "2026-12-18",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-18",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_186.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Record-breaking blockbuster console boom and extended hardware generation colliding with mobile casual ecosystem expansion and cross-platform engine transformation. Composition: In the center, a colossal luminous wave of neon-magenta and gold game worlds surges from a sleek futuristic white-and-cobalt console monolith toward a sunlit desert-oasis workshop town and steam-powered clockwork cityscape; on the left, glowing emerald financial data streams and mobile casual game icons orbit a crystalline flywheel hub; on the right, indie developers and engineers forge resilient code and pixel-art blueprints inside an amber glass studio overlooking a competitive esports arena. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "미오아쿠아리아 (MioAquaria)",
+          "dev": "픽셀로어 (Pixellore)",
+          "date": "12월 18일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "고양이들이 운영하는 아쿠아리움을 배경으로 해양 생물을 발굴하고 수조를 꾸미며 고양이 직원들과 손님 의뢰를 해결해 수족관을 확장해 나가는 샌드박스 경영 시뮬레이션 신작이 12월 18일 스팀 앞서 해보기로 출시됩니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785852",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "인왕 3: 아마쿠사 대란 (Nioh 3 DLC 제2탄)",
+          "dev": "팀 닌자 / 코에이 테크모 게임즈",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "PC",
+            "PS5"
+          ],
+          "color": "#3b82f6",
+          "note": "신규 스테이지 '시마바라'에서 아마쿠사 시로와 잇키슈의 결전으로 이야기를 완결짓고, 엔드 콘텐츠 '수라의 전장'·4회차 '인왕의 여로'·최상위 장비 '성물'을 추가하는 두 번째 DLC가 12월 17일 출시되었습니다.",
+          "country": "JP",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324709",
+          "source_name": "인벤"
+        },
+        {
+          "category": "release",
+          "game": "마계전기 디스가이아 7 Nintendo Switch 2 Edition & 신규 DLC 4종",
+          "dev": "니폰이치 소프트웨어",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "Switch 2",
+            "PC",
+            "PS5",
+            "PS4",
+            "Switch"
+          ],
+          "color": "#10b981",
+          "note": "『팬텀 브레이브』『MAD RAT DEAD』『요마와리』 인기 캐릭터가 참전하는 신규 시나리오 DLC 4종과 Nintendo Switch 2 에디션, 스팀판 무료 업데이트가 12월 17일 동시 배포되었습니다.",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/97715",
+          "source_name": "Famitsu"
+        },
+        {
+          "category": "update",
+          "game": "아랑전설 시티 오브 더 울브스 × 철권 8 '레이나' (FATAL FURY: CotW)",
+          "dev": "SNK",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "PS4",
+            "Xbox Series X|S"
+          ],
+          "color": "#3b82f6",
+          "note": "반다이남코 『철권 8』의 인기 파이터 '레이나(REINA)'가 시즌 3 일곱 번째 DLC 캐릭터로 12월 17일 참전했으며, 오바리 마사미 감독이 연출한 록 하워드와의 애니메이션 트레일러도 공개되었습니다.",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1785873",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "마비노기 모바일 시즌 3 '용의 피'",
+          "dev": "데브캣 / 넥슨",
+          "date": "12월 17일(목)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "신규 메인 스토리 '여신강림 6장: 엇갈린 맹세'와 신규 지역 '글란', 던전 '서리 계곡'을 선보이는 시즌 3 업데이트가 12월 17일 적용됐으며, 21일 4인 레이드 '적염의 군주: 크라테야'도 순차 개방됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324713",
+          "source_name": "인벤"
+        }
+      ],
+      "events": [
+        {
+          "name": "2026 IESF 세계 e스포츠 선수권대회",
+          "note": "국제e스포츠연맹(IESF) 주최로 『카운터 스트라이크 2』, 『도타 2』, 『모바일 레전드: 뱅뱅』 등 주요 종목 국가대표팀이 맞붙는 글로벌 e스포츠 종합 대회",
+          "venue": "인도네시아",
+          "date": "2026-12-15~2026-12-20",
+          "tag": "e스포츠",
+          "d_day_str": "진행 중",
+          "website": "https://iesf.org"
+        },
+        {
+          "name": "비버롹스 2026 (Beaver Rocks 2026)",
+          "note": "스마일게이트 퓨처랩이 주최하며 인디게임 전시와 『좀비고등학교』 팝업 스토어, 창작자 토크 무대 등이 펼쳐지는 수도권 최대 인디게임 축제가 오늘 개막합니다.",
+          "venue": "서울 강남구 세텍(SETEC) 제1·2전시장",
+          "date": "2026-12-18~2026-12-20",
+          "tag": "오프라인 행사",
+          "d_day_str": "진행 중",
+          "website": "https://www.gamemeca.com/view.php?gid=1785551"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "시장·매출",
+          "title": "서카나 \"『GTA 6』·『젤다: 시간의 오카리나』 리메이크 쌍끌이에 11월 미국 게임 소비 71.4억 달러로 사상 최대\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-17",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026"
+        },
+        {
+          "category": "issue",
+          "tag": "하드웨어",
+          "title": "소니 토토키 히로키 CEO \"PS5 호조로 세대 교체 서두를 이유 없어\"…PS6 출시 상당 기간 후퇴 시사",
+          "source": "IGN",
+          "time": "2026-12-17",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/ps6-not-planned-for-a-while"
+        },
+        {
+          "category": "ma",
+          "tag": "인수합병",
+          "title": "엔씨소프트, 1억 2,600만 달러 투자해 글로벌 모바일 리워드 플랫폼 '스크램블리' 지분 70% 인수 의결",
+          "source": "인벤",
+          "time": "2026-12-17",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324720"
+        },
+        {
+          "category": "issue",
+          "tag": "신작·IP",
+          "title": "네오위즈, 'Miracles of O' 상표권 출원…『P의 거짓』 후속작 '오즈의 마법사' 세계관 단서 주목",
+          "source": "인벤",
+          "time": "2026-12-17",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324721"
+        },
+        {
+          "category": "issue",
+          "tag": "판매·차트",
+          "title": "레벨파이브 『레이튼 교수와 증기의 신세계』, 스위치 2·스위치 합산 12.8만 장으로 일본 주간 판매 1·2위 석권",
+          "source": "Famitsu",
+          "time": "2026-12-17",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/97691"
+        },
+        {
+          "category": "issue",
+          "tag": "e스포츠",
+          "title": "로블록스 FPS 『RIVALS』, 2027년 국가 대항 공식 국제 e스포츠 대회 'Esports Nations Cup' 정식 종목 채택",
+          "source": "4Gamer",
+          "time": "2026-12-17",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/612/G061218/20261217038/"
+        },
+        {
+          "category": "issue",
+          "tag": "엔진·조직",
+          "title": "크로스 플랫폼 엔진 '게임메이커(GameMaker)', 비즈니스 모델 개편 속 구조조정 및 감원 발표",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-17",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "사상 최대 소비를 부른 메가 타이틀의 중력과 '수명 연장·포트폴리오 다각화'의 생존 전략",
+      "intro": "락스타 게임즈의 『GTA 6』와 닌텐도의 『젤다의 전설: 시간의 오카리나』 리메이크가 미국 11월 게임 소비를 역대 최고치인 71억 4,000만 달러로 끌어올렸고, 소니는 PS5의 탄탄한 성과를 바탕으로 차세대 콘솔 전환을 서두르지 않겠다고 밝혔습니다. 대형 콘솔 타이틀이 시장 지출을 견인하는 한편, 한국과 글로벌 업계에서는 모바일 캐주얼 플랫폼 인수, 핵심 프랜차이즈 확장, 게임 엔진 비즈니스 모델 개편 등 수익 구조 다변화 움직임이 분주합니다.",
+      "points": "연말 콘솔 시장의 폭발력은 숫자로 입증됐습니다. 시장조사업체 서카나(Circana)에 따르면 2026년 11월 미국 전체 게임 지출액은 전년 동월 대비 31% 증가한 71억 4,000만 달러를 기록해, 팬데믹 호황기였던 2020년 11월의 종전 최고치(69억 7,000만 달러)를 경신했습니다. 출시 첫 달 만에 PS5와 Xbox 시리즈 X/S 누적 매출 1위에 오른 『GTA 6』와 스위치 2 누적 매출 정상에 오른 『젤다의 전설: 시간의 오카리나』 리메이크에 힘입어 콘솔 디지털 풀게임 다운로드 매출만 전년 대비 15억 달러(386%) 급증했습니다. 이러한 현세대 보급 기반의 활황 속에서 토토키 히로키 소니 CEO가 PS6로의 성급한 세대 전환 필요성을 일축한 것은, 검증된 플랫폼 수명을 극대화해 소프트웨어 수익을 수확하려는 현실적 전략으로 풀이됩니다. 일본 주간 차트에서도 레벨파이브의 『레이튼 교수와 증기의 신세계』가 스위치 2(7만 7,522장)와 스위치(5만 1,264장) 합산 12만 8,786장으로 1·2위를 나란히 차지하며 세대 공존 전략의 유효성을 보여줬습니다.\n\n하지만 메가 히트작의 화려한 기록 뒤편에서는 제작비 압박과 수익원 다각화를 둘러싼 치열한 재편이 진행 중입니다. 엔씨소프트가 자회사 베로플레이를 통해 이탈리아 기반 글로벌 모바일 리워드 플랫폼 '스크램블리(Scrambly)' 지분 70%를 1억 2,600만 달러에 인수하기로 결정한 것은, 기존 '저스트플레이' 및 국내외 캐주얼 스튜디오 인수들과 맞물려 데이터 기반 이용자 확보(UA)·라이브옵스 플라이휠을 구축하려는 포석입니다. 네오위즈 역시 'Wonders of O'에 이어 KIPRIS에 'Miracles of O' 상표권을 출원하며 『P의 거짓』 후속작의 글로벌 IP 확장을 착실히 준비하고 있습니다. 반대로 크로스 플랫폼 2D 엔진 '게임메이커(GameMaker)'가 업계의 구조적 어려움을 언급하며 비즈니스 모델 전환과 인력 감축을 발표하고, 헤일로 스튜디오가 피에르 힌츠 대표 사임 후 데이먼 콘·앤젤라 헤시온 공동 대표 체제로 재정비에 나선 대목은 대형 IP 중심의 시장 쏠림 속에서 조직과 수익 모델의 지속 가능성을 확보하는 일이 얼마나 까다로운지 시사합니다.\n\n**시장이 메가 타이틀에 집중할수록, 플랫폼·엔진·개발사가 살아남는 해법은 결국 '독자적 생태계'와 '차세대 접점 선점'으로 수렴합니다.** 로블록스의 인기 FPS 『RIVALS』가 총상금 25만 달러 규모의 2027년 국제 국가 대항 e스포츠 대회(Esports Nations Cup) 정식 종목으로 발탁되며 UGC 플랫폼이 기성 e스포츠 무대로 진입했고, 밸브가 스팀 클라이언트에 양자내성 암호화(ML-KEM)를 도입하며 플랫폼 신뢰성을 한 단계 끌어올린 점도 주목할 만합니다. 콘솔 세대 수명이 길어지고 AI 개발 도구 논의까지 가속화되는 지금, 단기 히트를 넘어 이용자 데이터·커뮤니티·기술 인프라를 쥔 주체가 다음 사이클의 주도권을 쥐게 될 것입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": true,
+      "title": "My Time at Sandrock",
+      "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
+      "thumbnail": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "comment": "🎁 **이번 주 에픽 무료 배포**: **My Time at Sandrock** (2026-12-19 01:00 KST까지)\n종말 이후의 사막 도시 '샌드록'의 신임 공방주가 되어 자원을 채집하고 기계를 제작하며 황폐해진 마을을 재건하는 호평의 샌드박스 생활·제작 RPG입니다. 주민들과 유대를 쌓고 고대 유적을 탐험하는 힐링 어드벤처를 지금 바로 소장하세요!\n⏭️ **Next Week**: 에픽 연말 홀리데이 세일 **미스터리 게임 #3**이 12월 19일 01:00 KST에 새롭게 공개됩니다!\n\n🔥 **스팀 겨울 할인 추천**: CD 프로젝트 레드의 오픈월드 SF 액션 RPG 『Cyberpunk 2077』이 70% 파격 할인 중이니 나이트 시티의 거리를 누빌 절호의 기회를 놓치지 마세요! (2027-01-05 03:00 KST까지)",
+      "steam_deal": {
+        "type": "deal",
+        "name": "Cyberpunk 2077",
+        "app_id": 1091500,
+        "url": "https://store.steampowered.com/app/1091500",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878",
+        "discount_percent": 70,
+        "original_price": 6600000,
+        "final_price": 1980000,
+        "end_date": "2027-01-05 03:00"
+      },
+      "epic_current": [
+        {
+          "title": "My Time at Sandrock",
+          "description": "My Time at Sandrock",
+          "url": "https://store.epicgames.com/ko/p/my-time-at-sandrock",
+          "thumbnail": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+          "end_date": "2026-12-19 01:00"
+        }
+      ],
+      "epic_upcoming": [
+        {
+          "title": "Mystery Game 3 - Holiday Sale 2026",
+          "description": "Mystery Game 3 - Holiday Sale 2026",
+          "url": "https://store.epicgames.com/ko/p/[]",
+          "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+          "start_date": "2026-12-19 01:00"
+        }
+      ],
+      "epic_discounted": []
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "MioAquaria",
+        "releases.0.note": "A cozy sandbox aquarium management sim developed by Pixellore where players team up with feline staff to discover marine life, design custom tanks, and fulfill guest requests launches into Steam Early Access on December 18.",
+        "releases.0.dev": "Pixellore",
+        "releases.1.game": "Nioh 3: Amakusa's Rebellion (DLC Vol. 2)",
+        "releases.1.note": "Closing out the game's overarching conspiracy in the new Shimabara stage against Amakusa Shiro, the second DLC adds the 'Shura Battlefield' endgame mode, 'Way of the Nioh' fourth playthrough, and top-tier Ethereal rarity gear.",
+        "releases.1.dev": "Team NINJA / KOEI TECMO GAMES",
+        "releases.2.game": "Disgaea 7 Nintendo Switch 2 Edition & 4 New DLCs",
+        "releases.2.note": "Alongside four new crossover scenario DLCs featuring popular characters from Phantom Brave, MAD RAT DEAD, and Yomawari, Nippon Ichi Software released the Nintendo Switch 2 Edition and a free Steam update on December 17.",
+        "releases.2.dev": "Nippon Ichi Software",
+        "releases.3.game": "FATAL FURY: City of the Wolves × Tekken 8 'Reina'",
+        "releases.3.note": "Tekken 8's popular fighter Reina joins FATAL FURY: City of the Wolves on December 17 as Season 3's seventh DLC character, accompanied by an animated trailer directed by Masami Obari starring Rock Howard.",
+        "releases.3.dev": "SNK",
+        "releases.4.game": "Mabinogi Mobile Season 3: Blood of the Dragon",
+        "releases.4.note": "Launching December 17, Season 3 introduces main story 'Goddess Descent Chapter 6,' the new Glan region, and the Frost Valley dungeon, ahead of the 4-player raid 'Cratea, Lord of Crimson Flame' opening on December 21.",
+        "releases.4.dev": "devCAT / Nexon",
+        "events.0.name": "2026 IESF World Esports Championship",
+        "events.0.note": "The International Esports Federation's flagship national-team tournament featuring Counter-Strike 2, Dota 2, and Mobile Legends: Bang Bang",
+        "events.0.venue": "Indonesia",
+        "events.1.name": "Beaver Rocks 2026",
+        "events.1.note": "Hosted by Smilegate Future Lab, Seoul's largest indie game festival featuring indie showcases, a Zombie High School pop-up store, and creator talks opens today.",
+        "events.1.venue": "SETEC Exhibition Halls 1 & 2, Gangnam, Seoul, South Korea"
+      },
+      "briefing": {
+        "items.0.title": "Circana: GTA 6 and Zelda: Ocarina of Time Remake Drive US November Game Spending Up 31% to Record $7.14B",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-17",
+        "items.1.title": "Sony CEO Hiroki Totoki Downplays PS6 Timeline: PS5 Momentum Means No Need to 'Push a Generational Transition Aggressively'",
+        "items.1.source": "IGN",
+        "items.1.time": "2026-12-17",
+        "items.2.title": "NCsoft Approves $126M Deal to Acquire 70% Stake in Global Mobile Reward Platform Scrambly",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-17",
+        "items.3.title": "Neowiz Files 'Miracles of O' Trademark, Fueling Wizard of Oz Speculation for Lies of P Sequel",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-17",
+        "items.4.title": "Level-5's Professor Layton and the New World of Steam Sweeps #1 and #2 in Japan With 128K Combined Launch Sales",
+        "items.4.source": "Famitsu",
+        "items.4.time": "2026-12-17",
+        "items.5.title": "Roblox FPS 'RIVALS' Selected as Official Title for $250K Esports Nations Cup Launching in November 2027",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-17",
+        "items.6.title": "Cross-Platform Engine GameMaker Announces Layoffs and Restructuring Amid Business Model Overhaul",
+        "items.6.source": "GamesIndustry.biz",
+        "items.6.time": "2026-12-17"
+      },
+      "drk": {
+        "title": "Mega-Hit Gravity, Longer Console Lifecycles, and the Race to Diversify Industry Revenue",
+        "intro": "Rockstar Games' GTA 6 and Nintendo's The Legend of Zelda: Ocarina of Time remake propelled US November video game spending to a record $7.14 billion, while Sony signaled it feels no pressure to rush toward PS6 given PS5's enduring strength. Even as blockbuster console titles drive consumer spending, studios and platforms across Korea and the West are aggressively reshaping revenue models through mobile reward acquisitions, franchise expansion, and engine restructuring.",
+        "points": "The holiday console boom is breaking historical benchmarks. According to Circana, total US video game spending in November 2026 jumped 31% year-over-year to $7.14 billion, eclipsing the previous November record of $6.97 billion set during the 2020 pandemic surge. Powered by GTA 6—which became the #1 cumulative seller on both PS5 and Xbox Series X/S within its launch month—and the Ocarina of Time remake topping Nintendo Switch 2 sales, console digital full-game downloads surged by $1.5 billion (+386% YoY). Against that backdrop, Sony CEO Hiroki Totoki's reluctance to push an aggressive transition to PS6 reflects a pragmatic strategy: maximize high-margin software returns across a healthy installed base. In Japan, Level-5's Professor Layton and the New World of Steam similarly demonstrated cross-generation resilience by taking #1 on Switch 2 (77,522 units) and #2 on Switch (51,264 units) for 128,786 combined sales.\n\nBehind those headline numbers, however, mid-tier companies and toolmakers are scrambling to fortify sustainable economics. NCsoft's board approved a $126 million deal through subsidiary VeroPlay to acquire a 70% stake in Milan-based mobile reward platform Scrambly—projected to reach $83 million in revenue and $18 million in operating profit in 2026—connecting it with German platform JustPlay and recently acquired casual studios to build a data-driven user acquisition flywheel. Meanwhile, Neowiz filed the 'Miracles of O' trademark in Korea following its European 'Wonders of O' filing as it builds toward a Lies of P sequel. By contrast, GameMaker announced layoffs alongside a business model shift citing serious industry headwinds, and Halo Studios moved to co-heads Damon Conn and Angela Hession after Pierre Hintze's exit—underscoring how tough it remains to balance costs outside the top tier.\n\n**As consumer spending concentrates around mega-IPs, long-term resilience depends on owning proprietary ecosystems and next-generation infrastructure.** Roblox's entry into international national-team competition with its FPS RIVALS joining the $250,000 Esports Nations Cup signals how UGC platforms are crossing into mainstream esports, while Valve's rollout of post-quantum ML-KEM cryptography in the Steam client raises the bar for platform security. With longer console cycles and accelerating AI tooling reshaping production, the winners of the next phase will be those who pair standout IP with durable distribution, data, and technical trust."
+      },
+      "epic": {
+        "comment": "🎁 **Epic Free Game This Week**: **My Time at Sandrock** (Until December 18, 16:00 UTC)\nStep into the shoes of a fledgling Builder in the post-apocalyptic desert town of Sandrock—gather resources, craft machinery, bond with townsfolk, and restore the community to glory in Pathea Games' acclaimed life-sim RPG!\n⏭️ **Next Week**: Epic's **Holiday Sale Mystery Game #3** unlocks starting December 18, 16:00 UTC!\n\n🔥 **Steam Winter Sale Pick**: CD PROJEKT RED's open-world sci-fi action RPG Cyberpunk 2077 is 70% off—don't miss your chance to dive into Night City! (Until January 4, 2027, 18:00 UTC)"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "MioAquaria（ミオアクアリア）",
+        "releases.0.note": "猫たちが水族館を営む世界を舞台に、海洋生物を発掘して水槽をレイアウトし、猫のスタッフと来館者の依頼をこなしながら施設を広げていくサンドボックス経営シムが12月18日にSteam早期アクセスで配信されます。",
+        "releases.0.dev": "Pixellore",
+        "releases.1.game": "仁王3 DLC第2弾「天草大乱」",
+        "releases.1.note": "新ステージ「島原」を舞台に天草四郎率いる一揆衆との戦いで物語が完結し、エンドコンテンツ「修羅の戦場」や4周目「仁王の夢路」、最高希少度装備「神宝」などを追加する第2弾DLCが12月17日に配信されました。",
+        "releases.1.dev": "Team NINJA / コーエーテクモゲームス",
+        "releases.2.game": "魔界戦記ディスガイア7 Nintendo Switch 2版＆新規DLC4種",
+        "releases.2.note": "『ファントム・ブレイブ』『MAD RAT DEAD』『夜廻』の人気キャラクターが参戦する新規シナリオDLC4種とともに、Nintendo Switch 2版およびSteam版無料アップデートが12月17日に配信されました。",
+        "releases.2.dev": "日本一ソフトウェア",
+        "releases.3.game": "餓狼伝説 City of the Wolves × 鉄拳8「麗奈」",
+        "releases.3.note": "バンダイナムコ『鉄拳8』の人気キャラクター「麗奈」がシーズン3第7弾DLCファイターとして12月17日に参戦し、大張正己監督が手掛けたロック・ハワードとのアニメーショントレイラーも公開されました。",
+        "releases.3.dev": "SNK",
+        "releases.4.game": "マビノギモバイル シーズン3「竜の血」",
+        "releases.4.note": "新メインストーリー「女神降臨 第6章」や新地域「グラン」、ダンジョン「霜の渓谷」を追加するシーズン3が12月17日に開幕し、21日からは4人用レイド「赤炎の君主：クラテヤ」も順次開放されます。",
+        "releases.4.dev": "devCAT / ネクソン",
+        "events.0.name": "2026 IESF 世界eスポーツ選手権",
+        "events.0.note": "国際eスポーツ連盟（IESF）が主催し、『Counter-Strike 2』『Dota 2』『モバイル・レジェンド：Bang Bang』などで各国代表が競う総合eスポーツ大会",
+        "events.0.venue": "インドネシア",
+        "events.1.name": "Beaver Rocks 2026（ビバーロックス2026）",
+        "events.1.note": "スマイルゲート・フューチャーラボ主催で、インディーゲーム展示や『ゾンビ高校』ポップアップストア、クリエイタートークなどが展開される韓国首都圏最大級のインディーゲーム祭典が本日開幕します。",
+        "events.1.venue": "韓国ソウル・江南SETEC第1・第2展示場"
+      },
+      "briefing": {
+        "items.0.title": "Circana「『GTA 6』と『ゼルダ 時のオカリナ』リメイクが牽引し、11月の米国ゲーム支出は前年比31％増の過去最高71.4億ドルに」",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-17",
+        "items.1.title": "ソニー十時裕樹CEO「PS5の好調を受け世代交代を急ぐ必要はない」…PS6投入の慎重姿勢を示唆",
+        "items.1.source": "IGN",
+        "items.1.time": "2026-12-17",
+        "items.2.title": "NCSOFT、1億2,600万ドルで欧州モバイルリワード基盤「Scrambly」株式70％の取得を決議",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-17",
+        "items.3.title": "NEOWIZが商標「Miracles of O」を出願…『Lies of P』続編は「オズの魔法使い」世界観との見方が強まる",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-17",
+        "items.4.title": "レベルファイブ『レイトン教授と蒸気の新世界』、Switch 2・Switch合算12.8万本で日本週間販売1・2位を独占",
+        "items.4.source": "ファミ通",
+        "items.4.time": "2026-12-17",
+        "items.5.title": "RobloxのFPS『RIVALS』、2027年11月開催の国・地域対抗国際大会「Esports Nations Cup」に初採用",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-17",
+        "items.6.title": "クロスプラットフォームエンジン「GameMaker」、ビジネスモデル転換に伴い人員削減と組織再編を発表",
+        "items.6.source": "GamesIndustry.biz",
+        "items.6.time": "2026-12-17"
+      },
+      "drk": {
+        "title": "過去最高消費を生むメガタイトルの重力と、世代延長・収益多角化による生存戦略",
+        "intro": "Rockstar Games『GTA 6』と任天堂『ゼルダの伝説 時のオカリナ』リメイクの爆発的ヒットにより、11月の米国ゲーム支出が過去最高の71億4,000万ドルに達した一方、ソニーはPS5の堅調さを背景にPS6への世代交代を急がない方針を示しました。大作が市場消費を押し上げる裏で、日韓・欧米の現場ではモバイルリワード基盤の買収やIP拡張、エンジン事業の再編が急速に進んでいます。",
+        "points": "年末商戦におけるコンソール市場の勢いは記録的な数値に表れました。調査会社Circanaによれば、2026年11月の米国ゲーム総支出は前年同月比31％増の71億4,000万ドルとなり、コロナ禍特需だった2020年11月の過去最高記録（69億7,000万ドル）を更新しました。発売初月でPS5・Xbox Series X|Sの累計売上首位に立った『GTA 6』と、Switch 2累計売上トップに躍り出た『時のオカリナ』リメイクの効果により、コンソール向けデジタルフルゲーム売上だけで前年比15億ドル（386％）増加しています。この強固な現世代機の普及基盤を背景に、ソニーの十時裕樹CEOが次世代機への性急な移行を否定した判断は、プラットフォーム寿命を延ばしてソフト収益を最大化する現実路線と言えます。国内市場でも『レイトン教授と蒸気の新世界』がSwitch 2版（7万7,522本）とSwitch版（5万1,264本）で1・2位を独占し、世代横断展開の強さを証明しました。\n\n一方で、大型タイトルの陰では中堅企業や開発基盤の収益構造を巡る再編が鮮明です。NCSOFTが子会社VeroPlayを通じてイタリア拠点のモバイルリワードプラットフォーム「Scrambly」の株式70％を1億2,600万ドルで取得すると決議したのは、独JustPlayや国内外カジュアルスタジオ買収と連動し、データ駆動のユーザー獲得・運用フライホイールを築く戦略です。NEOWIZも欧州での「Wonders of O」に続き韓国で「Miracles of O」を出願し、『Lies of P』続編に向けたIP拡張の布石を打っています。対照的に、GameMakerが業界環境の厳しさを理由に事業モデル変更とレイオフを発表し、Halo Studiosもピエール・ヒンツ代表の退任に伴い共同代表制へ移行するなど、メガヒット以外の領域では持続可能な組織設計の難しさが浮き彫りになっています。\n\n**消費が超大作へ集中するほど、生き残りの鍵は「独自エコシステムの構築」と「次世代接点の先取り」へと収斂します。** Roblox発のFPS『RIVALS』が賞金総額25万ドルの国際大会「Esports Nations Cup」に採用されてUGCタイトルが本格eスポーツへ進出し、ValveがSteamクライアントに耐量子暗号（ML-KEM）を導入して基盤の安全性を高めた動きも象徴的です。ハード世代の長期化とAI開発ツールの議論が加速するなか、強固なIPに加えデータ・コミュニティ・技術信頼を握る企業が次の覇権を握ることになるでしょう。"
+      },
+      "epic": {
+        "comment": "🎁 **今週のEpic無料配布**: **My Time at Sandrock**（2026年12月19日 01:00 JSTまで）\n荒廃した砂漠の街「サンドロック」の新米ビルダーとなり、資源を集めて機械をクラフトし、住民たちと交流しながら街を再建していく好評のスローライフ＆建築RPGです。ぜひ期限内にライブラリへ追加しましょう！\n⏭️ **来週の予告**: Epicホリデーセールの**ミステリーゲーム第3弾**が12月19日 01:00 JSTより解禁されます！\n\n🔥 **Steamウィンターセール注目作**: CD PROJEKT REDのオープンワールドSFアクションRPG『Cyberpunk 2077』が70％オフの特別セール中！（2027年1月5日 03:00 JSTまで）"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "『GTA 6』·『젤다』 미국 게임 소비 71.4억 달러 사상 최대 & 소니 PS6 신중론, 엔씨 1.26억 달러 인수 ⚡",
+    "en": "GTA 6 & Zelda Drive Record $7.14B US Spending, Sony Holds Off on PS6 & NCsoft's $126M Deal ⚡",
+    "ja": "『GTA 6』＆『ゼルダ』で米国ゲーム消費が過去最高71.4億ドル、ソニーPS6慎重姿勢＆NCSOFT大型買収 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "『GTA 6』와 『젤다: 시간의 오카리나』 리메이크 쌍끌이로 11월 미국 게임 소비가 71.4억 달러 사상 최대를 기록한 가운데, 소니는 PS6 세대 교체 신중론을 시사했고 엔씨는 '스크램블리' 지분 70%를 1.26억 달러에 인수합니다! 🎮⚡\nhttps://www.gtplayer.net/edition-186/\n#GTA6 #PS5 #엔씨소프트 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 18일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 『GTA 6』·『젤다』 11월 미국 게임 소비 71.4억 달러 사상 최대 · 소니 CEO \"PS6 세대 교체 서두를 이유 없어\" · 엔씨소프트 '스크램블리' 1.26억 달러 인수 · 네오위즈 'Miracles of O' 상표 출원 · 『레이튼 교수』 日 주간 판매 1·2위 · 로블록스 『RIVALS』 국제 e스포츠 정식 채택 · 게임메이커 구조조정\n📅 [출시·업데이트] 미오아쿠아리아(스팀 얼리 액세스) · 인왕 3 DLC 2탄 '아마쿠사 대란' · 디스가이아 7 스위치2 & DLC 4종 · 아랑전설 CotW × 철권 8 '레이나' · 마비노기 모바일 시즌 3\n✍️ [인사이트] 사상 최대 소비를 부른 메가 타이틀의 중력과 '수명 연장·포트폴리오 다각화'의 생존 전략\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #GTA6 #젤다의전설 #PS5 #엔씨소프트 #네오위즈 #P의거짓 #인왕3 #디스가이아7 #아랑전설 #마비노기모바일 #미오아쿠아리아 #레이튼교수 #로블록스 #스팀게임 #게임산업 #GTPlayer",
+          "posted": false
+        }
+      },
+      "freegames_results": {
+        "caption": "12월 18일 🎁 놓치면 손해인 이번 주 무료·특가 게임 소식!\n\n에픽게임즈 홀리데이 세일 일일 무료 배포로 호평의 사막 공방 시뮬레이션 RPG My Time at Sandrock이 풀렸습니다! 12월 19일 새벽 1시(KST)까지만 무료로 영구 소장할 수 있으니 지금 바로 라이브러리에 담아두세요. 내일 새벽 공개될 미스터리 게임 #3도 기대해 주세요!\n\n여기에 스팀 겨울 할인에서는 오픈월드 SF 액션 RPG 명작 Cyberpunk 2077이 70% 할인 특가로 진행 중이니 주말 플레이 리스트로 꼭 챙겨보세요 🔥\n\n👉 옆으로 넘겨서 상세 무료·할인 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀무료게임 #스팀할인 #스팀겨울할인 #사이버펑크2077 #마이타임앳샌드록 #게임추천 #주말게임 #PC게임 #스팀게임추천 #에픽게임즈 #게임뉴스 #인디게임 #RPG추천 #오픈월드게임 #할인정보 #게이머 #게임소식 #GTPlayer"
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "사상 최대 소비를 부른 메가 타이틀의 중력과 '수명 연장·포트폴리오 다각화'의 생존 전략 ⚡\n\n서카나(Circana) 집계 결과 『GTA 6』와 『젤다의 전설: 시간의 오카리나』 리메이크의 흥행에 힘입어 11월 미국 게임 소비가 전년 대비 31% 급증한 71억 4,000만 달러로 사상 최고치를 경신했습니다. 콘솔 디지털 풀게임 매출만 386% 뛴 가운데, 소니 토토키 히로키 CEO는 PS5의 견조한 성과를 언급하며 차세대 콘솔(PS6) 전환을 서두를 이유가 없다고 시사했습니다.\n\n대형 콘솔 타이틀이 시장 지출을 견인하는 이면에서는 수익 다변화와 구조 개편이 치열합니다. 엔씨소프트는 글로벌 모바일 리워드 플랫폼 '스크램블리' 지분 70%를 1억 2,600만 달러에 인수하며 데이터 기반 캐주얼 플라이휠 구축에 나섰고, 네오위즈는 'Miracles of O' 상표권 출원으로 차기 프랜차이즈 포석을 다졌습니다. 반면 크로스 플랫폼 엔진 게임메이커는 비즈니스 모델 전환과 감원을 발표하며 업계 양극화의 현실을 드러냈습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, 주말 무료 게임 소식, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #GTA6 #PS5 #엔씨소프트 #네오위즈 #게임트렌드 #인수합병 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-186/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 『GTA 6』와 『젤다: 시간의 오카리나』 리메이크가 11월 미국 게임 소비를 사상 최대인 71억 4,000만 달러로 끌어올린 가운데, 소니는 PS6 전환을 서두르지 않겠다는 신중론을 밝혔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 서카나 \"11월 미국 게임 소비 71.4억 달러 사상 최대…콘솔 디지털 매출 386% 급증\"\n- 소니 토토키 CEO \"PS5 호조로 세대 교체 서두를 이유 없어\"…PS6 장기화 시사\n- 엔씨소프트, 1억 2,600만 달러 투자해 모바일 리워드 플랫폼 '스크램블리' 지분 70% 인수\n- 네오위즈, 'Miracles of O' 상표권 출원…『P의 거짓』 후속작 기대감 고조\n- 레벨파이브 『레이튼 교수와 증기의 신세계』 일본 주간 판매 1·2위 석권\n- 로블록스 FPS 『RIVALS』, 2027년 'Esports Nations Cup' 정식 종목 채택\n- 게임메이커(GameMaker), 수익 모델 전환 속 구조조정·감원 발표\n- 이번 주 에픽 무료 배포 『My Time at Sandrock』 & 스팀 『Cyberpunk 2077』 70% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-186/"
+      }
+    }
+  }
+}
