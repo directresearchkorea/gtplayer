@@ -423,25 +423,80 @@
       "results": {
         "carousel": {
           "caption": "12월 18일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 『GTA 6』·『젤다』 11월 미국 게임 소비 71.4억 달러 사상 최대 · 소니 CEO \"PS6 세대 교체 서두를 이유 없어\" · 엔씨소프트 '스크램블리' 1.26억 달러 인수 · 네오위즈 'Miracles of O' 상표 출원 · 『레이튼 교수』 日 주간 판매 1·2위 · 로블록스 『RIVALS』 국제 e스포츠 정식 채택 · 게임메이커 구조조정\n📅 [출시·업데이트] 미오아쿠아리아(스팀 얼리 액세스) · 인왕 3 DLC 2탄 '아마쿠사 대란' · 디스가이아 7 스위치2 & DLC 4종 · 아랑전설 CotW × 철권 8 '레이나' · 마비노기 모바일 시즌 3\n✍️ [인사이트] 사상 최대 소비를 부른 메가 타이틀의 중력과 '수명 연장·포트폴리오 다각화'의 생존 전략\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #GTA6 #젤다의전설 #PS5 #엔씨소프트 #네오위즈 #P의거짓 #인왕3 #디스가이아7 #아랑전설 #마비노기모바일 #미오아쿠아리아 #레이튼교수 #로블록스 #스팀게임 #게임산업 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_186/card_cover.png",
+            "web/instagram/edition_186/card_news.png",
+            "web/instagram/edition_186/card_calendar.png",
+            "web/instagram/edition_186/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
       },
       "freegames_results": {
-        "caption": "12월 18일 🎁 놓치면 손해인 이번 주 무료·특가 게임 소식!\n\n에픽게임즈 홀리데이 세일 일일 무료 배포로 호평의 사막 공방 시뮬레이션 RPG My Time at Sandrock이 풀렸습니다! 12월 19일 새벽 1시(KST)까지만 무료로 영구 소장할 수 있으니 지금 바로 라이브러리에 담아두세요. 내일 새벽 공개될 미스터리 게임 #3도 기대해 주세요!\n\n여기에 스팀 겨울 할인에서는 오픈월드 SF 액션 RPG 명작 Cyberpunk 2077이 70% 할인 특가로 진행 중이니 주말 플레이 리스트로 꼭 챙겨보세요 🔥\n\n👉 옆으로 넘겨서 상세 무료·할인 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀무료게임 #스팀할인 #스팀겨울할인 #사이버펑크2077 #마이타임앳샌드록 #게임추천 #주말게임 #PC게임 #스팀게임추천 #에픽게임즈 #게임뉴스 #인디게임 #RPG추천 #오픈월드게임 #할인정보 #게이머 #게임소식 #GTPlayer"
-      }
+        "success": false,
+        "id": null,
+        "url": null,
+        "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+      },
+      "updated_at": "2026-12-18T06:11:15.524616",
+      "freegames_updated_at": "2026-12-18T06:11:24.015122"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "사상 최대 소비를 부른 메가 타이틀의 중력과 '수명 연장·포트폴리오 다각화'의 생존 전략 ⚡\n\n서카나(Circana) 집계 결과 『GTA 6』와 『젤다의 전설: 시간의 오카리나』 리메이크의 흥행에 힘입어 11월 미국 게임 소비가 전년 대비 31% 급증한 71억 4,000만 달러로 사상 최고치를 경신했습니다. 콘솔 디지털 풀게임 매출만 386% 뛴 가운데, 소니 토토키 히로키 CEO는 PS5의 견조한 성과를 언급하며 차세대 콘솔(PS6) 전환을 서두를 이유가 없다고 시사했습니다.\n\n대형 콘솔 타이틀이 시장 지출을 견인하는 이면에서는 수익 다변화와 구조 개편이 치열합니다. 엔씨소프트는 글로벌 모바일 리워드 플랫폼 '스크램블리' 지분 70%를 1억 2,600만 달러에 인수하며 데이터 기반 캐주얼 플라이휠 구축에 나섰고, 네오위즈는 'Miracles of O' 상표권 출원으로 차기 프랜차이즈 포석을 다졌습니다. 반면 크로스 플랫폼 엔진 게임메이커는 비즈니스 모델 전환과 감원을 발표하며 업계 양극화의 현실을 드러냈습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, 주말 무료 게임 소식, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #GTA6 #PS5 #엔씨소프트 #네오위즈 #게임트렌드 #인수합병 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-186/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-186/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7539437234626666496/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-18.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "KZ Gaming님에게 1촌 신청",
+            "Kevin Mast님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-18T06:12:34.223186"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 『GTA 6』와 『젤다: 시간의 오카리나』 리메이크가 11월 미국 게임 소비를 사상 최대인 71억 4,000만 달러로 끌어올린 가운데, 소니는 PS6 전환을 서두르지 않겠다는 신중론을 밝혔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 서카나 \"11월 미국 게임 소비 71.4억 달러 사상 최대…콘솔 디지털 매출 386% 급증\"\n- 소니 토토키 CEO \"PS5 호조로 세대 교체 서두를 이유 없어\"…PS6 장기화 시사\n- 엔씨소프트, 1억 2,600만 달러 투자해 모바일 리워드 플랫폼 '스크램블리' 지분 70% 인수\n- 네오위즈, 'Miracles of O' 상표권 출원…『P의 거짓』 후속작 기대감 고조\n- 레벨파이브 『레이튼 교수와 증기의 신세계』 일본 주간 판매 1·2위 석권\n- 로블록스 FPS 『RIVALS』, 2027년 'Esports Nations Cup' 정식 종목 채택\n- 게임메이커(GameMaker), 수익 모델 전환 속 구조조정·감원 발표\n- 이번 주 에픽 무료 배포 『My Time at Sandrock』 & 스팀 『Cyberpunk 2077』 70% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-186/"
-      }
+        "text": "🔥 『GTA 6』와 『젤다: 시간의 오카리나』 리메이크가 11월 미국 게임 소비를 사상 최대인 71억 4,000만 달러로 끌어올린 가운데, 소니는 PS6 전환을 서두르지 않겠다는 신중론을 밝혔습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 서카나 \"11월 미국 게임 소비 71.4억 달러 사상 최대…콘솔 디지털 매출 386% 급증\"\n- 소니 토토키 CEO \"PS5 호조로 세대 교체 서두를 이유 없어\"…PS6 장기화 시사\n- 엔씨소프트, 1억 2,600만 달러 투자해 모바일 리워드 플랫폼 '스크램블리' 지분 70% 인수\n- 네오위즈, 'Miracles of O' 상표권 출원…『P의 거짓』 후속작 기대감 고조\n- 레벨파이브 『레이튼 교수와 증기의 신세계』 일본 주간 판매 1·2위 석권\n- 로블록스 FPS 『RIVALS』, 2027년 'Esports Nations Cup' 정식 종목 채택\n- 게임메이커(GameMaker), 수익 모델 전환 속 구조조정·감원 발표\n- 이번 주 에픽 무료 배포 『My Time at Sandrock』 & 스팀 『Cyberpunk 2077』 70% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-186/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-18T06:12:41.156103"
     }
+  },
+  "email_delivery": {
+    "edition_num": "186",
+    "date": "2026-12-18",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-18T06:11:05.817922"
   }
 }
