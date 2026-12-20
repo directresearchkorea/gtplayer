@@ -384,22 +384,73 @@
       "results": {
         "carousel": {
           "caption": "12월 21일 오늘의 게임 소식 🎮\n\n📰 [뉴스] Xbox 『헤일로』 영화·『워크래프트』 드라마 제작 확정 · 펄어비스 『도깨비』 2028년 출시 목표 확인 · 밸브 스팀 대체 쇼케이스 불허 · 중국 게임 시장 74조 원 사상 최대 · 에픽 스토어 『팰월드』 3일 만에 판매 중단 · PS1 『알룬드라』 AI 무단 이식 의혹 · 사이게임즈 『그랑블루 판타지』 AWS 이관 후 서비스 재개\n📅 [출시·업데이트] 홈가드 · 원샷: 팬케이크 에피소드 · 스텔라 소라 크리스마스 · 로스트아크 세이크리아 & 트레이서 · 카오스 제로 나이트메어 시즌 6\n✍️ [인사이트] 대형 IP의 스크린 확장과 74조 중국 시장의 공세, 그러나 성패를 가른 것은 '스토어 검수와 운영의 기본기'\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #헤일로 #워크래프트 #도깨비 #펄어비스 #로스트아크 #카오스제로나이트메어 #스텔라소라 #팰월드 #그랑블루판타지 #스팀게임 #게임산업 #게임트렌드 #크라이텍 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_187/card_cover.png",
+            "web/instagram/edition_187/card_news.png",
+            "web/instagram/edition_187/card_calendar.png",
+            "web/instagram/edition_187/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-21T06:11:29.636122"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "대형 IP의 스크린 확장과 74조 중국 시장의 공세, 그러나 성패를 가른 것은 '스토어 검수와 운영의 기본기' ⚡\n\nXbox의 트랜스미디어 부문 'Xbox XP'가 스카이댄스·킬터 필름스(『폴아웃』 드라마 제작진)와 손잡고 『헤일로』 실사 영화와 『워크래프트』 TV 시리즈 제작에 나섰습니다. 펄어비스 역시 5년 만에 『도깨비(DokeV)』의 새 트레일러를 공개하며 2028년 출시 목표를 공식화했고, 중국 게임 산업은 내수 3,714억 위안(약 74조 원)과 해외 매출 237억 달러로 동반 사상 최대치를 기록했습니다.\n\n하지만 IP 외연이 커질수록 플랫폼 검수와 운영의 균열도 선명합니다. 밸브는 빌드 검수 적체로 2월 스팀 넥스트 페스트와 제3자 대체 쇼케이스를 동시에 막았으나, 정작 스팀에는 원저작권자 표기가 누락된 PS1 『알룬드라』의 AI 무단 이식 의혹작이 등록됐습니다. 에픽게임즈 스토어 역시 『팰월드』 출시 사흘 만에 협업 특전 지급 실수로 판매 중단 및 전액 환불·무료 증정을 택했고, 사이게임즈는 서버 부정 접속 이후 AWS 인프라 이관을 거쳐 오늘 오후 『그랑블루 판타지』 서비스를 재개합니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 출시·업데이트 일정(『로스트아크』 세이크리아 & 트레이서, 『카오스 제로 나이트메어』 시즌 6 등), Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #Xbox #도깨비 #펄어비스 #로스트아크 #스팀 #에픽게임즈 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-187/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-187/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7540524420688433152/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-21.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Benjamin Bomberger님에게 1촌 신청",
+            "JIN HO님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-21T06:12:41.395777"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 Xbox가 『헤일로』 실사 영화와 『워크래프트』 TV 시리즈 제작을 확정하고, 펄어비스가 『도깨비(DokeV)』의 2028년 출시 목표를 공식화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- Xbox XP, 스카이댄스·킬터 필름스와 『헤일로』 영화·『워크래프트』 드라마 공동 제작 확정\n- 펄어비스 『도깨비』, 5년 만에 새 트레일러 공개하며 2028년 출시 목표 확인\n- 밸브, 빌드 검수 적체 이유로 스팀 넥스트 페스트 대체 제3자 쇼케이스 불허\n- 2026년 중국 내수 게임 시장 74조 원·해외 매출 237억 달러로 동반 사상 최대\n- 에픽게임즈 스토어, 『팰월드』 출시 3일 만에 판매 중단 및 전액 환불·무료 증정\n- PS1 명작 『알룬드라』, 소니 표기 없는 AI 무단 이식 의혹 속 스팀 등록 논란\n- 사이게임즈 『그랑블루 판타지』, AWS 이관 마치고 12월 21일 오후 2시 서비스 재개\n- 이번 주 주목 업데이트·신작: 『로스트아크』 세이크리아 & 트레이서, 『카제나』 시즌 6, 『스텔라 소라』, 『원샷: 팬케이크 에피소드』\n\n🎮 레딧 4.8천 추천 '크라이텍 기가채드' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-187/"
-      }
+        "text": "🔥 Xbox가 『헤일로』 실사 영화와 『워크래프트』 TV 시리즈 제작을 확정하고, 펄어비스가 『도깨비(DokeV)』의 2028년 출시 목표를 공식화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- Xbox XP, 스카이댄스·킬터 필름스와 『헤일로』 영화·『워크래프트』 드라마 공동 제작 확정\n- 펄어비스 『도깨비』, 5년 만에 새 트레일러 공개하며 2028년 출시 목표 확인\n- 밸브, 빌드 검수 적체 이유로 스팀 넥스트 페스트 대체 제3자 쇼케이스 불허\n- 2026년 중국 내수 게임 시장 74조 원·해외 매출 237억 달러로 동반 사상 최대\n- 에픽게임즈 스토어, 『팰월드』 출시 3일 만에 판매 중단 및 전액 환불·무료 증정\n- PS1 명작 『알룬드라』, 소니 표기 없는 AI 무단 이식 의혹 속 스팀 등록 논란\n- 사이게임즈 『그랑블루 판타지』, AWS 이관 마치고 12월 21일 오후 2시 서비스 재개\n- 이번 주 주목 업데이트·신작: 『로스트아크』 세이크리아 & 트레이서, 『카제나』 시즌 6, 『스텔라 소라』, 『원샷: 팬케이크 에피소드』\n\n🎮 레딧 4.8천 추천 '크라이텍 기가채드' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-187/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-21T06:12:48.304371"
     }
+  },
+  "email_delivery": {
+    "edition_num": "187",
+    "date": "2026-12-21",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-21T06:11:20.221360"
   }
 }
