@@ -1,0 +1,405 @@
+{
+  "num": "187",
+  "date": "2026-12-21",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-21",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_187.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Gaming IP expansion into cinema and television alongside platform store bottlenecks, AI-era copyright vigilance, and cloud infrastructure resilience. Composition: In the center, a monumental cinema film reel and luminous holographic fantasy-sci-fi citadel rise from an open digital world stage; on the left, glowing emerald marketplace channels and golden server towers rebuild protective shields around cascading data streams; on the right, conveyor belts of glowing game cartridges pause before a towering precision inspection gate under a watchful crystalline lens. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "홈가드 (Homeguard)",
+          "dev": "Pull of the Deep",
+          "date": "12월 21일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "낮에는 성채를 건설하고 밤에는 몰려오는 적의 공세를 막아내는 1~4인 협동 전략 디펜스 게임이 12월 21일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4502660/Homeguard/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "원샷: 팬케이크 에피소드 (OneShot: The Pancake Episode)",
+          "dev": "Future Cat Games",
+          "date": "12월 22일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "인디 어드벤처 명작 『원샷(OneShot)』 개발사가 아무도 죽지 않는 평화로운 '원샷 카페' 세계관을 무대로 선보이는 스페셜 인터랙티브 쿠킹 레슨 신작이 12월 22일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5628110/OneShot_The_Pancake_Episode/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "스텔라 소라 크리스마스 이벤트 (Stella Sora)",
+          "dev": "요스타 (Yostar)",
+          "date": "12월 22일(화)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "12월 22일 정기 점검 이후 크리스마스 시즌 이벤트 '설야의 대결 몽환무대의 용의자 X?'가 개막하며, 한정 순유자 '나즈나(성야)'가 함께 추가됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/867/G086701/20261220004/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "update",
+          "game": "로스트아크 겨울 대규모 업데이트 '세이크리아 & 트레이서' (Lost Ark)",
+          "dev": "스마일게이트 RPG",
+          "date": "12월 23일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "2부 스토리 '진멸의 주인'과 신규 대륙 '세이크리아', 그리고 활을 직접 당겨 쏘는 드로우 액션 기반 여호크 신규 클래스 '트레이서'가 12월 23일 적용됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324788",
+          "source_name": "인벤"
+        },
+        {
+          "category": "update",
+          "game": "카오스 제로 나이트메어 시즌 6 '불멸에 관한 가설'",
+          "dev": "스마일게이트 / 슈퍼크리에이티브",
+          "date": "12월 23일(수)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "프리시즌을 폐지하고 신규 전투원과 파트너 8명, 신규 카오스 '파종된 진화' 및 시즌 파워 '요리' 시스템을 도입하는 은하계 재해 시즌 6이 12월 23일 시작됩니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786027",
+          "source_name": "게임메카"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-25",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "IP·미디어",
+          "title": "Xbox 트랜스미디어 부문 'Xbox XP', 스카이댄스와 『헤일로』 실사 영화·『워크래프트』 TV 시리즈(킬터 필름스 제작) 공동 제작 확정",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-19",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series"
+        },
+        {
+          "category": "issue",
+          "tag": "신작·로드맵",
+          "title": "펄어비스 오픈월드 신작 『도깨비(DokeV)』, 5년 만에 새 트레일러 공개하며 2028년 출시 목표 공식화",
+          "source": "PC Gamer",
+          "time": "2026-12-20",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/"
+        },
+        {
+          "category": "issue",
+          "tag": "플랫폼",
+          "title": "밸브, 2월 '스팀 넥스트 페스트' 취소에 이어 빌드 검수 적체 이유로 제3자 대체 쇼케이스 이벤트도 불허",
+          "source": "PC Gamer",
+          "time": "2026-12-18",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+        },
+        {
+          "category": "issue",
+          "tag": "시장·실적",
+          "title": "2026년 중국 내수 게임 시장 3,714억 위안(약 74조 원)·해외 매출 237억 달러로 동반 사상 최대…PC·모바일 강세 속 서브컬처 부진",
+          "source": "게임메카",
+          "time": "2026-12-19",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786007"
+        },
+        {
+          "category": "issue",
+          "tag": "플랫폼",
+          "title": "에픽게임즈 스토어, 『팰월드』 출시 3일 만에 판매 중단…『포트나이트』 협업 의상 미지급 실수로 전액 환불·무료 증정",
+          "source": "게임메카",
+          "time": "2026-12-19",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786004"
+        },
+        {
+          "category": "legal",
+          "tag": "이슈·AI",
+          "title": "PS1 명작 『알룬드라(Alundra)』, 원저작권자 소니 표기 없이 스팀 등록…조악한 그래픽·불분명한 개발사로 'AI 무단 이식' 의혹",
+          "source": "게임메카",
+          "time": "2026-12-20",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786033"
+        },
+        {
+          "category": "issue",
+          "tag": "보안·운영",
+          "title": "사이게임즈, 서버 부정 접속 여파 딛고 AWS 인프라 이관…『그랑블루 판타지』 12월 21일 오후 2시 서비스 재개 예고",
+          "source": "Famitsu",
+          "time": "2026-12-20",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98059"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "대형 IP의 스크린 확장과 74조 중국 시장의 공세, 그러나 성패를 가른 것은 '스토어 검수와 운영의 기본기'",
+      "intro": "Xbox가 스카이댄스·킬터 필름스와 손잡고 『헤일로』 영화와 『워크래프트』 TV 시리즈를 띄우고, 펄어비스가 『도깨비』의 2028년 출시 목표를 공식화하며 대형 IP 확장에 속도를 내는 한편, 중국 게임 산업은 내수 74조 원·해외 237억 달러로 사상 최대 실적을 경신했습니다. 그러나 같은 주말 스팀의 빌드 검수 병목과 PS1 『알룬드라』 무단 이식 의혹, 에픽게임즈 스토어의 『팰월드』 판매 중단, 사이게임즈의 AWS 이관 복구는 콘텐츠 야심만큼이나 플랫폼 검수와 인프라 신뢰가 절실한 현실을 드러냈습니다.",
+      "points": "글로벌 주요 게임사들이 핵심 IP를 게임 밖 스크린과 다년간의 프랜차이즈 파이프라인으로 확장하는 흐름이 한층 선명해졌습니다. 지난 10월 출범한 Xbox의 트랜스미디어 부문 'Xbox XP'는 스카이댄스와 손잡고 『헤일로』 극장판 실사 영화와 『워크래프트』 TV 시리즈 제작에 착수했습니다. 특히 『워크래프트』 TV 시리즈는 아마존 프라임의 『폴아웃』 드라마를 성공시킨 킬터 필름스(조너선 놀란·리사 조이)가 총괄 제작을 맡아 과거 TV·영화화 부진을 정면으로 뒤집겠다는 포석입니다. 한국에서는 『붉은사막』으로 글로벌 존재감을 굳힌 펄어비스가 5년 만에 『도깨비(DokeV)』의 새 트레일러를 공개하며 2028년 출시 목표를 확인했고, 중국은 내수 매출 3,714억 위안(약 74조 원)과 자체 개발작 해외 매출 237억 달러(+15.96%)라는 역대 최고 기록으로 글로벌 시장 공세를 입증했습니다.\n\n하지만 이렇게 IP와 시장 외연이 커질수록 PC 유통 플랫폼의 '검수와 운영 역량'은 예상치 못한 균열을 드러내고 있습니다. 밸브는 2월 '스팀 넥스트 페스트'를 취소한 데 이어, 빌드 검수 절차와 심사 적체 문제가 재발할 수 있다는 이유로 제3자가 대체 쇼케이스를 여는 것마저 금지했습니다. 정작 그 틈에서 원저작권자 소니 표기가 빠진 PS1 명작 『알룬드라』가 '카에루 인터랙티브'라는 실체 불명 개발사 명의로 스팀에 등록돼 'AI 무단 이식' 의혹에 휩싸인 점은 자동화·대량 등록 시대 스토어 검수의 사각지대를 여실히 보여줍니다. 에픽게임즈 스토어 역시 지난 15일 『팰월드』를 출시한 지 사흘 만에 『포트나이트』 협업 의상 지급 누락 실수를 인정하고 판매를 전격 중단한 뒤, 기존 구매자 전액 환불 및 게임 무료 증정이라는 초유의 수습책을 꺼내 들었습니다.\n\n**결국 이용자의 신뢰를 지탱하는 마지막 보루는 화려한 IP 발표가 아니라 '무너지지 않는 운영과 보안의 기본기'입니다.** 지난 12월 7일 서버 부정 접속 사태 이후 전사 5개 타이틀이 긴급 점검에 들어갔던 사이게임즈가 운용 환경을 AWS로 전면 이관한 끝에 오늘(21일) 오후 2시 『그랑블루 판타지』 서비스 재개를 예고한 사례는 뼈아픈 교훈을 남깁니다. 다가오는 연말·연초 대작 로드맵과 미디어 믹스 경쟁 속에서, 스튜디오와 플랫폼 사업자 모두 '제대로 검수하고 안전하게 서비스하는 기본 역량'에 대한 투자를 더는 미룰 수 없게 되었습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": true,
+      "items": [],
+      "title": "Wish They Came Back",
+      "score": 4892,
+      "url": "https://i.redd.it/b9arurzick8i1.png",
+      "preview_img": "https://i.redd.it/b9arurzick8i1.png",
+      "permalink": "https://www.reddit.com/comments/1youwqg",
+      "subreddit": "pcmasterrace",
+      "author": "ismialananinaminesok",
+      "num_comments": 0,
+      "what_happened": "레딧 r/pcmasterrace에서 4,800여 개 이상의 추천을 받으며 게이머들의 향수를 자극한 '돌아와 줬으면 하는 개발사' 밈입니다. 기가채드(Gigachad)의 흑백 근육질 사진 위에 크라이텍(Crytek) 로고를 얹고 \"게임 업계에 난입해 당대 최고 시리즈를 만든 뒤, 아무 설명 없이 사라졌다\"는 문구로 『파 크라이』·『크라이시스』 전성기의 전설적 존재감을 유쾌하게 기립니다.",
+      "one_liner": "\"그래서 당신 PC에서 크라이시스 돌아가나요?\" 한 마디로 PC 게이머들을 울리고 웃겼던 그 시절 장인의 귀환을 기다립니다 💪🖥️"
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Homeguard",
+        "releases.0.note": "A 1-to-4 player strategy defense game where players build their fortress by day and defend it against waves of enemies by night launches on Steam on December 21.",
+        "releases.0.dev": "Pull of the Deep",
+        "releases.1.game": "OneShot: The Pancake Episode",
+        "releases.1.note": "From the creators of indie favorite OneShot, a special interactive cooking lesson set in the cozy 'OneShot Cafe' alternate universe launches on Steam on December 22.",
+        "releases.1.dev": "Future Cat Games",
+        "releases.2.game": "Stella Sora - Christmas Event",
+        "releases.2.note": "Yostar's fantasy action RPG kicks off its Christmas event after December 22 maintenance alongside the limited-time Traveler 'Nazuna (Holy Night)'.",
+        "releases.2.dev": "Yostar",
+        "releases.3.game": "Lost Ark Winter Update - Sacria & Tracer",
+        "releases.3.note": "Part 2 storyline 'Lord of Annihilation,' the new continent Sacria, and the draw-action bow class Tracer (female Sharpshooter) arrive on December 23.",
+        "releases.3.dev": "Smilegate RPG",
+        "releases.4.game": "Chaos Zero Nightmare Season 6",
+        "releases.4.note": "Abolishing pre-seasons, Season 6 introduces new combatants and partners alongside the new 'Sown Evolution' Chaos mode and Cooking seasonal power on December 23.",
+        "releases.4.dev": "Smilegate / Super Creative",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Xbox's New Transmedia Unit 'Xbox XP' Partners With Skydance for Halo Movie and Warcraft TV Series With Fallout Producers Kilter Films",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-19",
+        "items.1.title": "Pearl Abyss's Open-World Adventure DokeV Re-Emerges After 5 Years With New Trailer Confirming 2028 Release Window",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-20",
+        "items.2.title": "Valve Bars Third-Party Events From Replacing Cancelled February Steam Next Fest Due to Build Review Backlog",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-18",
+        "items.3.title": "China's Domestic Game Market Hits Record 371.4B Yuan (~$51B) in 2026 as Overseas Revenue Climbs 16% to $23.7B",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-19",
+        "items.4.title": "Epic Games Store Halts Palworld Sales 3 Days After Launch, Refunds Buyers and Gifts Game Free Over Fortnite Collab Mistake",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-19",
+        "items.5.title": "PS1 Classic Alundra Appears on Steam Without Sony Copyright Attribution, Raising Unauthorized AI Port Suspicions",
+        "items.5.source": "GameMeca",
+        "items.5.time": "2026-12-20",
+        "items.6.title": "Cygames Completes AWS Migration After Cyberattack, Sets Granblue Fantasy Service Resumption for December 21 at 05:00 UTC",
+        "items.6.source": "Famitsu",
+        "items.6.time": "2026-12-20"
+      },
+      "drk": {
+        "title": "Blockbuster IP Expansion Meets a $51B Chinese Market—Why Store Vetting and Operational Basics Decide Survival",
+        "intro": "As Xbox teams up with Skydance and Kilter Films for a Halo movie and Warcraft TV series, Pearl Abyss confirms a 2028 target for DokeV, and China's game market reaches record domestic and overseas highs, ambitions across global IP have rarely looked bigger. Yet Steam's build-review bottleneck, an alleged unauthorized AI port of PS1 classic Alundra, Epic's Palworld delisting, and Cygames' AWS recovery prove that operational fundamentals matter just as much as marquee IP.",
+        "points": "Major publishers are accelerating multi-year bets to turn flagship game franchises into cross-media powerhouses. Xbox XP, the dedicated transmedia division formed in October, struck a deal with Skydance to develop a Halo feature film and a Warcraft television series executive-produced by Kilter Films—the Jonathan Nolan and Lisa Joy team behind Amazon's hit Fallout adaptation. In Korea, Pearl Abyss followed up Crimson Desert's momentum by resurfacing with fresh DokeV footage after five years and locking in a 2028 release window. Meanwhile, China's 2026 industry report underscored the scale of global competition, logging a record 371.4 billion yuan domestically alongside $23.72 billion in overseas sales led by self-developed PC and mobile titles.\n\nYet as ambitions expand outward, PC storefronts are visibly straining under the weight of review bottlenecks and operational slips. Just weeks after cancelling February's Steam Next Fest, Valve moved to block third-party organizers from running replacement showcase events due to the exact same build-review backlog. Ironically, a suspicious Steam listing for PS1 classic Alundra—stripped of Sony's copyright credit and attributed to an unverifiable studio with upscaled, glitchy assets—triggered fresh alarm over unauthorized AI-assisted ports slipping past automated checks. Over on the Epic Games Store, an unfulfilled promise to deliver a Fortnite Depresso crossover outfit forced Epic to pull Palworld just three days after launch, refund every customer, and grant the game for free.\n\n**Ultimately, player trust rests not on splashy franchise announcements, but on dependable security, vetting, and live-service execution.** Following an unauthorized server intrusion on December 7 that took five live titles offline, Cygames spent two weeks migrating its infrastructure to AWS before scheduling Granblue Fantasy's return for December 21 at 05:00 UTC. Heading into 2027, studios and platform holders alike will find that airtight store curation, resilient cloud architecture, and flawless storefront operations are no longer back-office chores—they are decisive competitive advantages."
+      },
+      "meme": {
+        "what_happened": "This r/pcmasterrace post drew over 4,800 upvotes with a Gigachad edit featuring the Crytek logo and the caption: 'Barges into gaming industry, makes one of the best game series of its time, refuses to elaborate further, disappears'—saluting the studio behind Far Cry and Crysis.",
+        "one_liner": "Still waiting for the return of the legends who turned 'But can it run Crysis?' into PC gaming's eternal benchmark 💪🖥️"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Homeguard（ホームガード）",
+        "releases.0.note": "昼は拠点を築き、夜は押し寄せる敵の波状攻撃を迎え撃つ1〜4人協力型ストラテジーディフェンスが12月21日にSteamで発売されます。",
+        "releases.0.dev": "Pull of the Deep",
+        "releases.1.game": "OneShot: The Pancake Episode",
+        "releases.1.note": "インディー名作『OneShot』の開発元が、誰も傷つかない平和な「OneShotカフェ」の世界観で贈る特別インタラクティブ料理レッスン新作が12月22日にSteamで登場します。",
+        "releases.1.dev": "Future Cat Games",
+        "releases.2.game": "ステラソラ クリスマスイベント",
+        "releases.2.note": "12月22日のメンテナンス後よりクリスマスイベント「雪夜の対決 夢幻舞台の容疑者X？」が開幕し、限定巡遊者「ナズナ（聖夜）」も同時実装されます。",
+        "releases.2.dev": "Yostar",
+        "releases.3.game": "ロストアーク 冬大型アップデート「セイクリア＆トレイサー」",
+        "releases.3.note": "第2部ストーリー「真滅の主」や新大陸「セイクリア」、弓を直接引いて放つドローアクションが持ち味の新クラス「トレイサー」が12月23日に実装されます。",
+        "releases.3.dev": "Smilegate RPG",
+        "releases.4.game": "カオスゼロナイトメア シーズン6「不滅に関する仮説」",
+        "releases.4.note": "プレシーズンを廃止し、新戦闘員やパートナー8名、新カオス「播種された進化」やシーズンパワー「料理」を追加するシーズン6が12月23日に開幕します。",
+        "releases.4.dev": "Smilegate / Super Creative",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム見本市",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "Xbox新設部門「Xbox XP」、スカイダンスと『Halo』実写映画＆『Warcraft』TVドラマ（『フォールアウト』制作陣参加）の共同制作を決定",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-19",
+        "items.1.title": "Pearl Abyssのオープンワールド新作『DokeV』、5年ぶりの最新映像公開とともに2028年発売目標を正式発表",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-20",
+        "items.2.title": "Valve、2月開催予定だった「Steam Nextフェス」中止に続き、ビルド審査の滞留を理由にサードパーティ代替イベントも禁止",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-18",
+        "items.3.title": "2026年中国国内ゲーム市場が3,714億元（約74兆ウォン）で過去最高…海外売上も237億ドルと過去最高を記録",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-19",
+        "items.4.title": "Epic Games Store、『パルワールド』発売3日で販売停止…『フォートナイト』コラボ衣装の付与不備により全額返金＆無料配布へ",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-19",
+        "items.5.title": "PS1名作『アランドラ』が原権利者ソニーの表記なしでSteam登録…粗いグラフィックと不透明な開発元から「AI無断移植」疑惑が浮上",
+        "items.5.source": "GameMeca",
+        "items.5.time": "2026-12-20",
+        "items.6.title": "Cygames、不正アクセス障害を受け運用環境をAWSへ移行…『グランブルーファンタジー』12月21日14時サービス再開を予定",
+        "items.6.source": "ファミ通",
+        "items.6.time": "2026-12-20"
+      },
+      "drk": {
+        "title": "大型IPの映像展開と中国市場の過去最高記録、しかし明暗を分けるのは「ストア審査と運用の基礎体力」",
+        "intro": "Xboxがスカイダンスおよび『フォールアウト』制作陣と組み『Halo』映画と『Warcraft』TVシリーズを始動し、Pearl Abyssが『DokeV』の2028年発売目標を示した一方、中国ゲーム市場は国内外ともに過去最高売上を更新しました。しかし同じ週末、Steamのビルド審査滞留やPS1『アランドラ』無断移植疑惑、Epicストアでの『パルワールド』販売停止、CygamesのAWS移行復旧は、大型IPの野心と同じくらいプラットフォーム審査と運用基盤の信頼性が問われている現実を突きつけました。",
+        "points": "世界の主要ゲーム企業が主力IPをゲームの枠を超えた映像・長期フランチャイズへと広げる動きが一段と鮮明になっています。今年10月に新設されたXboxのトランスメディア部門「Xbox XP」は、スカイダンスとの提携を通じて『Halo』長編実写映画と『Warcraft』TVシリーズの制作を正式発表しました。特に『Warcraft』はドラマ版『フォールアウト』を成功させたキルター・フィルムズ（ジョナサン・ノーラン＆リサ・ジョイ）が製作総指揮を務め、過去の映像化での苦戦を覆す構えです。韓国でも『紅の砂漠』で存在感を示したPearl Abyssが5年ぶりに『DokeV』の新映像を公開して2028年発売方針を確認し、中国では国内実売3,714億元と自社開発作の海外売上237億2,000万ドル（前年比15.96％増）という過去最高値が発表されました。\n\n一方でIPと市場規模が拡大するほど、PCデジタルストアの「審査体制と運用力」におけるほころびも目立ち始めています。Valveは2月予定だった「Steam Nextフェス」の中止に続き、ビルド審査の遅延とバックログ再発を防ぐため、サードパーティ主催の代替ショーケース企画も認めない方針を打ち出しました。その矢先に原権利者ソニーのクレジットを欠いたPS1の名作『アランドラ』が実態不明のスタジオ名義でSteamに登録され、AIを使った無断移植ではないかとの疑念が広がったことは、大量登録時代の審査の死角を浮き彫りにしています。Epic Games Storeでも『パルワールド』配信開始からわずか3日で『フォートナイト』連携特典を付与できないミスが判明し、販売停止・全額返金・ゲーム無料進呈という異例の対応に追い込まれました。\n\n**最終的にユーザーの信頼を繋ぎ止める最後の砦は、華やかなIP発表ではなく「揺るがない運用とセキュリティの基礎力」です。** 12月7日のサーバー不正アクセスによって運営タイトル5作品が緊急メンテナンスに入ったCygamesが、運用基盤をAWSへ移行したうえで本日（21日）14時に『グランブルーファンタジー』の再開へ漕ぎ着けた経緯は重い教訓を残します。2027年に向けたメディアミックスと大作競争が激化するほど、厳格なストアキュレーション、堅牢なクラウド基盤、そしてミスを防ぐ運用品質への投資が企業の競争力を左右することになるでしょう。"
+      },
+      "meme": {
+        "what_happened": "Redditのr/pcmasterraceで4,800件以上の高評価を集めた「帰ってきてほしい開発会社」ミームです。ギガチャド（Gigachad）のモノクロ写真にCrytekのロゴを重ね、「ゲーム業界に殴り込みをかけ、当時最高峰のシリーズを生み出し、多くを語らず姿を消した」というテキストで『Far Cry』『Crysis』時代の伝説的インパクトをユーモラスに讃えています。",
+        "one_liner": "「で、君のPCでCrysisは動くのか？」の一言で世界中のPCゲーマーを湧かせたあの頃の職人の帰還を、今も待っています 💪🖥️"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "Xbox 『헤일로』 영화·『워크래프트』 드라마 확정 & 펄어비스 『도깨비』 2028년 출시, 에픽 『팰월드』 돌연 판매 중단 ⚡ (feat. 오늘의 밈)",
+    "en": "Xbox Sets Halo Movie & Warcraft TV Series, Pearl Abyss Confirms DokeV for 2028 & Epic Pulls Palworld ⚡ (feat. Meme of the Day)",
+    "ja": "Xbox『Halo』映画＆『Warcraft』ドラマ始動、Pearl Abyss『DokeV』2028年目標＆Epic『パルワールド』販売停止 ⚡ (feat. 今日のミーム)"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "Xbox가 스카이댄스와 『헤일로』 실사 영화·『워크래프트』 TV 시리즈 제작에 나서고, 펄어비스는 『도깨비(DokeV)』 2028년 출시 목표를 공식화했습니다! 스팀 빌드 검수 적체·PS1 『알룬드라』 AI 이식 의혹·에픽 『팰월드』 판매 중단, 레딧 4.8천 추천 크라이텍 밈까지 🎮⚡\nhttps://www.gtplayer.net/edition-187/\n#Xbox #도깨비 #팰월드 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 21일 오늘의 게임 소식 🎮\n\n📰 [뉴스] Xbox 『헤일로』 영화·『워크래프트』 드라마 제작 확정 · 펄어비스 『도깨비』 2028년 출시 목표 확인 · 밸브 스팀 대체 쇼케이스 불허 · 중국 게임 시장 74조 원 사상 최대 · 에픽 스토어 『팰월드』 3일 만에 판매 중단 · PS1 『알룬드라』 AI 무단 이식 의혹 · 사이게임즈 『그랑블루 판타지』 AWS 이관 후 서비스 재개\n📅 [출시·업데이트] 홈가드 · 원샷: 팬케이크 에피소드 · 스텔라 소라 크리스마스 · 로스트아크 세이크리아 & 트레이서 · 카오스 제로 나이트메어 시즌 6\n✍️ [인사이트] 대형 IP의 스크린 확장과 74조 중국 시장의 공세, 그러나 성패를 가른 것은 '스토어 검수와 운영의 기본기'\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #헤일로 #워크래프트 #도깨비 #펄어비스 #로스트아크 #카오스제로나이트메어 #스텔라소라 #팰월드 #그랑블루판타지 #스팀게임 #게임산업 #게임트렌드 #크라이텍 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "대형 IP의 스크린 확장과 74조 중국 시장의 공세, 그러나 성패를 가른 것은 '스토어 검수와 운영의 기본기' ⚡\n\nXbox의 트랜스미디어 부문 'Xbox XP'가 스카이댄스·킬터 필름스(『폴아웃』 드라마 제작진)와 손잡고 『헤일로』 실사 영화와 『워크래프트』 TV 시리즈 제작에 나섰습니다. 펄어비스 역시 5년 만에 『도깨비(DokeV)』의 새 트레일러를 공개하며 2028년 출시 목표를 공식화했고, 중국 게임 산업은 내수 3,714억 위안(약 74조 원)과 해외 매출 237억 달러로 동반 사상 최대치를 기록했습니다.\n\n하지만 IP 외연이 커질수록 플랫폼 검수와 운영의 균열도 선명합니다. 밸브는 빌드 검수 적체로 2월 스팀 넥스트 페스트와 제3자 대체 쇼케이스를 동시에 막았으나, 정작 스팀에는 원저작권자 표기가 누락된 PS1 『알룬드라』의 AI 무단 이식 의혹작이 등록됐습니다. 에픽게임즈 스토어 역시 『팰월드』 출시 사흘 만에 협업 특전 지급 실수로 판매 중단 및 전액 환불·무료 증정을 택했고, 사이게임즈는 서버 부정 접속 이후 AWS 인프라 이관을 거쳐 오늘 오후 『그랑블루 판타지』 서비스를 재개합니다.\n\n오늘의 글로벌 게임 산업 브리핑과 이번 주 출시·업데이트 일정(『로스트아크』 세이크리아 & 트레이서, 『카오스 제로 나이트메어』 시즌 6 등), Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #Xbox #도깨비 #펄어비스 #로스트아크 #스팀 #에픽게임즈 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-187/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 Xbox가 『헤일로』 실사 영화와 『워크래프트』 TV 시리즈 제작을 확정하고, 펄어비스가 『도깨비(DokeV)』의 2028년 출시 목표를 공식화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- Xbox XP, 스카이댄스·킬터 필름스와 『헤일로』 영화·『워크래프트』 드라마 공동 제작 확정\n- 펄어비스 『도깨비』, 5년 만에 새 트레일러 공개하며 2028년 출시 목표 확인\n- 밸브, 빌드 검수 적체 이유로 스팀 넥스트 페스트 대체 제3자 쇼케이스 불허\n- 2026년 중국 내수 게임 시장 74조 원·해외 매출 237억 달러로 동반 사상 최대\n- 에픽게임즈 스토어, 『팰월드』 출시 3일 만에 판매 중단 및 전액 환불·무료 증정\n- PS1 명작 『알룬드라』, 소니 표기 없는 AI 무단 이식 의혹 속 스팀 등록 논란\n- 사이게임즈 『그랑블루 판타지』, AWS 이관 마치고 12월 21일 오후 2시 서비스 재개\n- 이번 주 주목 업데이트·신작: 『로스트아크』 세이크리아 & 트레이서, 『카제나』 시즌 6, 『스텔라 소라』, 『원샷: 팬케이크 에피소드』\n\n🎮 레딧 4.8천 추천 '크라이텍 기가채드' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-187/"
+      }
+    }
+  }
+}
