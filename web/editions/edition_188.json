@@ -1,0 +1,382 @@
+{
+  "num": "188",
+  "date": "2026-12-22",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-22",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_188.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Massive wave of AI-generated games flooding digital storefronts while veteran developers pivot away from costly live-service giants toward small, handcrafted indie titles and precision engineering. Composition: On the left, an endless cascade of glowing holographic game cartridges pours out of a towering automated prism monolith, threatening to overwhelm a lone indie creator's warm wooden desk; in the center, a massive crumbling live-service citadel splits open to reveal sleek, luminous compact craft pods launching toward calm dawn skies; on the right, a precision geometric crystal lens compresses glowing data streams into compact, jewel-like cartridges beside an ancient misty island lighthouse. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "소드마스터 스토리 (Sword Master Story)",
+          "dev": "슈퍼플래닛 (SuperPlanet)",
+          "date": "12월 22일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "글로벌 모바일 흥행작을 PC 환경에 맞춰 새롭게 선보이는 핵앤슬래시 블레이드 액션 RPG 『소드마스터 스토리』가 12월 22일 스팀에 정식 출시됩니다.",
+          "country": "KR",
+          "article_url": "https://store.steampowered.com/app/4239590/Sword_Master_Story/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "위시 임파서블 (Wish Impossible)",
+          "dev": "EDEL Studio",
+          "date": "12월 22일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "작은 진저브레드 쿠키들이 잠든 집에 몰래 들어가 누구도 깨우지 않고 크리스마스 소원을 이뤄주는 1~4인 온라인 협동 물리 액션 게임이 12월 22일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5183520/Wish_Impossible/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "카스피안의 퀘스트 (Caspian's Quest)",
+          "dev": "ManaTech",
+          "date": "12월 23일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "마차를 단순 이동 수단이 아닌 저장소이자 피난처, 생존선으로 삼아 식량과 물약을 준비하며 미지의 여정을 떠나는 제작·생존 여행 RPG가 12월 23일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4466430/Caspians_Quest/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "드라마티컬 머더 리코드 니트로 아카이브 (DRAMAtical Murder re:code NITRO ARCHIVE)",
+          "dev": "니트로플러스 / 니트로 키랄",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "니트로 키랄의 대표 사이버펑크 어드벤처 명작 『DRAMAtical Murder re:code』를 스팀 환경에 맞춰 선보이는 아카이브 에디션이 12월 24일 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://store.steampowered.com/app/4172060/DRAMAtical_Murder_recode_NITRO_ARCHIVE/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "페르소나5: 더 팬텀 X × 페르소나3 리로드 1.5주년 콜라보",
+          "dev": "세가 (SEGA)",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "서비스 1.5주년을 맞아 『페르소나3 리로드』의 인기 캐릭터 '엘리자베스'가 참전하고 특별 콜라보 이벤트가 개막하는 대형 업데이트가 12월 24일 적용됩니다.",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98113",
+          "source_name": "Famitsu"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-24",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『스플릿게이트』 개발사 1047 게임즈, 라이브 서비스 멀티플레이어 개발 전면 철수…\"서버비 없는 10달러 이하 패키지 인디에 집중\"",
+          "source": "GamesIndustry.biz",
+          "time": "2026-12-21",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "넷이즈, 2025 TGA 후보작 모바일 『데스티니: 라이징(Destiny: Rising)』 내년 2월 21일 서비스 종료…신규 결제·다운로드 이미 중단",
+          "source": "PC Gamer",
+          "time": "2026-12-21",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "2026년 스팀 신작 3만 4,823개로 사상 첫 3만 개 돌파(전년비 +64.7%)…그중 43.7%(1만 5,220개)가 생성형 AI 사용 명시",
+          "source": "게임메카",
+          "time": "2026-12-21",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786090"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "5년간 개발한 레이싱 게임 『SPGP』 생성형 AI 복제 피해 호소한 1인 개발자 로즈 게임즈, 내년 1월 정식 출시 후 2월 업계 은퇴 선언",
+          "source": "PC Gamer",
+          "time": "2026-12-21",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "닌텐도, AI 기반 무손실 게임 데이터 압축 기술 미국 특허 공개…게임 용량 절감과 로딩 시간 단축 동시 겨냥",
+          "source": "4Gamer",
+          "time": "2026-12-21",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/991/G999101/20261221020/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "넥슨, 대한축구협회(KFA)와 공식 파트너십 2030년까지 연장…『FC 온라인』·『FC 모바일』 국가대표팀 IP 활용 지속",
+          "source": "게임메카",
+          "time": "2026-12-21",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786096"
+        },
+        {
+          "category": "issue",
+          "tag": "인사이동",
+          "title": "『미스트(Myst)』 생부 랜드 밀러, 2027년 1월 1일 CEO 퇴임 및 은퇴 발표…설립 40주년 앞둔 사이언 월즈는 차기작 '머드피시' 개발 지속",
+          "source": "4Gamer",
+          "time": "2026-12-21",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/999/G999905/20261221017/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "스팀 신작 3.4만 개·AI 비중 43.7% 시대, 라이브 서비스의 퇴조와 '작고 단단한 창작'의 갈림길",
+      "intro": "2026년 스팀 연간 신작이 사상 처음으로 3만 개를 넘어 3만 4,823개에 달했고, 그중 43.7%가 생성형 AI 사용을 명시했습니다. 같은 날 5년간 공들인 레이싱 게임이 AI로 복제되자 1인 개발자가 은퇴를 선언한 반면, 닌텐도는 AI를 무손실 데이터 압축 기술에 접목한 특허를 공개했습니다. 한편 『스플릿게이트』의 1047 게임즈가 라이브 서비스 포기를 선언하고 넷이즈가 『데스티니: 라이징』 종료를 알리는 등, 대형 경쟁작 모델의 후퇴와 소규모·장기 IP 전략의 재편이 동시에 가속화되고 있습니다.",
+      "points": "생성형 AI가 게임 개발 현장을 뒤흔든 속도는 숫자로 극명하게 확인됩니다. 스팀DB 집계 기준 12월 21일까지 올해 스팀에 출시된 신작은 3만 4,823개로 전년(2만 1,137개) 대비 64.7% 급증했으며, 특히 10월 4,236개, 11월 6,057개로 연말로 갈수록 공급이 폭증했습니다. 이 가운데 생성형 AI 사용을 공식 기재한 게임은 1만 5,220개(43.7%)로 지난해의 세 배를 훌쩍 넘겼습니다. 하지만 AI 확산은 극명한 양면성을 드러내고 있습니다. 5년간 독학으로 레트로 레이싱 게임 『SPGP』를 개발해 온 1인 개발자 로즈 게임즈는 생성형 AI로 제작된 복제 게임 피해를 입고 법적 대응에 시달린 끝에 내년 2월 업계 은퇴를 선언했습니다. 반면 닌텐도는 파일별 초소형(1~40KB) 신경망 모델로 바이트 배열을 예측·압축하는 '하드웨어 효율적 무손실 신경망 압축' 특허를 공개하며, AI를 창작 대체가 아닌 기기 용량 절감과 로딩 최적화라는 엔지니어링 영역에 투입하는 해법을 제시했습니다.\n\n동시에 수백만 동시접속자를 전제로 한 '라이브 서비스 올인' 전략의 균열도 더욱 깊어지고 있습니다. 『스플릿게이트』로 이름을 알린 1047 게임즈는 경쟁형 라이브 서비스 슈터 개발을 전면 중단하고, P2P 기반의 10달러 이하 소규모 패키지 인디 게임 제작으로 방향을 틀겠다고 공식화했습니다. 고정 서버 유지비와 대규모 유저 풀 의존도를 없애면 수백만 장을 팔지 않아도 팀이 지속 가능하다는 냉정한 현실 자각입니다. 넷이즈 역시 2025년 더 게임 어워드(TGA) 베스트 모바일 게임 후보에 올랐던 『데스티니: 라이징』의 신규 유료 결제와 앱 다운로드를 출시 1년 반 만에 중단하고 2027년 2월 21일 서비스 종료를 예고하며, 화제성만으로는 막대한 라이브 운영비를 감당하기 어려운 시장 구조를 재확인시켰습니다.\n\n**AI로 복제 가능한 물량 공세가 3만 4,000개를 넘긴 시장에서 살아남는 해법은 '비용 구조의 슬림화'와 '대체 불가능한 IP의 축적'입니다.** 넥슨이 대한축구협회(KFA)와의 파트너십을 2030년까지 연장하며 『FC 온라인』·『FC 모바일』의 국가대표팀 독점 IP 경쟁력을 굳히고, 1993년 『미스트』로 CD-ROM 혁명을 열었던 사이언 월즈가 창업자 랜드 밀러의 은퇴 이후에도 설립 40주년을 맞아 차기작 '머드피시'로 세계관 계승을 이어가는 사례는 시사하는 바가 큽니다. 공급 과잉과 라이브 서비스 피로감이 겹치는 2027년을 앞두고, 스튜디오들은 '얼마나 빨리 많이 찍어내느냐'가 아니라 '무엇으로 대체 불가능한 가치를 남기느냐'는 본질적 질문 앞에 서 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Sword Master Story",
+        "releases.0.note": "Bringing the global mobile hit to PC, the hack-and-slash blade action RPG Sword Master Story officially launches on Steam on December 22.",
+        "releases.0.dev": "SuperPlanet",
+        "releases.1.game": "Wish Impossible",
+        "releases.1.note": "A 1-to-4 player online co-op physics game where tiny gingerbread cookies sneak into sleeping homes to grant Christmas wishes without waking anyone launches on Steam on December 22.",
+        "releases.1.dev": "EDEL Studio",
+        "releases.2.game": "Caspian's Quest",
+        "releases.2.note": "A survival crafting journey RPG where your wagon serves as storage, shelter, and lifeline as you prepare rations and potions for the road launches on Steam on December 23.",
+        "releases.2.dev": "ManaTech",
+        "releases.3.game": "DRAMAtical Murder re:code NITRO ARCHIVE",
+        "releases.3.note": "NITRO CHiRAL's hit cyberpunk BL adventure DRAMAtical Murder re:code arrives on Steam in its NITRO ARCHIVE edition on December 24.",
+        "releases.3.dev": "NITRO PLUS / NITRO CHiRAL",
+        "releases.4.game": "Persona 5: The Phantom X x Persona 3 Reload 1.5th Anniv. Collab",
+        "releases.4.note": "Celebrating its 1.5th anniversary, P5X rolls out a major update on December 24 featuring Persona 3 Reload's Elizabeth and a dedicated crossover event.",
+        "releases.4.dev": "SEGA",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Splitgate Studio 1047 Games Abandons Live-Service Titles to Focus on Sub-$10 Buy-Once Indie Games With No Server Costs",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-21",
+        "items.1.title": "NetEase to Shut Down TGA-Nominated Mobile Shooter Destiny: Rising on February 21, 2027 After Pulling Top-Ups and Store Listings",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-21",
+        "items.2.title": "2026 Steam Releases Top 30,000 for the First Time at 34,823 (+64.7% YoY), With 43.7% Disclosing Generative AI Use",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-21",
+        "items.3.title": "Solo Racing Dev Rozz Games Announces Industry Retirement After Launching SPGP 1.0 Following Generative AI Clone Harassment",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-21",
+        "items.4.title": "Nintendo Files US Patent for Lossless AI Game Data Compression Aimed at Shrinking File Sizes and Speeding Up Load Times",
+        "items.4.source": "4Gamer",
+        "items.4.time": "2026-12-21",
+        "items.5.title": "Nexon Extends Official Korea Football Association Partnership Through 2030 for FC Online and FC Mobile National Team IP",
+        "items.5.source": "GameMeca",
+        "items.5.time": "2026-12-21",
+        "items.6.title": "Myst Co-Creator Rand Miller to Retire as Cyan Worlds CEO on January 1, 2027 as 40-Year Studio Continues New Myst Project 'Mudfish'",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-21"
+      },
+      "drk": {
+        "title": "34,823 Steam Releases and 43.7% AI Adoption: Live-Service Retreats and the Crossroads for Lean, Original Craft",
+        "intro": "Steam passed 30,000 annual releases for the first time in 2026 with 34,823 titles—43.7% of which disclosed generative AI usage. On the same day, a solo developer announced his exit from the industry after a generative AI clone targeted his five-year racing project, while Nintendo unveiled a patent applying tiny neural networks to lossless data compression. Meanwhile, Splitgate maker 1047 Games' exit from live-service shooters and NetEase's shutdown of Destiny: Rising highlight a widening split between bloated live-service bets and leaner, IP-anchored strategies.",
+        "points": "The speed at which generative AI has reshaped digital storefronts is now unmistakable in the raw numbers. According to SteamDB figures through December 21, 34,823 games launched on Steam in 2026—a 64.7% surge over 2025's 21,137, accelerating to 4,236 in October and 6,057 in November. Of those, 15,220 titles (43.7%) explicitly disclosed generative AI use, more than triple last year's count. Yet this explosion cuts both ways: solo developer Rozz Games, who spent five years building retro arcade racer SPGP from scratch, plans to leave the industry in February after shipping version 1.0, exhausted by legal battles over an AI-generated clone. By contrast, Nintendo's newly published US patent—Lossless Neural Compression using compact 1–40KB per-file tensor models—shows how AI can serve engineering fundamentals by reducing cartridge and download sizes while accelerating parallel decompression and loading.\n\nAt the same time, the economics of chasing perpetual live-service hits are visibly buckling. Splitgate studio 1047 Games confirmed it is walking away from competitive live-service multiplayer to build peer-to-peer, buy-once indie games likely priced under $10—noting that eliminating ongoing server costs frees a small team from needing millions of sales to survive. Similarly, NetEase announced that Destiny: Rising, launched in August 2025 and nominated for Best Mobile Game at The Game Awards just last year, will shut down permanently on February 21, 2027 (with top-ups and store listings already halted), proving that early acclaim rarely offsets heavy live-ops burn.\n\n**In a market flooded by 34,000+ annual releases where generic templates can be cloned overnight, survival hinges on disciplined cost structures and irreplaceable IP.** From Nexon locking down Korea Football Association national team rights for FC Online and FC Mobile through 2030, to Myst co-creator Rand Miller handing Cyan Worlds' reins to new CEO Hannah Gamiel ahead of its 40th anniversary while continuing work on new Myst project 'Mudfish,' studios heading into 2027 face a clear mandate: stop competing on disposable volume and double down on lean craft and enduring worlds."
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "ソードマスターストーリー（Sword Master Story）",
+        "releases.0.note": "グローバルで人気を博したモバイル向けハック＆スラッシュ・ブレードアクションRPGのPC版が、12月22日にSteamで正式リリースされます。",
+        "releases.0.dev": "SuperPlanet",
+        "releases.1.game": "Wish Impossible",
+        "releases.1.note": "小さなジンジャーブレッドクッキーたちが眠る家に忍び込み、住人を起こさずにクリスマスの願いを叶える1〜4人オンライン協力物理アクションが12月22日にSteamで発売されます。",
+        "releases.1.dev": "EDEL Studio",
+        "releases.2.game": "Caspian's Quest",
+        "releases.2.note": "馬車を単なる移動手段ではなく倉庫・シェルター・生命線として旅をする、クラフト＆サバイバル旅RPGが12月23日にSteamで発売されます。",
+        "releases.2.dev": "ManaTech",
+        "releases.3.game": "DRAMAtical Murder re:code NITRO ARCHIVE",
+        "releases.3.note": "ニトロキラルの名作サイバーパンクBLアドベンチャー『DRAMAtical Murder re:code』をSteam向けに収録したアーカイブ版が12月24日に発売されます。",
+        "releases.3.dev": "ニトロプラス / ニトロキラル",
+        "releases.4.game": "ペルソナ5: The Phantom X × ペルソナ3 リロード 1.5周年コラボ",
+        "releases.4.note": "配信1.5周年を記念し、『ペルソナ3 リロード』から「エリザベス」が参戦してコラボイベントが開幕する大型アップデートが12月24日に実施されます。",
+        "releases.4.dev": "セガ",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム見本市",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "『Splitgate』開発元の1047 Games、ライブサービスから撤退…「サーバー維持費のない10ドル以下の買い切り型インディーに注力」",
+        "items.0.source": "GamesIndustry.biz",
+        "items.0.time": "2026-12-21",
+        "items.1.title": "NetEase、2025年TGAノミネートのモバイル作『Destiny: Rising』を2027年2月21日でサービス終了へ…課金・新規DLはすでに停止",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-21",
+        "items.2.title": "2026年のSteam新作が初の3万本突破（34,823本、前年比64.7%増）…うち43.7%の15,220本が生成AI使用を明記",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-21",
+        "items.3.title": "5年かけたレースゲーム『SPGP』が生成AIで模倣された個人開発者Rozz Games、来年1月の正式版発売後に業界引退を表明",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-21",
+        "items.4.title": "任天堂、AIを活用したゲームデータの可逆圧縮技術を米国で特許出願…ソフト容量の削減とロード時間短縮の両立を狙う",
+        "items.4.source": "4Gamer",
+        "items.4.time": "2026-12-21",
+        "items.5.title": "ネクソン、大韓サッカー協会（KFA）との公式パートナーシップを2030年まで延長…『FCオンライン』等で代表チームIPを継続活用",
+        "items.5.source": "GameMeca",
+        "items.5.time": "2026-12-21",
+        "items.6.title": "『Myst』生みの親ランド・ミラー氏が2027年1月1日付でCEO退任・引退へ…設立40周年を迎えるCyan Worldsは新作『Mudfish』開発を継続",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-21"
+      },
+      "drk": {
+        "title": "Steam新作3.4万本・AI比率43.7%の時代、ライブサービス撤退と「小さく強固な創作」への分岐点",
+        "intro": "2026年のSteam年間新作本数が初めて3万本を突破し34,823本に達するなか、その43.7%が生成AIの使用を明記しました。同日には5年間かけて開発したレースゲームを生成AIに模倣された個人開発者が業界引退を表明した一方、任天堂は超小型AIモデルによる可逆データ圧縮特許を公開しました。さらに『Splitgate』の1047 Gamesがライブサービス開発から撤退し、NetEaseが『Destiny: Rising』の終了を発表するなど、巨額運営モデルの後退と独自IP・身軽な制作体制への再編が同時に進んでいます。",
+        "points": "生成AIがゲーム市場の供給構造を変えたスピードは、数字に如実に表れています。SteamDBによると、12月21日時点で2026年のSteam新作は34,823本となり前年（21,137本）から64.7%急増し、10月は4,236本、11月は6,057本と年末に向けて一気に膨らみました。このうち生成AIの使用を開示した作品は15,220本（43.7%）と前年の3倍以上に達しています。しかしAIの普及は明確な明暗を生んでいます。独学で5年間レトロ風レースゲーム『SPGP』を開発してきた個人クリエイターRozz Games氏は、生成AI製クローンへの法的対応に疲弊し、来年1月の正式版リリース後の2月に業界を去る決断を下しました。対照的に任天堂は、ファイルごとに1〜40KBの専用ニューラルネットワークでバイト列を予測・圧縮する米国特許を公開し、AIを創作の代替ではなくデータ容量削減とロード高速化という基盤技術に活かす道を示しています。\n\n同時に、数百万人の同時接続を前提とした「ライブサービス総力戦」の限界も一段と鮮明です。『Splitgate』で知られる1047 Gamesは、対戦型ライブサービスシューターの開発から全面的に手を引き、サーバー維持費のかからないP2P方式の10ドル以下買い切り型インディーゲームへ舵を切ると明言しました。莫大なインフラ費と大規模ユーザー依存を手放せば、数百万本を売らずとも小規模チームで持続できるという冷徹な判断です。NetEaseもまた、昨年8月に配信され2025年TGAモバイル部門にノミネートされた『Destiny: Rising』の新規登録・課金を停止し、2027年2月21日でのサービス終了を発表するなど、初期の話題性だけでは重いライブ運用コストを支え切れない現実を突きつけました。\n\n**AIによる量産と模倣で年間3.4万本がひしめく市場において、生き残りの鍵を握るのは「固定費のスリム化」と「代替不可能なIPの蓄積」です。** ネクソンが大韓サッカー協会との契約を2030年まで延長して『FCオンライン』などの独占的IP競争力を固め、1993年の『Myst』でCD-ROM普及を牽引したCyan Worldsがランド・ミラー氏の引退後も設立40周年に向けて新作『Mudfish』で世界観を継承する姿勢は象徴的です。2027年を前に開発スタジオに問われているのは、物量競争ではなく、身軽な体制で唯一無二の価値を届け続けられるかという本質的な選択です。"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "올해 스팀 신작 3.4만 개 중 43.7%가 AI·1인 개발자 은퇴 충격, 1047 게임즈 라이브 서비스 포기 & 닌텐도 AI 압축 특허 ⚡",
+    "en": "43.7% of 34.8K Steam Releases Use AI as Solo Dev Quits, 1047 Games Drops Live-Service & Nintendo AI Compression Patent ⚡",
+    "ja": "Steam新作3.4万本の43.7%がAI採用・個人開発者引退、1047 Gamesライブサービス撤退＆任天堂AI圧縮特許 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "2026년 스팀 신작 34,823개 중 43.7%가 생성형 AI를 사용했고, 5년 만든 게임의 AI 복제 피해로 1인 개발자가 은퇴를 선언했습니다. 『스플릿게이트』 1047 게임즈의 라이브 서비스 철수, 넷이즈 『데스티니: 라이징』 종료, 닌텐도 AI 압축 특허까지 오늘의 핵심 브리핑 🎮⚡\nhttps://www.gtplayer.net/edition-188/\n#게임산업 #스팀 #AI게임 #인디게임 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 22일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 1047 게임즈 라이브 서비스 철수 및 10달러 이하 인디 집중 · 넷이즈 『데스티니: 라이징』 내년 2월 종료 · 2026 스팀 신작 34,823개(43.7% AI 사용) · 1인 개발자 AI 복제 피해 은퇴 선언 · 닌텐도 AI 무손실 압축 특허 · 넥슨-KFA 2030년 연장 · 『미스트』 랜드 밀러 은퇴\n📅 [출시·업데이트] 소드마스터 스토리(PC) · 위시 임파서블 · 카스피안의 퀘스트 · 드라마티컬 머더 리코드 · 페르소나5X × P3R 1.5주년 콜라보\n✍️ [인사이트] 스팀 신작 3.4만 개·AI 비중 43.7% 시대, 라이브 서비스의 퇴조와 '작고 단단한 창작'의 갈림길\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #스팀게임 #인디게임 #AI게임 #닌텐도 #넥슨 #데스티니라이징 #스플릿게이트 #페르소나5X #소드마스터스토리 #미스트 #라이브서비스 #게임개발 #게임산업 #게임트렌드 #오늘의게임 #GTPlayer"
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "text": "스팀 신작 3만 4,823개·AI 비중 43.7% 시대, 라이브 서비스의 퇴조와 '작고 단단한 창작'의 갈림길 ⚡\n\n2026년 스팀 연간 신작이 사상 처음으로 3만 개를 돌파(34,823개, 전년비 +64.7%)했고, 이 중 43.7%에 달하는 15,220개 타이틀이 생성형 AI 사용을 명시했습니다. 같은 날 5년간 독학으로 레이싱 게임 『SPGP』를 개발한 1인 개발자 로즈 게임즈가 생성형 AI 복제 피해를 호소하며 내년 2월 업계 은퇴를 선언한 반면, 닌텐도는 1~40KB 초소형 신경망 모델로 용량 절감과 로딩 단축을 노리는 무손실 데이터 압축 특허를 공개하며 대비를 이뤘습니다.\n\n한편 대형 라이브 서비스 모델의 후퇴도 한층 뚜렷해지고 있습니다. 『스플릿게이트』의 1047 게임즈는 경쟁형 멀티플레이어를 전면 포기하고 서버 유지비 부담이 없는 10달러 이하 패키지 인디 개발로 선회했고, 넷이즈는 작년 더 게임 어워드(TGA) 후보였던 모바일 『데스티니: 라이징』을 출시 1년 반 만에 종료하기로 결정했습니다.\n\nAI 물량 공세와 라이브 서비스 피로감이 교차하는 가운데, 넥슨의 대한축구협회(KFA) 2030년 파트너십 연장이나 설립 40주년을 맞는 사이언 월즈의 『미스트』 IP 계승처럼 '비용 구조 슬림화'와 '대체 불가능한 IP'가 2027년 생존의 열쇠로 떠오르고 있습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #스팀 #AI게임 #인디게임 #라이브서비스 #닌텐도 #넥슨 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-188/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "text": "🔥 2026년 스팀 신작이 사상 첫 3만 개를 돌파(34,823개)한 가운데 43.7%가 생성형 AI를 사용한 것으로 나타났고, AI 복제 피해를 입은 1인 개발자의 은퇴 선언과 『스플릿게이트』 개발사의 라이브 서비스 철수 소식이 동시에 전해졌습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 『스플릿게이트』 1047 게임즈, 라이브 서비스 전면 철수 후 '서버비 없는 10달러 이하 패키지 인디' 집중\n- 넷이즈, 2025 TGA 후보작 모바일 『데스티니: 라이징』 2027년 2월 21일 서비스 종료 발표\n- 2026년 스팀 신작 3만 4,823개로 전년비 +64.7% 급증…43.7%(1만 5,220개)가 생성형 AI 사용 명시\n- 5년간 개발한 레이싱 게임 『SPGP』 생성형 AI 복제 피해 호소한 1인 개발자, 내년 2월 업계 은퇴 선언\n- 닌텐도, 초소형 AI 모델 기반 무손실 게임 데이터 압축 기술 미국 특허 공개\n- 넥슨, 대한축구협회(KFA)와 공식 파트너십 2030년까지 연장\n- 『미스트(Myst)』 생부 랜드 밀러, 2027년 1월 CEO 은퇴 및 사이언 월즈 차기작 개발 지속\n- 이번 주 주목 신작·업데이트: 『소드마스터 스토리(PC)』, 『위시 임파서블』, 『카스피안의 퀘스트』, 『페르소나5X × P3R』 콜라보\n\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-188/"
+      }
+    }
+  }
+}
