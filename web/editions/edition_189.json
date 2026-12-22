@@ -1,0 +1,395 @@
+{
+  "num": "189",
+  "date": "2026-12-23",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-23",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_189.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Digital platform accountability, community creators defending human craftsmanship against generative AI overreach, and resilient global IP bridges across Korea, Japan, and the West. Composition: On the left, towering holographic safety shields and glowing regulatory scales cast dramatic light over a sprawling neon virtual playground; in the center, dedicated community artisans and indie creators guard a luminous handcrafted clockwork castle with delicate tools while synthetic wireframe clones dissolve at the perimeter; on the right, gleaming crystalline bridges carry vibrant game worlds across Pacific waters illuminated by rising dawn light. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "환상수호전 STAR LEAP (Suikoden STAR LEAP)",
+          "dev": "코나미 디지털 엔터테인먼트",
+          "date": "12월 23일(수)",
+          "platforms": [
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "메인 스토리 제4장 전반부(1·2화)와 이벤트 RPG '지나간 날의 맹세' 제4화가 추가되며, 환투 전용 편성 10슬롯과 육성 일괄 해제 등 편의성이 12월 23일 업데이트로 대폭 개선됩니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98275",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "release",
+          "game": "사일런트 오소리티: 블러드 앤 버번 (Silent Authority: Blood & Bourbon)",
+          "dev": "Complex Universe",
+          "date": "12월 23일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1920년대 뉴욕 암흑가를 배경으로 밀주 사업과 위장 업체를 운영하며 탑다운 전술 전투와 교섭으로 도시를 장악하는 전략 액션 RPG가 12월 23일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3907570/Silent_Authority_Blood_Bourbon/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "라이덴 파이터즈 리믹스 컬렉션 (RAIDEN FIGHTERS REMIX COLLECTION)",
+          "dev": "MOSS / H2 인터랙티브",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "아케이드 슈팅 명작 『라이덴 파이터즈』 3종과 일본·해외판, 리믹스 사운드트랙 30곡, CRT 필터·세로 화면 모드를 담은 컴필레이션이 12월 24일 스팀에 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://store.steampowered.com/app/4942400/RAIDEN_FIGHTERS_REMIX_COLLECTION/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "서밋츠 롱 (Summit's Wrong)",
+          "dev": "Kronhold",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "구조대에 마지막으로 남은 밴을 몰고 험난한 산악 도로 끝까지 달려 고립된 조난자들을 구출해 안전하게 귀환하는 1~6인 협동 구조 게임이 12월 24일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5672650/Summits_Wrong/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "루미: 안개 속 고양이 (Lumi: A Cat in the Mist)",
+          "dev": "Commando Panda",
+          "date": "12월 25일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "안개와 유령에 휩싸인 마을에서 지붕과 덤불을 오가며 마법 부적의 인도로 퍼즐을 풀어 길 잃은 영혼들에게 안식을 선물하는 고양이 잠입 어드벤처가 12월 25일 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5288740/Lumi_A_Cat_in_the_Mist/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-23",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "미 FTC·펜실베이니아·유타주, '로블록스' 제소…\"아동 안전 공언은 빈 약속, 수익·상호작용만 우선시\"",
+          "source": "PC Gamer",
+          "time": "2026-12-22",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『크루세이더 킹즈 3』 대형 모드 팀들, 패러독스 AI 도입에 반발…『엘더 킹즈 2』는 향후 버전 호환 중단 선언",
+          "source": "IGN",
+          "time": "2026-12-22",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "AI 복제 우려로 데모 취소했던 『드렁큰 가디스 리플럭스』, 출시 2주 만에 300만 장 판매 돌파",
+          "source": "PC Gamer",
+          "time": "2026-12-22",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "LCK, 디플러스 기아 운영사 의무 불이행 확인…시드권 직접 매각으로 10개 팀 유지·미지급금 우선 해소 추진",
+          "source": "인벤",
+          "time": "2026-12-22",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324868"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "2026년 스팀 신작 30.3% 한국어 지원…5년 만에 2배 증가, 전체 스팀 신작 매출의 89% 견인",
+          "source": "게임메카",
+          "time": "2026-12-22",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786163"
+        },
+        {
+          "category": "issue",
+          "tag": "인사이동",
+          "title": "넥슨코리아, 강대현 공동대표 연임·이승면 CFO 신임 공동대표 내정…글로벌·개발·재무 투톱 체제 구축",
+          "source": "인벤",
+          "time": "2026-12-22",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324865"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『몬스터 헌터 아웃랜더스』 출시 첫 달 460만 다운로드·4,500만 달러 매출 돌파…일본이 최대 시장",
+          "source": "電撃オンライン",
+          "time": "2026-12-22",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98256"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "로블록스 FTC 피소와 '노-AI' 모드 저항, 데모 없는 흥행까지: 2026년 말 게임 생태계를 시험하는 신뢰의 기준",
+      "intro": "미국 연방거래위원회(FTC)가 아동 안전 보호를 소홀히 했다며 로블록스를 전격 제소한 날, 『크루세이더 킹즈 3』의 대표 모드 개발진들은 패러독스의 생성형 AI 도입에 반발해 호환 중단까지 선언했습니다. 한편 AI 복제 우려로 공개 데모를 포기했던 인디 게임 『드렁큰 가디스 리플럭스』가 2주 만에 300만 장을 돌파하고, 국내에서는 LCK가 디플러스 기아 사태에 대해 시드권 직접 매각과 미지급금 우선 해소를 공식화하는 등 플랫폼·창작자·리그 전반에서 '신뢰와 지속 가능성'이 핵심 화두로 떠올랐습니다.",
+      "points": "플랫폼 규모가 커질수록 규제와 거버넌스의 책임도 무거워집니다. 미 FTC와 펜실베이니아·유타주는 로블록스 및 데이비드 바스주키 CEO가 '다층적 안전 장치'라는 빈 약속만 내세운 채 실질적으로는 이용자 상호작용과 수익을 아동 안전보다 우선시해 아동 온라인 개인정보 보호법(COPPA) 등을 위반했다고 제소했습니다. 2025년 월간 이용 시간 100억 시간을 넘기며 중국 제외 글로벌 게임 성장의 67%를 견인할 만큼 거대해진 플랫폼에 대해 바스주키 CEO는 연령 확인 규제가 오히려 이용자를 타 앱으로 내몰 것이라 항변했지만, 핵심 이용자층 보호에 실패할 경우 법적·사회적 리스크가 곧장 경영 위기로 직결된다는 경고등이 켜졌습니다. 국내 e스포츠에서도 LCK가 운영사 에이디이스포츠의 세 차례 시정 기한 미준수를 확인하고도 일방적 퇴출 대신 합의를 통한 시드권 직접 매각으로 10개 팀 체제 유지와 선수·코칭스태프 미지급금 우선 해소를 추진하기로 한 결정 역시 생태계 신뢰를 지키기 위한 고육책입니다.\n\n동시에 생성형 AI의 무분별한 확산은 게임 커뮤니티와 유통 관행까지 근본적으로 바꾸어 놓고 있습니다. 최근 『크루세이더 킹즈 3』 확장팩 'Silk and Silver'에 생성형 AI가 대거 쓰이고도 사전 고지가 누락된 사실이 알려지자, 10만 명 이상이 모인 『A Game of Thrones』와 『Thedas at War』 모드 팀이 '인간 창작물 원칙'을 재천명했고 『Elder Kings 2』 팀은 향후 공식 업데이트와의 호환 지원을 전면 중단하겠다고 선을 그었습니다. 인디 개발 현장에서는 AI 복제 공포가 '무료 데모' 공식마저 흔들고 있습니다. 출시 전 공개 데모를 내놓았다가 스트리머나 AI 사용자에게 수십 분 만에 콘셉트를 복제당하는 사례가 잇따르자, 『드렁큰 가디스 리플럭스』 개발진은 10월 예정이던 데모를 취소하고 비공개 플레이테스트로 선회해 출시 2주 만에 300만 장 판매·최고 동접 12만 8,000명이라는 역설적 성과를 거뒀습니다.\n\n**혼탁해진 공급 과잉과 AI 복제 파고 속에서 결국 성과를 가르는 축은 검증된 IP의 확장성과 정교한 현지화·리더십입니다.** 게임센서 연간 보고서에 따르면 올해 스팀 신작의 30.3%(8,731개)가 한국어를 지원해 5년 전(14.8%) 대비 두 배 이상 늘었으며, 한국어 지원작이 스팀 신작 전체 매출 약 36억 달러 중 89%인 32억 달러를 거둬들였습니다. 넥슨코리아가 일본법인 대표로 내정된 강대현 공동대표의 연임과 이승면 CFO의 신임 공동대표 내정을 통해 글로벌·개발·재무의 신속한 실행 체제를 구축하고, 레벨 인피니트의 『몬스터 헌터 아웃랜더스』가 출시 첫 달 460만 다운로드·4,500만 달러 매출(일본 비중 20%·오가닉 유입 60% 이상)을 기록한 흐름이 이를 방증합니다. 2027년을 앞둔 게임 산업은 이제 단순한 기술 도입이나 외형 확장을 넘어, 이용자와 창작자가 믿고 머물 수 있는 생태계 설계 역량을 시험받고 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": true,
+      "title": "Rayman Legends Retold (Original Game Soundtrack) | Christophe Héral, Grant Kirkhope, Billy Martin",
+      "channel": "Ubisoft Music",
+      "videoId": "PrDH3a_K2Ec",
+      "url": "https://www.youtube.com/watch?v=PrDH3a_K2Ec",
+      "thumbnail": "https://i.ytimg.com/vi/PrDH3a_K2Ec/hqdefault.jpg",
+      "comment": "12월 3일 새로운 뮤지컬 스테이지와 함께 돌아온 『레이맨 레전드 리톨드』의 유비소프트 공식 사운드트랙 풀 앨범이에요! 크리스토프 에랄 등의 경쾌하고 흥겨운 선율로 오늘 하루를 기분 좋게 마무리해 보세요. 🎶✨",
+      "search_query": "Rayman Legends Retold Official Soundtrack OST",
+      "ai_game_name": "레이맨 레전드 리톨드 (Rayman Legends Retold)",
+      "ai_reason": "12월 3일 출시된 플랫포머 재해석작의 유비소프트 공식 채널(Ubisoft Music) 사운드트랙 풀 앨범"
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Suikoden STAR LEAP",
+        "releases.0.note": "The first half of Main Story Chapter 4 and Event RPG 'Oath of Days Past' Episode 4 arrive on December 23 alongside 10 dedicated Fantasma party slots and batch upgrade improvements.",
+        "releases.0.dev": "Konami Digital Entertainment",
+        "releases.1.game": "Silent Authority: Blood & Bourbon",
+        "releases.1.note": "Set in 1920s New York's criminal underworld, this strategy action RPG blending front businesses, bootlegging, and top-down tactical combat launches on Steam on December 23.",
+        "releases.1.dev": "Complex Universe",
+        "releases.2.game": "RAIDEN FIGHTERS REMIX COLLECTION",
+        "releases.2.note": "Bringing together three arcade shoot-'em-up classics with Japanese/international editions, 30 remixed tracks, CRT filters, and TATE mode, this collection launches on Steam on December 24.",
+        "releases.2.dev": "MOSS / H2 Interactive",
+        "releases.3.game": "Summit's Wrong",
+        "releases.3.note": "A 1-to-6 player co-op rescue game where you drive the rescue team's last remaining van up treacherous mountain roads to bring stranded climbers safely home launches on Steam on December 24.",
+        "releases.3.dev": "Kronhold",
+        "releases.4.game": "Lumi: A Cat in the Mist",
+        "releases.4.note": "A stealth puzzle-adventure where you prowl misty rooftops and bushes as a cat guided by a magic charm to help lost spirits find rest launches on December 25.",
+        "releases.4.dev": "Commando Panda",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "FTC, Pennsylvania, and Utah Sue Roblox Over 'Empty Promises' on Child Safety, Alleging Revenue Prioritized Over Protection",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-22",
+        "items.1.title": "Major Crusader Kings 3 Overhaul Modders Protest Paradox's AI Push as Elder Kings 2 Halts Future Compatibility",
+        "items.1.source": "IGN",
+        "items.1.time": "2026-12-22",
+        "items.2.title": "Drunken Goddess Reflux Surpasses 3 Million Copies Sold in 2 Weeks After Cancelling Public Demo Over AI Cloning Fears",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-22",
+        "items.3.title": "LCK Confirms Dplus Kia Operator Breach, Pursues Direct Slot Sale to Keep 10-Team League and Prioritize Unpaid Wages",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-22",
+        "items.4.title": "30.3% of 2026 Steam Releases Support Korean—Doubling in 5 Years and Accounting for 89% of New Steam Game Revenue",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-22",
+        "items.5.title": "Nexon Korea Reappoints Co-CEO Kang Dae-hyun and Nominates CFO Lee Seung-myun as New Co-CEO",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-22",
+        "items.6.title": "Monster Hunter Outlanders Surpasses 4.6 Million Downloads and $45 Million Revenue in First Month, Led by Japan",
+        "items.6.source": "Dengeki Online",
+        "items.6.time": "2026-12-22"
+      },
+      "drk": {
+        "title": "FTC Sues Roblox, 'No-AI' Modder Revolt, and Demo-Free Hits: Trust Becomes Gaming's Defining Test",
+        "intro": "On the same day the US FTC sued Roblox over alleged failures in child protection, flagship Crusader Kings 3 overhaul mod teams drew a hard line against Paradox's generative AI push—with Elder Kings 2 ending future compatibility. Meanwhile, indie hit Drunken Goddess Reflux sold over 3 million copies in two weeks after cancelling its public demo to dodge AI clones, and the LCK moved to broker a direct slot sale for Dplus Kia to protect unpaid players and coaches.",
+        "points": "As gaming platforms scale to unprecedented size, regulatory and governance expectations are tightening in lockstep. The FTC—joined by Pennsylvania and Utah—sued Roblox and CEO David Baszucki, alleging that advertised safety layers were 'empty promises' masking design choices that prioritized engagement and revenue over child protection and COPPA compliance. While Baszucki countered that stricter federal rules could push young users onto less regulated apps, the suit underscores that massive scale (over 10 billion monthly hours in 2025) no longer shields platforms from legal accountability. In Korea, the LCK offered a contrasting lesson in ecosystem stewardship: after Dplus Kia operator AD Esports missed three deadlines to resolve unpaid wages, the league declined unilateral termination—which could leave players stranded—and instead moved toward a negotiated direct slot sale prioritizing back pay and roster continuity.\n\nAt the same time, unchecked generative AI adoption is reshaping both community loyalty and traditional launch playbooks. Following revelations that Crusader Kings 3's Silk and Silver expansion relied heavily on undisclosed generative AI, teams behind mega-mods A Game of Thrones (100,000+ Discord members) and Thedas at War reaffirmed strict human-only policies, while Elder Kings 2 refused future update compatibility altogether. Among indies, fear of rapid AI cloning—highlighted by recent incidents of public demos and gameplay clips being copied within minutes—is forcing studios to rethink pre-launch visibility. Drunken Goddess Reflux pulled its October public demo in favor of gated playtests and still surged past 128,000 peak concurrent players and 3 million copies sold in two weeks.\n\n**Amid legal scrutiny and AI-driven clutter, sustainable growth still rests on trusted IP execution, sharp localization, and cohesive leadership.** GameSensor's 2026 data shows Korean language support reached 30.3% of new Steam releases (8,731 titles, more than double 2021's 14.8%) and appeared in titles generating 89% ($3.2 billion) of new-release revenue. Similarly, Nexon Korea pairing reappointed Co-CEO Kang Dae-hyun (also tapped to lead Nexon Japan) with CFO Lee Seung-myun signals tighter alignment between development and capital allocation, while Monster Hunter Outlanders' 4.6 million downloads and $45 million first-month revenue—driven 20% by Japan with over 60% organic discovery—proves the enduring pull of respected franchises. Heading into 2027, competitive edge belongs to organizations that earn trust from both players and creators."
+      },
+      "soundtrack": {
+        "title": "Rayman Legends Retold (Original Game Soundtrack) | Christophe Héral, Grant Kirkhope, Billy Martin",
+        "comment": "Here is the official Ubisoft Music full soundtrack album for Rayman Legends Retold, which returned on December 3 with brand-new musical stages! Let Christophe Héral and co.'s upbeat melodies help you wrap up your Wednesday on a bright note. 🎶✨"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "幻想水滸伝 STAR LEAP",
+        "releases.0.note": "メインストーリー第4章前半（第1・2話）やイベントRPG第4話が追加されるほか、幻闘専用の編成10枠追加や一括育成改善などの大型アップデートが12月23日に実施されます。",
+        "releases.0.dev": "コナミデジタルエンタテインメント",
+        "releases.1.game": "Silent Authority: Blood & Bourbon",
+        "releases.1.note": "1920年代のニューヨーク暗黒街を舞台に、密造酒ビジネスや表の事業を営みながら見下ろし型タクティカルバトルで勢力を広げる戦略アクションRPGが12月23日にSteamで発売されます。",
+        "releases.1.dev": "Complex Universe",
+        "releases.2.game": "RAIDEN FIGHTERS REMIX COLLECTION",
+        "releases.2.note": "名作アーケードSTG『ライデンファイターズ』3作品の日本版・海外版と全30曲のリミックスBGM、CRTフィルターや縦画面モードを収録した合本が12月24日にSteamで発売されます。",
+        "releases.2.dev": "MOSS / H2 Interactive",
+        "releases.3.game": "Summit's Wrong",
+        "releases.3.note": "救助隊に残された最後のバンを運転し、険しい山道の果てに取り残された人々を救出して連れ帰る1〜6人協力救助ゲームが12月24日にSteamで発売されます。",
+        "releases.3.dev": "Kronhold",
+        "releases.4.game": "Lumi: A Cat in the Mist",
+        "releases.4.note": "霧と幽霊に包まれた村で猫となり、屋根や茂みを駆け巡りながら不思議な護符の導きでパズルを解き、迷える魂を癒やすステルスアドベンチャーが12月25日に発売されます。",
+        "releases.4.dev": "Commando Panda",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム見本市",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "米FTCおよび2州がRobloxを提訴…「児童保護の約束は空手形、安全よりエンゲージメントと収益を優先」",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-22",
+        "items.1.title": "『Crusader Kings 3』主要大型MOD制作陣がParadoxのAI推進に反発…『Elder Kings 2』は今後の互換対応中止を宣言",
+        "items.1.source": "IGN",
+        "items.1.time": "2026-12-22",
+        "items.2.title": "AI模倣を恐れて体験版を中止した『酔いどれ女神のリフラックス』、発売2週間で累計300万本突破",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-22",
+        "items.3.title": "LCK、Dplus Kia運営会社の契約不履行を確認…シード権の直接売却で10チーム体制維持・未払い給与の優先解消へ",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-22",
+        "items.4.title": "2026年Steam新作の30.3%が韓国語対応…5年で2倍以上に拡大し、新作売上の89%を占める",
+        "items.4.source": "GameMeca",
+        "items.4.time": "2026-12-22",
+        "items.5.title": "ネクソンコリア、カン・デヒョン共同代表を再任…イ・スンミョンCFOを新共同代表に内定",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-22",
+        "items.6.title": "『モンハンアウトランダーズ』初月460万DL・収益4,500万ドル超を達成…日本がトップ市場に",
+        "items.6.source": "電撃オンライン",
+        "items.6.time": "2026-12-22"
+      },
+      "drk": {
+        "title": "RobloxのFTC提訴と「ノーAI」MOD抗議、体験版なしのヒットまで：2026年末のゲーム生態系を問う信頼の基準",
+        "intro": "米連邦取引委員会（FTC）が児童保護の不備を理由にRobloxを提訴した日、『Crusader Kings 3』の有力MOD制作陣はParadoxの生成AI導入に抗議し、今後のアップデート互換対応を打ち切るチームまで現れました。一方、AIクローンへの懸念から体験版公開を取りやめたインディー作『酔いどれ女神のリフラックス』が発売2週間で300万本を突破し、韓国LCKではDplus Kiaの未払い問題に対してシード権の直接売却による選手保護方針が打ち出されるなど、業界全体で「信頼と持続可能性」が問われています。",
+        "points": "プラットフォームの規模が拡大するほど、法規制とガバナンスの責任も重くなります。米FTCとペンシルベニア州・ユタ州はRobloxおよびデビッド・バズーキCEOを相手取り、宣伝してきた多層的な安全対策は「空約束」に過ぎず、実際には児童の安全やCOPPA（児童オンラインプライバシー保護法）遵守よりもユーザー滞在時間と収益を優先したとして提訴しました。2025年に月間プレイ時間100億時間を超える巨大市場となった一方、バズーキCEOは厳しい規制が子どもをより危険な別アプリへ追いやると反論していますが、若年層保護の失敗がそのまま経営リスクに直結する時代が到来しています。韓国eスポーツ界でも、LCKがDplus Kia運営会社の度重なる是正期限未達を受けながら、一方的な契約解除ではなく合意に基づくシード権の直接売却によって10チーム体制の維持と選手・コーチ陣への未払い給与の優先返済を目指すなど、生態系の信頼を守る現実的判断が示されました。\n\n同時に、生成AIの急速な浸透はコミュニティとの信頼関係や従来のプロモーション手法まで揺さぶっています。『Crusader Kings 3』拡張パック『Silk and Silver』における未開示のAI使用発覚を受け、Discord会員10万人超の『A Game of Thrones』や『Thedas at War』制作陣が人間による創作堅持を表明し、『Elder Kings 2』は今後すべての公式パッチへの追随停止を宣言しました。さらにインディー現場では、公開体験版や紹介映像が数十分でAIに模倣される事例が相次ぐなか、『酔いどれ女神のリフラックス』が10月の公開体験版を中止してクローズドテストへ切り替えた末に、発売2週間で同時接続12万8,000人・累計300万本突破という逆説的な大成功を収めています。\n\n**法規制やAIの粗製濫造が渦巻くなかで持続的な成果を生むのは、確かなIP運用力と緻密なローカライズ、そして統率の取れた経営体制です。** GameSensorの最新調査では2026年のSteam新作の30.3%（8,731本）が韓国語に対応し、5年前の14.8%から倍増したうえ新作売上総額約36億ドルの89%（32億ドル）を占めました。ネクソン日本法人代表にも内定したカン・デヒョン氏のネクソンコリア共同代表再任とイ・スンミョンCFOの共同代表抜擢、そして『モンハンアウトランダーズ』の初月460万DL・収益4,500万ドル（日本シェア約20%・オーガニック流入60%超）という好発進は、信頼されるIPと堅実な運営力の価値を改めて証明しています。"
+      },
+      "soundtrack": {
+        "title": "Rayman Legends Retold (Original Game Soundtrack) | Christophe Héral, Grant Kirkhope, Billy Martin",
+        "comment": "12月3日に新たなミュージカルステージを携えて帰ってきた『Rayman Legends Retold』のUbisoft公式サウンドトラック・フルアルバムです！クリストフ・エラル氏らによる軽快で心躍るメロディとともに、水曜日の夜を晴れやかに締めくくりましょう。🎶✨"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "미 FTC 로블록스 제소·CK3 모드팀 노-AI 반발·데모 없이 300만 장 판 인디 & LCK 디플러스 기아 매각 추진 ⚡",
+    "en": "FTC Sues Roblox, CK3 Modders Revolt Over AI, Demo-Free Indie Hits 3M & LCK Moves to Sell Dplus Kia Slot ⚡",
+    "ja": "米FTCがRoblox提訴・CK3大型MOD陣のAI抗議・体験版なし300万本達成＆LCKがDplus Kia枠売却へ ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "미 FTC가 아동 보호 소홀 혐의로 로블록스를 제소하고, 『CK3』 대표 모드 팀들이 패러독스 AI 도입에 반발해 호환 중단을 선언했습니다. AI 복제 피해하려 데모를 취소하고 300만 장을 판 인디 작과 LCK 디플러스 기아 직접 매각 추진 소식까지! 🎮⚡\nhttps://www.gtplayer.net/edition-189/\n#게임산업 #로블록스 #생성형AI #LCK #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 23일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 미 FTC·주정부 '로블록스' 아동 안전 소홀 제소 · 『크루세이더 킹즈 3』 대형 모드 팀 노-AI 반발 및 호환 중단 · AI 복제 우려로 데모 취소한 『드렁큰 가디스 리플럭스』 2주 만에 300만 장 돌파 · LCK 디플러스 기아 시드권 직접 매각 및 미지급금 우선 해소 추진 · 2026 스팀 신작 30.3% 한국어 지원(매출 89%) · 넥슨코리아 강대현·이승면 투톱 내정 · 『몬스터 헌터 아웃랜더스』 첫 달 460만 DL\n📅 [출시·업데이트] 환상수호전 STAR LEAP 4장 업데이트 · 사일런트 오소리티: 블러드 앤 버번 · 라이덴 파이터즈 리믹스 컬렉션 · 서밋츠 롱 · 루미: 안개 속 고양이\n🎵 [수요일 OST] 레이맨 레전드 리톨드 공식 사운드트랙 풀 앨범\n✍️ [인사이트] 로블록스 피소·모드팀 저항·데모 없는 흥행까지: 2026년 말 게임 생태계를 시험하는 신뢰의 기준\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #로블록스 #크루세이더킹즈3 #인디게임 #AI복제 #LCK #디플러스기아 #스팀게임 #넥슨 #몬스터헌터아웃랜더스 #라이덴파이터즈 #레이맨레전드 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "로블록스 FTC 피소와 '노-AI' 모드 저항, 데모 없는 흥행까지: 2026년 말 게임 생태계를 시험하는 신뢰의 기준 ⚡\n\n미국 연방거래위원회(FTC)와 펜실베이니아·유타주가 아동 안전 보호 '빈 약속'을 이유로 로블록스를 전격 제소했습니다. 2025년 월간 이용 100억 시간을 넘어선 초대형 플랫폼조차 이용자 보호가 뒷전으로 밀리면 즉각적인 규제 리스크에 직면함을 보여줍니다. 국내 e스포츠에서도 LCK가 디플러스 기아 운영사의 미지급금 사태에 일방적 퇴출 대신 합의 기반 시드권 직접 매각을 추진하며 10개 팀 유지와 선수단 임금 우선 해소에 나섰습니다.\n\n동시에 생성형 AI는 커뮤니티와 유통 공식까지 흔들고 있습니다. 『크루세이더 킹즈 3』 확장팩의 AI 미고지 논란에 10만 명 규모 대형 모드 팀들이 노-AI 선언과 호환 중단으로 맞섰고, 인디 작 『드렁큰 가디스 리플럭스』는 AI 복제 우려로 공개 데모를 취소한 채 출시 2주 만에 300만 장을 돌파했습니다. 혼탁한 공급 과잉 속에서도 2026년 스팀 신작 매출의 89%를 차지한 한국어 지원작(30.3%)과 『몬스터 헌터 아웃랜더스』 첫 달 460만 다운로드처럼 탄탄한 IP와 현지화의 힘은 더욱 돋보이고 있습니다.\n\n오늘의 글로벌 게임 산업 브리핑, 출시 캘린더, 수요일 OST 추천, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #로블록스 #생성형AI #인디게임 #e스포츠 #LCK #스팀 #넥슨 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-189/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 미 FTC가 아동 안전 소홀 혐의로 로블록스를 제소하고, 『크루세이더 킹즈 3』 대표 모드 팀들이 패러독스의 AI 도입에 반발해 호환 중단을 선언했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 미 FTC·펜실베이니아·유타주, '로블록스' 제소 (\"아동 안전 공언은 빈 약속\")\n- 『크루세이더 킹즈 3』 대형 모드 팀들, AI 도입 반발…『엘더 킹즈 2』 호환 중단\n- AI 복제 피해하려 데모 취소했던 『드렁큰 가디스 리플럭스』, 2주 만에 300만 장 판매 돌파\n- LCK, 디플러스 기아 운영사 의무 불이행 확인…시드권 직접 매각·미지급금 우선 해소 추진\n- 올해 스팀 신작 30.3% 한국어 지원(5년 만에 2배)…스팀 신작 매출의 89% 견인\n- 넥슨코리아, 강대현 공동대표 연임·이승면 CFO 신임 공동대표 내정\n- 『몬스터 헌터 아웃랜더스』 첫 달 460만 다운로드·4,500만 달러 매출 돌파\n\n🎵 수요일 퇴근길 추천 OST: 『레이맨 레전드 리톨드』 유비소프트 공식 사운드트랙\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-189/"
+      }
+    }
+  }
+}
