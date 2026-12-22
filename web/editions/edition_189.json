@@ -374,22 +374,73 @@
       "results": {
         "carousel": {
           "caption": "12월 23일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 미 FTC·주정부 '로블록스' 아동 안전 소홀 제소 · 『크루세이더 킹즈 3』 대형 모드 팀 노-AI 반발 및 호환 중단 · AI 복제 우려로 데모 취소한 『드렁큰 가디스 리플럭스』 2주 만에 300만 장 돌파 · LCK 디플러스 기아 시드권 직접 매각 및 미지급금 우선 해소 추진 · 2026 스팀 신작 30.3% 한국어 지원(매출 89%) · 넥슨코리아 강대현·이승면 투톱 내정 · 『몬스터 헌터 아웃랜더스』 첫 달 460만 DL\n📅 [출시·업데이트] 환상수호전 STAR LEAP 4장 업데이트 · 사일런트 오소리티: 블러드 앤 버번 · 라이덴 파이터즈 리믹스 컬렉션 · 서밋츠 롱 · 루미: 안개 속 고양이\n🎵 [수요일 OST] 레이맨 레전드 리톨드 공식 사운드트랙 풀 앨범\n✍️ [인사이트] 로블록스 피소·모드팀 저항·데모 없는 흥행까지: 2026년 말 게임 생태계를 시험하는 신뢰의 기준\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #로블록스 #크루세이더킹즈3 #인디게임 #AI복제 #LCK #디플러스기아 #스팀게임 #넥슨 #몬스터헌터아웃랜더스 #라이덴파이터즈 #레이맨레전드 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_189/card_cover.png",
+            "web/instagram/edition_189/card_news.png",
+            "web/instagram/edition_189/card_calendar.png",
+            "web/instagram/edition_189/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-23T06:10:55.425743"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "로블록스 FTC 피소와 '노-AI' 모드 저항, 데모 없는 흥행까지: 2026년 말 게임 생태계를 시험하는 신뢰의 기준 ⚡\n\n미국 연방거래위원회(FTC)와 펜실베이니아·유타주가 아동 안전 보호 '빈 약속'을 이유로 로블록스를 전격 제소했습니다. 2025년 월간 이용 100억 시간을 넘어선 초대형 플랫폼조차 이용자 보호가 뒷전으로 밀리면 즉각적인 규제 리스크에 직면함을 보여줍니다. 국내 e스포츠에서도 LCK가 디플러스 기아 운영사의 미지급금 사태에 일방적 퇴출 대신 합의 기반 시드권 직접 매각을 추진하며 10개 팀 유지와 선수단 임금 우선 해소에 나섰습니다.\n\n동시에 생성형 AI는 커뮤니티와 유통 공식까지 흔들고 있습니다. 『크루세이더 킹즈 3』 확장팩의 AI 미고지 논란에 10만 명 규모 대형 모드 팀들이 노-AI 선언과 호환 중단으로 맞섰고, 인디 작 『드렁큰 가디스 리플럭스』는 AI 복제 우려로 공개 데모를 취소한 채 출시 2주 만에 300만 장을 돌파했습니다. 혼탁한 공급 과잉 속에서도 2026년 스팀 신작 매출의 89%를 차지한 한국어 지원작(30.3%)과 『몬스터 헌터 아웃랜더스』 첫 달 460만 다운로드처럼 탄탄한 IP와 현지화의 힘은 더욱 돋보이고 있습니다.\n\n오늘의 글로벌 게임 산업 브리핑, 출시 캘린더, 수요일 OST 추천, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #로블록스 #생성형AI #인디게임 #e스포츠 #LCK #스팀 #넥슨 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-189/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-189/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541249057332281344/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-23.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "공솔님의 1촌 신청 모른 척하기",
+            "Kevin Gualberti님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-23T06:12:08.577505"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 미 FTC가 아동 안전 소홀 혐의로 로블록스를 제소하고, 『크루세이더 킹즈 3』 대표 모드 팀들이 패러독스의 AI 도입에 반발해 호환 중단을 선언했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 미 FTC·펜실베이니아·유타주, '로블록스' 제소 (\"아동 안전 공언은 빈 약속\")\n- 『크루세이더 킹즈 3』 대형 모드 팀들, AI 도입 반발…『엘더 킹즈 2』 호환 중단\n- AI 복제 피해하려 데모 취소했던 『드렁큰 가디스 리플럭스』, 2주 만에 300만 장 판매 돌파\n- LCK, 디플러스 기아 운영사 의무 불이행 확인…시드권 직접 매각·미지급금 우선 해소 추진\n- 올해 스팀 신작 30.3% 한국어 지원(5년 만에 2배)…스팀 신작 매출의 89% 견인\n- 넥슨코리아, 강대현 공동대표 연임·이승면 CFO 신임 공동대표 내정\n- 『몬스터 헌터 아웃랜더스』 첫 달 460만 다운로드·4,500만 달러 매출 돌파\n\n🎵 수요일 퇴근길 추천 OST: 『레이맨 레전드 리톨드』 유비소프트 공식 사운드트랙\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-189/"
-      }
+        "text": "🔥 미 FTC가 아동 안전 소홀 혐의로 로블록스를 제소하고, 『크루세이더 킹즈 3』 대표 모드 팀들이 패러독스의 AI 도입에 반발해 호환 중단을 선언했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 미 FTC·펜실베이니아·유타주, '로블록스' 제소 (\"아동 안전 공언은 빈 약속\")\n- 『크루세이더 킹즈 3』 대형 모드 팀들, AI 도입 반발…『엘더 킹즈 2』 호환 중단\n- AI 복제 피해하려 데모 취소했던 『드렁큰 가디스 리플럭스』, 2주 만에 300만 장 판매 돌파\n- LCK, 디플러스 기아 운영사 의무 불이행 확인…시드권 직접 매각·미지급금 우선 해소 추진\n- 올해 스팀 신작 30.3% 한국어 지원(5년 만에 2배)…스팀 신작 매출의 89% 견인\n- 넥슨코리아, 강대현 공동대표 연임·이승면 CFO 신임 공동대표 내정\n- 『몬스터 헌터 아웃랜더스』 첫 달 460만 다운로드·4,500만 달러 매출 돌파\n\n🎵 수요일 퇴근길 추천 OST: 『레이맨 레전드 리톨드』 유비소프트 공식 사운드트랙\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-189/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-23T06:12:15.463156"
     }
+  },
+  "email_delivery": {
+    "edition_num": "189",
+    "date": "2026-12-23",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-23T06:10:46.206437"
   }
 }
