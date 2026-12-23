@@ -381,22 +381,75 @@
       "results": {
         "carousel": {
           "caption": "12월 24일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 『할로우 나이트: 실크송』 두 번째 무료 확장팩 '스틸슬레이어' 2027년 출시 · 『브로타토』 AI 악성 모드 급증에 스팀 워크샵 일시 중단 · 『슬레이 더 스파이어』 워크샵 자동 심사 도입 · 플래티넘게임즈 『프로젝트 GG』 개발 보류 · 레벨파이브 『이나즈마 일레븐 RE』 출시 연기 · 넥슨 『블루 아카이브』 코믹마켓 7회 연속 1위 · 『쥬라기 공원: 서바이벌』 개발 근황\n📅 [출시] 콘솔 아카이브스 라이덴 DX · 아케이드 아카이브스 2 가이아폴리스 · 미확정 사건의 관측자(Switch) · 블러드 액스 · 월드 위다웃 타임\n🎬 [목요일 트레일러] 할로우 나이트: 실크송 - 스틸슬레이어 공식 티저\n✍️ [인사이트] 무료 확장팩의 민첩함과 멈춰 선 대작들, AI 악성 모드가 드러낸 생태계의 숙제\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #할로우나이트 #실크송 #스틸슬레이어 #브로타토 #슬레이더스파이어 #프로젝트GG #이나즈마일레븐 #블루아카이브 #쥬라기공원 #라이덴DX #가이아폴리스 #미확정사건의관측자 #스팀게임 #게임산업 #게임트렌드 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_190/card_cover.png",
+            "web/instagram/edition_190/card_news.png",
+            "web/instagram/edition_190/card_calendar.png",
+            "web/instagram/edition_190/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-24T06:11:36.375712"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "무료 확장팩의 민첩함과 멈춰 선 대작들, 그리고 AI 악성 모드가 드러낸 개방형 생태계의 숙제 ⚡\n\n팀 체리가 『할로우 나이트: 실크송』의 두 번째 무료 확장팩 『스틸슬레이어』를 2027년 선보인다고 발표한 날, 플래티넘게임즈는 약 7년간 소식이 없던 카미야 히데키 감독의 『프로젝트 GG』 개발 보류를 공식화했고 레벨파이브 역시 『이나즈마 일레븐 RE』의 출시를 무기한 연기했습니다. 대형 프로젝트일수록 공정 관리와 완성도 리스크가 커지는 반면, 소수 정예 개발사의 기민한 업데이트 역량이 더욱 부각되는 대목입니다.\n\n동시에 모드(Mod) 생태계에서는 생성형 AI가 보안 위협을 증폭시키는 현상이 나타났습니다. 『브로타토』는 AI 제작 악성 모드 급증으로 스팀 워크샵 신규 등록을 일시 중단하고 사전 승인제 전환을 선언했고, 『슬레이 더 스파이어』 시리즈 역시 자동 심사 시스템을 도입했습니다. 이런 격변 속에서 넥슨 『블루 아카이브』의 코믹마켓 7회 연속 1위와 픽시브 130만 건 달성은 탄탄한 팬덤 자산의 힘을 보여줍니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, 목요일 추천 트레일러, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #실크송 #인디게임 #브로타토 #생성형AI #플래티넘게임즈 #블루아카이브 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-190/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-190/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541611618653122561/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-24.png",
+        "grow": {
+          "connected": 2,
+          "followed": 1,
+          "connected_targets": [
+            "Tiya Rao님의 1촌 신청 모른 척하기",
+            "Nurlan Ashirbayev님에게 1촌 신청"
+          ],
+          "followed_targets": [
+            "Geoff Keighley님 팔로우"
+          ]
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-24T06:12:55.313981"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 『할로우 나이트: 실크송』 두 번째 무료 확장팩 '스틸슬레이어'가 2027년 출시를 확정했고, 『브로타토』는 AI 제작 악성 모드 급증으로 스팀 워크샵을 일시 중단했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 팀 체리, 『실크송』 무료 확장팩 『스틸슬레이어』 2027년 출시 발표\n- 『브로타토』 AI 악성 모드 급증에 스팀 워크샵 중단…『슬레이 더 스파이어』 자동 심사 도입\n- 플래티넘게임즈 『프로젝트 GG』 개발 공식 보류 · 레벨파이브 『이나즈마 일레븐 RE』 출시 연기\n- 넥슨 『블루 아카이브』, 코믹마켓 7회 연속 단일 IP 서클 수 1위·픽시브 130만 건 돌파\n- 세이버 CEO \"『쥬라기 공원: 서바이벌』, 3년 공백 깰 완성도 위해 프로토타이핑 집중\"\n\n🎬 목요일 추천 트레일러: 『할로우 나이트: 실크송 - 스틸슬레이어』 팀 체리 공식 티저\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-190/"
-      }
+        "text": "🔥 『할로우 나이트: 실크송』 두 번째 무료 확장팩 '스틸슬레이어'가 2027년 출시를 확정했고, 『브로타토』는 AI 제작 악성 모드 급증으로 스팀 워크샵을 일시 중단했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 팀 체리, 『실크송』 무료 확장팩 『스틸슬레이어』 2027년 출시 발표\n- 『브로타토』 AI 악성 모드 급증에 스팀 워크샵 중단…『슬레이 더 스파이어』 자동 심사 도입\n- 플래티넘게임즈 『프로젝트 GG』 개발 공식 보류 · 레벨파이브 『이나즈마 일레븐 RE』 출시 연기\n- 넥슨 『블루 아카이브』, 코믹마켓 7회 연속 단일 IP 서클 수 1위·픽시브 130만 건 돌파\n- 세이버 CEO \"『쥬라기 공원: 서바이벌』, 3년 공백 깰 완성도 위해 프로토타이핑 집중\"\n\n🎬 목요일 추천 트레일러: 『할로우 나이트: 실크송 - 스틸슬레이어』 팀 체리 공식 티저\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-190/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-24T06:13:02.456259"
     }
+  },
+  "email_delivery": {
+    "edition_num": "190",
+    "date": "2026-12-24",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-24T06:11:27.144975"
   }
 }
