@@ -1,0 +1,402 @@
+{
+  "num": "190",
+  "date": "2026-12-24",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-24",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_190.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Agile indie creativity thriving alongside large-scale development resets, while AI-driven security threats test player-modding ecosystems. Composition: On the left, a luminous needle-wielding cloaked insect warrior leaps across crystalline steel spires under golden holiday light symbolizing nimble original creation; in the center, towering unfinished holographic kaiju and dinosaur blueprints stand behind frosted glass scaffolding representing ambitious big-budget projects paused for recalibration; on the right, translucent digital workshop shields filter glowing mod cubes to block dark corrupted malware shards, while celebratory festival lanterns rise over a bustling fan market. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "콘솔 아카이브스 라이덴 DX (Console Archives Raiden DX)",
+          "dev": "햄스터 / 세이부 개발",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "Switch 2",
+            "PS5"
+          ],
+          "color": "#10b981",
+          "note": "1994년 아케이드 종스크롤 슈팅 명작의 1997년 가정용 이식판을 복각한 작품으로, '연습·초급·상급' 3개 코스와 실력 판정 기능, 자유 세이브·로드, 1~2인 플레이를 지원하며 12월 24일 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/069/G106967/20261223029/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "아케이드 아카이브스 2 가이아폴리스: 황금 매의 검 (Arcade Archives 2 Gaiapolis)",
+          "dev": "햄스터 / 코나미",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "Switch 2",
+            "PS5",
+            "PS4",
+            "Switch",
+            "Xbox Series X|S"
+          ],
+          "color": "#10b981",
+          "note": "1993년 코나미가 선보인 판타지 액션 RPG가 3인의 개성 넘치는 주인공과 장비·경험치 성장 시스템, '아케이드 아카이브스 2' 전용 타임 어택 모드 및 VRR 지원을 더해 12월 24일 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/069/G106951/20261223022/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "미확정 사건의 관측자 (ミカクテイ事件の観測者 -Demons' Timeline-)",
+          "dev": "DigitalCats / G-MODE",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "Switch"
+          ],
+          "color": "#10b981",
+          "note": "스팀에서 '압도적으로 긍정적' 평가를 받은 SNS 추리 퍼즐 어드벤처가 터치 조작에 최적화된 닌텐도 스위치 버전으로 12월 24일 정식 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98352",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "release",
+          "game": "블러드 액스 (Blood Axe)",
+          "dev": "TendoGames Co., Ltd.",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "바이킹 전성기를 배경으로 스킬 커스터마이징과 장비 파밍, 묵직한 3인칭 근접 전투를 통해 영역의 운명을 뒤바꾸는 다크 액션 RPG가 12월 24일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5526900/Blood_Axe/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "월드 위다웃 타임 (World without Time)",
+          "dev": "Psyche Games",
+          "date": "12월 25일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "폐허가 된 세계를 누비며 비행과 마법, 과거의 자신과의 조우를 통해 운명을 선택해 나가는 분위기 있는 판타지 어드벤처가 12월 25일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/4219000/World_without_Time/",
+          "source_name": "Steam"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-22",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "신작·확장팩",
+          "title": "팀 체리, 『할로우 나이트: 실크송』 두 번째 무료 확장팩 『스틸슬레이어』 2027년 출시 발표",
+          "source": "PC Gamer",
+          "time": "2026-12-23",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+        },
+        {
+          "category": "issue",
+          "tag": "보안·AI",
+          "title": "『브로타토』, AI 제작 악성 모드 급증에 스팀 워크샵 지원 일시 중단…\"사전 승인제 도입\"",
+          "source": "PC Gamer",
+          "time": "2026-12-23",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+        },
+        {
+          "category": "issue",
+          "tag": "보안·플랫폼",
+          "title": "Mega Crit 『슬레이 더 스파이어』 시리즈, 악성 모드 유입 대응해 스팀 워크샵 자동 심사 도입",
+          "source": "4Gamer",
+          "time": "2026-12-23",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/790/G079033/20261223027/"
+        },
+        {
+          "category": "issue",
+          "tag": "개발·경영",
+          "title": "플래티넘게임즈, 카미야 히데키 『프로젝트 GG』 개발 공식 '보류'…\"대형작 개발 방식 한계 봉착\"",
+          "source": "PC Gamer",
+          "time": "2026-12-23",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/"
+        },
+        {
+          "category": "issue",
+          "tag": "일정·연기",
+          "title": "레벨파이브 『이나즈마 일레븐 RE』 2026년 출시 연기…\"사양 변경 검토하며 발매 시기 미정\"",
+          "source": "Famitsu",
+          "time": "2026-12-23",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98394"
+        },
+        {
+          "category": "issue",
+          "tag": "IP·성과",
+          "title": "넥슨 『블루 아카이브』, 코믹마켓 7회 연속 단일 IP 서클 수 1위…픽시브 2차 창작 130만 건 돌파",
+          "source": "인벤",
+          "time": "2026-12-23",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324913"
+        },
+        {
+          "category": "issue",
+          "tag": "개발·근황",
+          "title": "세이버 인터랙티브 CEO \"『쥬라기 공원: 서바이벌』, 3년 공백 깰 완성도 위해 프로토타이핑 집중\"",
+          "source": "IGN India",
+          "time": "2026-12-23",
+          "country": "IN",
+          "article_url": "https://in.ign.com/jurassic-park-survival/280309/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "무료 확장팩의 민첩함과 멈춰 선 대작들, 그리고 AI 악성 모드가 드러낸 개방형 생태계의 숙제",
+      "intro": "팀 체리가 『할로우 나이트: 실크송』의 두 번째 무료 확장팩 『스틸슬레이어』를 전격 발표한 날, 플래티넘게임즈는 약 7년간 소식이 끊겼던 『프로젝트 GG』의 공식 보류를 인정했고 레벨파이브 역시 『이나즈마 일레븐 RE』의 출시를 무기한 연기했습니다. 한편 『브로타토』와 『슬레이 더 스파이어』가 연달아 스팀 워크샵 내 AI 기반 악성 모드 유입에 대응해 폐쇄·자동 심사 전환에 나서면서, 2026년 말 게임 산업은 개발 민첩성과 플랫폼 보안이라는 두 축을 동시에 시험받고 있습니다.",
+      "points": "대형 프로젝트의 개발 파이프라인이 구조적 임계점에 직면하고 있습니다. 플래티넘게임즈 이나바 아츠시 대표는 최근 라운드테이블에서 2020년 공개 후 카미야 히데키 감독의 퇴사까지 겹친 『프로젝트 GG』의 개발 보류를 공식화하며, '재미있을 때까지 만들고 부수던 과거의 장인 방식이 대형 프로젝트의 무게를 견디지 못했다'고 진단했습니다. 레벨파이브 역시 초대 리메이크 『이나즈마 일레븐 RE』의 2026년 내 출시를 접고 사양 변경을 검토하기로 했으며, 2023년 공개 이후 3년간 별다른 화면 공개가 없던 『쥬라기 공원: 서바이벌』에 대해 세이버 인터랙티브 매트 카치 CEO가 '실망 가능성을 없애기 위해 막대한 프로토타이핑과 Amblin 협업을 거쳤다'고 해명한 점은 대형 IP와 고사양 타이틀일수록 리스크 관리와 완성도 조율 비용이 기하급수적으로 커지고 있음을 보여줍니다. 반면 소규모 정예 개발사인 팀 체리는 첫 확장팩 『슬픔의 바다』를 다듬는 동시에 두 번째 무료 확장팩 『스틸슬레이어』의 2027년 출시를 예고하며 군더더기 없는 제작 구조의 기동력을 다시금 입증했습니다.\n\n모드(Mod)와 UGC 생태계에서는 생성형 AI가 보안 위협을 가속하는 양면성이 수면 위로 떠올랐습니다. 『브로타토』 개발사 이블 엠파이어는 'AI가 악성 모드 제작을 용이하게 만들면서 바이러스 모드 업로드가 위험 수위에 도달했다'고 밝히며 밸브와 협의해 스팀 워크샵 신규 등록을 일시 중단하고 향후 개발사 사전 승인제로 전환하기로 했습니다. 최근 워크샵 아이템 7,600건을 넘긴 『슬레이 더 스파이어 2』 역시 11월 말 악성 코드 유입 사건을 겪은 뒤 시간당 수십 건에 달하는 업로드를 소규모 팀이 수동 검수할 수 없어 자동 심사 시스템을 도입했습니다. 생성형 AI가 창작 장벽을 낮춘 만큼, 악성 코드 대량 살포 비용까지 낮추면서 기존 오픈 커뮤니티의 자율 정화 모델이 한계에 부딪힌 것입니다.\n\n**결국 장기 침묵과 보안 파고를 넘어서는 힘은 투명한 커뮤니티 신뢰와 자생적인 팬덤 자산에서 나옵니다.** 넥슨 『블루 아카이브』가 오는 29일 제109회 코믹마켓까지 7회 연속 단일 IP 서클 수 1위를 기록하고 픽시브(Pixiv) 팬 창작물 130만 건, 5주년 오프라인 행사 1만 2,000석 초고속 매진을 달성한 사례는 2차 창작과 공식 서비스가 선순환할 때 IP가 얼마나 탄탄한 해자를 구축하는지 보여줍니다. 연말을 지나 새해로 향하는 지금, 게임사는 대형 프로젝트의 공정 관리 혁신과 안전한 창작·모드 거버넌스를 동시에 구축해야 하는 과제를 안고 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": true,
+      "game": "할로우 나이트: 실크송: 스틸슬레이어 (Hollow Knight: Silksong: Steelslayer)",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "channel": "Team Cherry",
+      "videoId": "CEJm5_Rj8VY",
+      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
+      "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/hqdefault.jpg",
+      "comment": "팀 체리가 전격 공개한 『할로우 나이트: 실크송』 두 번째 무료 확장팩 『스틸슬레이어』의 공식 티저 영상입니다! 강철 암살자 샤프 일행과의 치열한 전투와 새로운 보스·도구, 크리스토퍼 라킨의 신곡까지 더해져 2027년 모든 플레이어에게 무료로 찾아옵니다. 날카로운 강철의 긴장감이 감도는 짧은 티저로 호넷의 다음 모험을 미리 만나보세요! ⚔️🦋",
+      "search_query": "Hollow Knight Silksong Steelslayer Official",
+      "ai_game_name": "할로우 나이트: 실크송: 스틸슬레이어 (Hollow Knight: Silksong: Steelslayer)",
+      "ai_reason": "오늘 주요 뉴스에 오른 팀 체리의 『할로우 나이트: 실크송』 두 번째 무료 확장팩 공식 티저 트레일러"
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Console Archives Raiden DX",
+        "releases.0.note": "A faithful revival of the 1997 home console port of Seibu Kaihatsu's 1994 vertical shoot-'em-up classic, featuring three distinct courses with skill evaluation, save/load anywhere, and 1-2 player support on December 24.",
+        "releases.0.dev": "HAMSTER / Seibu Kaihatsu",
+        "releases.1.game": "Arcade Archives 2 Gaiapolis",
+        "releases.1.note": "Konami's 1993 fantasy action RPG arrives on December 24 with three playable heroes, equipment and XP progression, plus Time Attack mode and VRR support in the Arcade Archives 2 edition.",
+        "releases.1.dev": "HAMSTER / Konami",
+        "releases.2.game": "Demons' Timeline (Mikakutei Jiken no Kansokusha)",
+        "releases.2.note": "The Steam 'Overwhelmingly Positive' social-media mystery puzzle adventure comes to Nintendo Switch on December 24 with full touch-control optimization.",
+        "releases.2.dev": "DigitalCats / G-MODE",
+        "releases.3.game": "Blood Axe",
+        "releases.3.note": "A dark third-person Viking action RPG built around deep skill customization, mythic gear hunting, and brutal melee combat launches on Steam on December 24.",
+        "releases.3.dev": "TendoGames Co., Ltd.",
+        "releases.4.game": "World without Time",
+        "releases.4.note": "An atmospheric fantasy adventure following a fire alicorn exploring a ruined world through flight, magic, and fateful encounters launches on Steam on December 25.",
+        "releases.4.dev": "Psyche Games",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Team Cherry Announces Second Free Hollow Knight: Silksong Expansion 'Steelslayer' for 2027",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-23",
+        "items.1.title": "Brotato Temporarily Suspends Steam Workshop Support Over Surge of AI-Made Malicious Mods, Moves to Pre-Approval",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-23",
+        "items.2.title": "Mega Crit Introduces Automated Steam Workshop Mod Screening for Slay the Spire Series Following Malware Uploads",
+        "items.2.source": "4Gamer",
+        "items.2.time": "2026-12-23",
+        "items.3.title": "PlatinumGames Officially Puts Hideki Kamiya's Project GG 'On Hold,' Citing Limits of Old Large-Scale Development Style",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-23",
+        "items.4.title": "Level-5 Delays Inazuma Eleven RE Indefinitely Beyond 2026 as Studio Reviews Spec Changes",
+        "items.4.source": "Famitsu",
+        "items.4.time": "2026-12-23",
+        "items.5.title": "Nexon's Blue Archive Claims 7th Straight Comiket #1 Spot for Single-IP Circles, Tops 1.3M Pixiv Fan Works",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-23",
+        "items.6.title": "Saber CEO Explains Jurassic Park: Survival's Three-Year Silence, Says Intensive Prototyping 'Has to Blow People Away'",
+        "items.6.source": "IGN India",
+        "items.6.time": "2026-12-23"
+      },
+      "drk": {
+        "title": "Free Expansion Agility vs. Stalled Blockbusters, and the AI Malware Challenge Testing Open Modding",
+        "intro": "On the same day Team Cherry unveiled Hollow Knight: Silksong's second free expansion, Steelslayer, PlatinumGames confirmed that Project GG is officially on hold after nearly seven years of silence, while Level-5 indefinitely delayed Inazuma Eleven RE. Meanwhile, both Brotato and the Slay the Spire series moved to restrict or automate Steam Workshop moderation in response to malicious and AI-facilitated mod uploads—putting development agility and platform security side by side at the end of 2026.",
+        "points": "Large-scale game production pipelines are running into structural limits. In a recent studio roundtable, PlatinumGames president and CEO Atsushi Inaba acknowledged that Project GG—revealed in 2020 and later impacted by director Hideki Kamiya's 2023 departure—was placed on hold because the studio's traditional 'build it, break it, build it again' approach could not sustain large-scale projects. Level-5 likewise postponed its original Inazuma Eleven remake beyond 2026 to reconsider game specifications, and Saber Interactive CEO Matt Karch explained that Jurassic Park: Survival has remained out of sight for three years due to heavy prototyping and Amblin collaboration aimed at eliminating the risk of disappointing fans. By contrast, lean indie team Team Cherry is polishing Sea of Sorrow while lining up a second free 2027 expansion, Steelslayer, underscoring the speed of focused production.\n\nAt the same time, generative AI's darker edge is colliding with open modding communities. Brotato developer Evil Empire revealed that AI-assisted creation accelerated malicious mod uploads to a critical point, prompting Valve to temporarily suspend new Steam Workshop submissions until developer pre-approval is implemented. Mega Crit faced a similar crisis across Slay the Spire and Slay the Spire 2—whose Workshop now tops 7,600 items—forcing the small indie studio to deploy automated screening and stricter upload rules after dozens of hourly submissions overwhelmed manual checks. As AI lowers the barrier to crafting malware-laced mods, purely self-policing UGC ecosystems are reaching a breaking point.\n\n**Navigating production bottlenecks and platform turbulence ultimately depends on community trust and durable IP ecosystems.** Nexon's Blue Archive marking its seventh consecutive Comiket #1 rank in participating circles ahead of Comiket 109—backed by 1.3 million Pixiv fan creations and 12,000 sold-out 5th-anniversary festival tickets—shows how vibrant official-to-fan synergy builds lasting resilience. Heading into the new year, studios face a dual mandate: modernize big-budget production discipline and fortify player-created ecosystems against automated abuse."
+      },
+      "trailer": {
+        "game": "Hollow Knight: Silksong - Steelslayer",
+        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+        "comment": "Here is Team Cherry's newly unveiled official teaser for Steelslayer, the second free expansion for Hollow Knight: Silksong! Arriving free for all players in 2027, it introduces battles against Steel Assassin Sharpe's crew alongside new bosses, tools, and fresh music from Christopher Larkin. Take a quick look at the tense, steel-edged atmosphere awaiting Hornet in her next adventure! ⚔️🦋"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "コンソールアーカイブス 雷電DX",
+        "releases.0.note": "1994年登場の縦スクロールSTG名作『雷電DX』の1997年家庭用移植版を復刻。練習・初級・上級の3コースに腕前判定機能や任意セーブ＆ロード、1〜2人プレイを備えて12月24日に配信されます。",
+        "releases.0.dev": "ハムスター / セイブ開発",
+        "releases.1.game": "アーケードアーカイブス2 ガイアポリス 黄金鷹の剣",
+        "releases.1.note": "1993年にコナミが発売したファンタジーアクションRPGが、3人の主人公と装備・経験値による成長要素に加え、『アーケードアーカイブス2』版のタイムアタックやVRR対応を備えて12月24日に配信されます。",
+        "releases.1.dev": "ハムスター / コナミ",
+        "releases.2.game": "ミカクテイ事件の観測者 -Demons' Timeline-",
+        "releases.2.note": "Steamで「圧倒的に好評」を獲得したSNSパズル推理アドベンチャーが、タッチ操作にも最適化されたNintendo Switch版として12月24日に配信されます。",
+        "releases.2.dev": "DigitalCats / G-MODE",
+        "releases.3.game": "Blood Axe（ブラッド・アックス）",
+        "releases.3.note": "ヴァイキング時代を舞台にスキルカスタマイズや装備収集、重厚な三人称視点の近接バトルで世界の運命を切り拓くダークアクションRPGが12月24日にSteamで発売されます。",
+        "releases.3.dev": "TendoGames Co., Ltd.",
+        "releases.4.game": "World without Time",
+        "releases.4.note": "荒廃した世界を舞台に、飛行や魔法、過去の自分との対峙を通じて主人公の運命を紡ぐ雰囲気重視のファンタジーアドベンチャーが12月25日にSteamで発売されます。",
+        "releases.4.dev": "Psyche Games",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム見本市",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "Team Cherry、『Hollow Knight: Silksong』無料大型拡張第2弾「Steelslayer」を2027年配信と発表",
+        "items.0.source": "PC Gamer",
+        "items.0.time": "2026-12-23",
+        "items.1.title": "『Brotato』、AI製の悪質MOD急増を受けSteamワークショップを暫定停止…開発元による事前承認制へ",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-23",
+        "items.2.title": "Mega Crit『Slay the Spire』シリーズ、悪質MOD対策でSteamワークショップに自動審査システムを導入",
+        "items.2.source": "4Gamer",
+        "items.2.time": "2026-12-23",
+        "items.3.title": "プラチナゲームズ、神谷英樹氏発案の『Project GG』開発を正式に「保留」…従来の大型開発手法が限界に",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-23",
+        "items.4.title": "レベルファイブ『イナズマイレブン RE』、2026年内発売を延期…仕様変更も視野に発売時期は未定へ",
+        "items.4.source": "ファミ通",
+        "items.4.time": "2026-12-23",
+        "items.5.title": "ネクソン『ブルーアーカイブ』、コミックマーケット7回連続で単独IPサークル数1位…pixiv投稿130万件突破",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-23",
+        "items.6.title": "Saber Interactive CEO、『Jurassic Park: Survival』3年越しの沈黙を説明…「期待を超える完成度へ試作に注力」",
+        "items.6.source": "IGN India",
+        "items.6.time": "2026-12-23"
+      },
+      "drk": {
+        "title": "無料拡張の機動力と足踏みする大作、そしてAI悪質MODが突きつけたオープン生態系の課題",
+        "intro": "Team Cherryが『Hollow Knight: Silksong』の無料大型拡張第2弾「Steelslayer」を電撃発表した日、プラチナゲームズは約7年間続報のなかった『Project GG』の開発保留を正式に認め、レベルファイブも『イナズマイレブン RE』の発売を未定へと延期しました。一方、『Brotato』と『Slay the Spire』シリーズが相次いでSteamワークショップへの悪質MOD流入に対処するため停止や自動審査導入へ踏み切るなど、2026年末の業界は開発の機動力とプラットフォームの安全性という両面の試練に直面しています。",
+        "points": "大型プロジェクトの開発パイプラインが構造的な限界を迎えつつあります。プラチナゲームズの稲葉敦志社長は最新の座談会で、2020年発表後に神谷英樹氏の退社も重なった『Project GG』の保留を認め、「面白くなるまで作って壊す従来の手法は大型案件の規模に耐えられなかった」と語りました。レベルファイブが初代リメイク『イナズマイレブン RE』の仕様見直しを含め2026年発売を見送り、Saber Interactiveのマシュー・カーチCEOが3年間音沙汰のなかった『Jurassic Park: Survival』について「失望させる確率をゼロに近づけるため徹底的な試作とAmblinとの調整を重ねてきた」と明かした背景にも、肥大化するリスク管理コストがあります。対照的に、少数精鋭のTeam Cherryは第1弾『Sea of Sorrow』の調整を進めつつ2027年無料の『Steelslayer』を打ち出し、機動力ある制作体制の強みを示しました。\n\nMODおよびUGCエコシステムでは、生成AIがセキュリティ脅威を加速させる負の側面が顕在化しています。『Brotato』開発元のEvil Empireは「AIが悪質MODの生成を容易にし、ウイルス入りMODの投稿が危険水準に達した」としてValveと協議のうえ新規登録を暫定停止し、事前承認制への移行を表明しました。すでに7,600件超のMODが集まる『Slay the Spire 2』を擁するMega Critも、11月下旬のマルウェア混入を受けて毎時数十件の投稿を人力でさばけなくなり、自動審査システムの導入に至っています。AIが創作と同時に悪意あるコードの量産コストまで下げたことで、自律的なコミュニティ運営は転換点を迎えました。\n\n**長期開発の壁やセキュリティの波を乗り越える原動力は、揺るぎないコミュニティの信頼と自生的なIP資産にあります。** ネクソン『ブルーアーカイブ』が29日開幕のコミックマーケット109まで7回連続で単独IPサークル数1位を達成し、pixivのファンアート130万件超や5周年イベント1万2,000席の即完を記録した事実は、公式とファンの好循環が生む強固な競争力を物語っています。新年を控えた今、開発現場の工程刷新と安全なUGCガバナンスの両立が業界の急務となっています。"
+      },
+      "trailer": {
+        "game": "Hollow Knight: Silksong - Steelslayer",
+        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+        "comment": "Team Cherryが電撃公開した『Hollow Knight: Silksong』第2弾無料拡張パック「Steelslayer」の公式ティザー映像です！鋼の暗殺者シャープ率いる一団との新たな戦いに加え、新ボスや新ツール、クリストファー・ラーキン氏の新曲も収録され、2027年に全プレイヤーへ無料で配信されます。鋭い緊張感が漂うティザーで、ホーネットの次なる冒険をひと足先に体感してみてください！⚔️🦋"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "『실크송』 두 번째 무료 확장팩 발표·『브로타토』 AI 악성 모드에 워크샵 중단·『프로젝트 GG』 공식 보류 ⚡",
+    "en": "Silksong Gets 2nd Free Expansion, Brotato Halts Workshop Over AI Malware & Project GG Put on Hold ⚡",
+    "ja": "『Silksong』第2弾無料拡張発表・『Brotato』AI悪質MODでワークショップ停止＆『Project GG』開発保留 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "『할로우 나이트: 실크송』 두 번째 무료 확장팩 『스틸슬레이어』 2027년 출시! 한편 『브로타토』·『슬더스』는 AI 악성 모드 대응에 나섰고 『프로젝트 GG』 보류·『이나즈마 일레븐 RE』 연기 소식까지 전합니다. 🎮⚡\nhttps://www.gtplayer.net/edition-190/\n#실크송 #브로타토 #블루아카이브 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 24일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 『할로우 나이트: 실크송』 두 번째 무료 확장팩 '스틸슬레이어' 2027년 출시 · 『브로타토』 AI 악성 모드 급증에 스팀 워크샵 일시 중단 · 『슬레이 더 스파이어』 워크샵 자동 심사 도입 · 플래티넘게임즈 『프로젝트 GG』 개발 보류 · 레벨파이브 『이나즈마 일레븐 RE』 출시 연기 · 넥슨 『블루 아카이브』 코믹마켓 7회 연속 1위 · 『쥬라기 공원: 서바이벌』 개발 근황\n📅 [출시] 콘솔 아카이브스 라이덴 DX · 아케이드 아카이브스 2 가이아폴리스 · 미확정 사건의 관측자(Switch) · 블러드 액스 · 월드 위다웃 타임\n🎬 [목요일 트레일러] 할로우 나이트: 실크송 - 스틸슬레이어 공식 티저\n✍️ [인사이트] 무료 확장팩의 민첩함과 멈춰 선 대작들, AI 악성 모드가 드러낸 생태계의 숙제\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #할로우나이트 #실크송 #스틸슬레이어 #브로타토 #슬레이더스파이어 #프로젝트GG #이나즈마일레븐 #블루아카이브 #쥬라기공원 #라이덴DX #가이아폴리스 #미확정사건의관측자 #스팀게임 #게임산업 #게임트렌드 #GTPlayer",
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "무료 확장팩의 민첩함과 멈춰 선 대작들, 그리고 AI 악성 모드가 드러낸 개방형 생태계의 숙제 ⚡\n\n팀 체리가 『할로우 나이트: 실크송』의 두 번째 무료 확장팩 『스틸슬레이어』를 2027년 선보인다고 발표한 날, 플래티넘게임즈는 약 7년간 소식이 없던 카미야 히데키 감독의 『프로젝트 GG』 개발 보류를 공식화했고 레벨파이브 역시 『이나즈마 일레븐 RE』의 출시를 무기한 연기했습니다. 대형 프로젝트일수록 공정 관리와 완성도 리스크가 커지는 반면, 소수 정예 개발사의 기민한 업데이트 역량이 더욱 부각되는 대목입니다.\n\n동시에 모드(Mod) 생태계에서는 생성형 AI가 보안 위협을 증폭시키는 현상이 나타났습니다. 『브로타토』는 AI 제작 악성 모드 급증으로 스팀 워크샵 신규 등록을 일시 중단하고 사전 승인제 전환을 선언했고, 『슬레이 더 스파이어』 시리즈 역시 자동 심사 시스템을 도입했습니다. 이런 격변 속에서 넥슨 『블루 아카이브』의 코믹마켓 7회 연속 1위와 픽시브 130만 건 달성은 탄탄한 팬덤 자산의 힘을 보여줍니다.\n\n오늘의 글로벌 게임 산업 브리핑과 출시 캘린더, 목요일 추천 트레일러, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #실크송 #인디게임 #브로타토 #생성형AI #플래티넘게임즈 #블루아카이브 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-190/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 『할로우 나이트: 실크송』 두 번째 무료 확장팩 '스틸슬레이어'가 2027년 출시를 확정했고, 『브로타토』는 AI 제작 악성 모드 급증으로 스팀 워크샵을 일시 중단했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 팀 체리, 『실크송』 무료 확장팩 『스틸슬레이어』 2027년 출시 발표\n- 『브로타토』 AI 악성 모드 급증에 스팀 워크샵 중단…『슬레이 더 스파이어』 자동 심사 도입\n- 플래티넘게임즈 『프로젝트 GG』 개발 공식 보류 · 레벨파이브 『이나즈마 일레븐 RE』 출시 연기\n- 넥슨 『블루 아카이브』, 코믹마켓 7회 연속 단일 IP 서클 수 1위·픽시브 130만 건 돌파\n- 세이버 CEO \"『쥬라기 공원: 서바이벌』, 3년 공백 깰 완성도 위해 프로토타이핑 집중\"\n\n🎬 목요일 추천 트레일러: 『할로우 나이트: 실크송 - 스틸슬레이어』 팀 체리 공식 티저\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-190/"
+      }
+    }
+  }
+}
