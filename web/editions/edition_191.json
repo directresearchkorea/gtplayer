@@ -416,25 +416,80 @@
       "results": {
         "carousel": {
           "caption": "12월 25일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 닌텐도 AI 이미지 인식 기업 'PUX' 자회사화 · 미국 FTC 『포트나이트』 4,800만 달러 추가 환불 · 클리프 블레진스키 \"게임계 AI=오젬픽\" · 크래프톤 『BGMI』 인도 매출 3위 · 엑스엘게임즈 『아키에이지 크로니클』 개발 지속 약속 · 부시로드×SBI 약 23억 엔 제휴 · 『콜 오브 듀티 MW4』 판매 5위권 정체\n📅 [출시·업데이트] 다이스 아크 v2.0 · 홀로라이브 드림즈 Ver.1.3.100 · 루미: 안개 속의 고양이 · 라이덴 파이터즈 리믹스 컬렉션 · 비비드 월드\n✍️ [인사이트] 보이지 않는 AI 인프라의 조용한 장악과 대형 프랜차이즈·플랫폼의 생존 방정식\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #닌텐도 #게임AI #포트나이트 #에픽게임즈 #크래프톤 #배틀그라운드모바일 #아키에이지크로니클 #콜오브듀티 #부시로드 #다이스아크 #홀로라이브드림즈 #라이덴파이터즈 #비비드월드 #스팀게임 #게임산업 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_191/card_cover.png",
+            "web/instagram/edition_191/card_news.png",
+            "web/instagram/edition_191/card_calendar.png",
+            "web/instagram/edition_191/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
       },
       "freegames_results": {
-        "caption": "12월 25일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n에픽게임즈 스토어에서 호평의 턴제 RPG Sea of Stars: Sunset Edition이 12월 26일 새벽 1시(KST)까지 무료로 배포됩니다! 90년대 클래식 감성과 전략적인 타이밍 전투를 지금 바로 라이브러리에 영구 소장하세요 ✨\n\n또한 12월 26일 새벽 1시에는 에픽 홀리데이 세일 미스터리 게임 #10이 새롭게 공개되며, 스팀 겨울 할인에서는 락스타 게임즈의 걸작 오픈월드 Red Dead Redemption 2가 75% 파격 할인 중이니(1월 5일 새벽 3시까지) 연말 연휴 명작 플레이 기회를 놓치지 마세요! 🔥\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀할인 #스팀겨울할인 #SeaofStars #씨오브스타즈 #레데리2 #레드데드리뎀션2 #게임추천 #인디게임 #RPG추천 #오픈월드게임 #연말게임 #크리스마스게임 #PC게임 #스팀게임추천 #게임뉴스 #게임소식 #게이머 #GTPlayer"
-      }
+        "success": false,
+        "id": null,
+        "url": null,
+        "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+      },
+      "updated_at": "2026-12-25T06:11:18.900506",
+      "freegames_updated_at": "2026-12-25T06:11:27.636956"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "보이지 않는 AI 인프라의 조용한 장악과 대형 프랜차이즈·플랫폼의 생존 방정식 ⚡\n\n닌텐도가 파나소닉 사내벤처 출신 AI 이미지 인식 기업 'PUX'의 지분을 70%로 끌어올려 2027년 4월 연결 자회사로 편입합니다. 『포켓몬스터 X·Y』의 'FaceU'와 『메이드 인 와리오 고저스』의 손글씨 인식 기술을 제공해 온 핵심 파트너를 내부 파이프라인으로 흡수하는 실리적 행보입니다. 반면 클리프 블레진스키는 게임업계의 생성형 AI 활용을 '모두가 쓰지만 아무도 인정하지 않는 할리우드의 오젬픽'에 빗대며 기술 도입 속도와 이용자 수용성 사이의 깊은 간극을 짚었습니다.\n\n한편 미국 FTC는 다크 패턴 및 COPPA 합의 후속으로 『포트나이트』 이용자에게 4,800만 달러 이상의 추가 환불을 집행했고, 인도에서는 『프리파이어 인디아』의 복귀로 크래프톤 『BGMI』가 매출 3위로 내려오며 경량판 『BGMI 에어』로 맞불을 놓고 있습니다. 『콜 오브 듀티: 모던 워페어 4』의 연간 5위권 정체와 엑스엘게임즈의 『아키에이지 크로니클』 구조조정·개발 지속 선언, 부시로드와 SBI 홀딩스의 약 23억 엔 규모 TCG 제휴까지, 2027년을 앞둔 게임 산업은 결국 기술 내재화와 거버넌스·현지 실행력에서 승부가 갈리고 있습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, 에픽·스팀 연말 혜택, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #닌텐도 #게임AI #포트나이트 #크래프톤 #콜오브듀티 #아키에이지크로니클 #부시로드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-191/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-191/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541973970821185536/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-25.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Cody Willstone님에게 1촌 신청",
+            "Patrick Daley님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-25T06:12:38.645596"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 닌텐도가 AI 이미지 인식 기업 'PUX'를 연결 자회사로 편입하고, 미국 FTC가 『포트나이트』 이용자에게 4,800만 달러 추가 환불금을 지급했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, AI 이미지 인식 기업 PUX 지분 70%로 확대해 2027년 4월 자회사 편입\n- 미국 FTC, 에픽게임즈 합의 후속으로 『포트나이트』 이용자에 4,800만 달러 추가 환불 집행\n- 클리프 블레진스키 \"게임업계 AI는 할리우드의 오젬픽…대다수 사용하지만 비난 두려워 숨겨\"\n- 크래프톤 『BGMI』, 가레나 『프리파이어』 2종에 밀려 인도 구글 플레이 매출 3위\n- 엑스엘게임즈 최관호 대표, 구조조정 속 『아키에이지 크로니클』 개발·서비스 지속 약속\n- 부시로드×SBI 홀딩스 약 23억 엔 자본업무제휴 · 『콜 오브 듀티 MW4』 판매 5위권 정체\n- 금요일 게임 혜택: 에픽 『Sea of Stars: Sunset Edition』 무료 배포(12/26 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-191/"
-      }
+        "text": "🔥 닌텐도가 AI 이미지 인식 기업 'PUX'를 연결 자회사로 편입하고, 미국 FTC가 『포트나이트』 이용자에게 4,800만 달러 추가 환불금을 지급했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, AI 이미지 인식 기업 PUX 지분 70%로 확대해 2027년 4월 자회사 편입\n- 미국 FTC, 에픽게임즈 합의 후속으로 『포트나이트』 이용자에 4,800만 달러 추가 환불 집행\n- 클리프 블레진스키 \"게임업계 AI는 할리우드의 오젬픽…대다수 사용하지만 비난 두려워 숨겨\"\n- 크래프톤 『BGMI』, 가레나 『프리파이어』 2종에 밀려 인도 구글 플레이 매출 3위\n- 엑스엘게임즈 최관호 대표, 구조조정 속 『아키에이지 크로니클』 개발·서비스 지속 약속\n- 부시로드×SBI 홀딩스 약 23억 엔 자본업무제휴 · 『콜 오브 듀티 MW4』 판매 5위권 정체\n- 금요일 게임 혜택: 에픽 『Sea of Stars: Sunset Edition』 무료 배포(12/26 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-191/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-25T06:12:45.801413"
     }
+  },
+  "email_delivery": {
+    "edition_num": "191",
+    "date": "2026-12-25",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-25T06:11:09.576482"
   }
 }
