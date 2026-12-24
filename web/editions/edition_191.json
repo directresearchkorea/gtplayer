@@ -1,0 +1,440 @@
+{
+  "num": "191",
+  "date": "2026-12-25",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-25",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_191.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Quiet internalization of AI vision technology in game studios alongside shifting blockbuster franchises, regulatory accountability, and emerging-market competition. Composition: On the left, a sleek luminous optical sensor prism and geometric neural lens scan stylized character silhouettes and glowing pixel blueprints inside a warm minimalist Japanese R&D studio; in the center, a soaring futuristic tactical soldier statue and a classic golden fantasy shield tower over a split digital arena where glowing emerald and crimson player streams collide; on the right, translucent holographic comic cards and miniature trading card monoliths float beside fortified server vaults guarded by crystalline shields. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "다이스 아크 v2.0 '저주받은 거목' (Dice Ark Ver. 2.0)",
+          "dev": "요이고시 스튜디오 (Yoigoshi Studio)",
+          "date": "12월 25일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "덱빌딩 로그라이트 보드게임 『다이스 아크』의 첫 대형 무료 업데이트가 12월 25일 오후 9시 스팀에 배포되어 가변형 보드 던전 '저주받은 거목', 신규 보스 5종·악마 변신·투기장 타임어택 랭킹을 추가합니다.",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786318",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "홀로라이브 드림즈 Ver. 1.3.100 (hololive Dreams)",
+          "dev": "퀄리아츠 / 커버 (QualiArts / COVER)",
+          "date": "12월 25일(금)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "자작 채보로 5가지 규칙 대전이 가능한 신규 모드 '버라이어티 배틀'과 정밀 판정 'PERFECT+'·테크니컬 달성률 기능이 12월 25일 적용되며, 26일부터 10일간 무료 10연 뽑기 이벤트가 이어집니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/022/G102284/20261224041/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "루미: 안개 속의 고양이 (Lumi: A Cat in the Mist)",
+          "dev": "코만도 판다 (Commando Panda)",
+          "date": "12월 25일(금)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "안개에 휩싸인 고향 마을에서 지붕과 수풀을 넘나들며 마법 부적으로 길 잃은 영혼들을 인도하고 위험을 피해 퍼즐을 풀어 나가는 고양이 어드벤처 게임이 12월 25일 스팀에 정식 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5288740/Lumi_A_Cat_in_the_Mist/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "라이덴 파이터즈 리믹스 컬렉션 (RAIDEN FIGHTERS REMIX COLLECTION)",
+          "dev": "모스 / H2 인터렉티브 (MOSS / H2 INTERACTIVE)",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "세이부 개발의 아케이드 종스크롤 슈팅 명작 『라이덴 파이터즈』 1·2·Jet 3부작을 묶은 스팀 컬렉션과 단품이 12월 24일 출시되었으며, 『라이덴 I·II·DX 컬렉션』 제작 결정 소식도 함께 발표되었습니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/070/G107007/20261224044/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "release",
+          "game": "비비드 월드 (Vivid World)",
+          "dev": "아소비즘 (Asobism)",
+          "date": "12월 24일(목)",
+          "platforms": [
+            "Switch 2",
+            "Switch"
+          ],
+          "color": "#10b981",
+          "note": "보석이 된 동료들을 수집·합성해 파티 시너지를 극대화하고 2인 온라인 협력 모드로 명계 던전을 공략하는 파티 구축형 로그라이크 RPG가 12월 24일 닌텐도 스위치 2와 스위치로 출시되었습니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/070/G107002/20261224032/",
+          "source_name": "4Gamer"
+        }
+      ],
+      "events": [
+        {
+          "name": "위프 2026 SOOP 리그 오브 레전드 리그 윈터 (SLL) 결승전",
+          "note": "칸(교톰사고)과 너구리(낙구리방범대)의 정상급 탑 라이너 맞대결 및 '하드 피어리스 밴픽'으로 치러지는 5판 3선승제 LoL 오리지널 e스포츠 결승전",
+          "venue": "서울 잠실 디엔(DN) 콜로세움",
+          "date": "2026-12-27",
+          "tag": "e스포츠",
+          "d_day_str": "D-2",
+          "website": "https://www.gamemeca.com/view.php?gid=1786333"
+        },
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-21",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "ma",
+          "tag": "인수·AI",
+          "title": "닌텐도, AI 이미지 인식 기업 'PUX' 지분 70%로 확대해 연결 자회사화 발표 (2027년 4월 편입)",
+          "source": "4Gamer",
+          "time": "2026-12-24",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/999/G999905/20261224026/"
+        },
+        {
+          "category": "issue",
+          "tag": "규제·환불",
+          "title": "미국 FTC, 에픽게임즈 『포트나이트』 다크 패턴·COPPA 합의 후속으로 이용자에 4,800만 달러 추가 환불 집행",
+          "source": "PC Gamer",
+          "time": "2026-12-24",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+        },
+        {
+          "category": "issue",
+          "tag": "개발·AI",
+          "title": "클리프 블레진스키 \"게임업계 AI는 할리우드의 오젬픽 같다…대다수가 쓰면서도 비난 두려워 숨기는 중\"",
+          "source": "PC Gamer",
+          "time": "2026-12-23",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/"
+        },
+        {
+          "category": "issue",
+          "tag": "시장·경쟁",
+          "title": "크래프톤 『배틀그라운드 모바일 인디아(BGMI)』, 가레나 『프리파이어』 2종에 밀려 인도 구글 플레이 매출 3위",
+          "source": "인벤",
+          "time": "2026-12-24",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324951"
+        },
+        {
+          "category": "issue",
+          "tag": "개발·경영",
+          "title": "엑스엘게임즈 최관호 대표, 구조조정 속 \"『아키에이지 크로니클』 개발·서비스 계속 이어가겠다\" 직접 약속",
+          "source": "인벤",
+          "time": "2026-12-24",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324944"
+        },
+        {
+          "category": "ma",
+          "tag": "투자·제휴",
+          "title": "부시로드, SBI 홀딩스와 자본업무제휴 체결…약 23억 엔 조달해 영문판 TCG 증산·대회 인프라 투입",
+          "source": "4Gamer",
+          "time": "2026-12-24",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/999/G999905/20261224042/"
+        },
+        {
+          "category": "issue",
+          "tag": "판매·차트",
+          "title": "액티비전 \"『콜 오브 듀티: 모던 워페어 4』 전년 대비 의미 있는 성장\" 자평에도 2년 연속 연간 판매 5위권 정체",
+          "source": "IGN India",
+          "time": "2026-12-24",
+          "country": "IN",
+          "article_url": "https://in.ign.com/call-of-duty-2025-unofficial-name/280329/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-t"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "보이지 않는 AI 인프라의 조용한 장악과 대형 프랜차이즈·플랫폼의 생존 방정식",
+      "intro": "닌텐도가 AI 이미지 인식 전문 기업 PUX의 지분을 70%까지 끌어올려 연결 자회사로 편입하기로 한 가운데, 클리프 블레진스키는 게임업계의 생성형 AI 활용을 '모두가 쓰지만 아무도 인정하지 않는 할리우드의 오젬픽'에 빗대며 산업 전반의 인식 괴리를 꼬집었습니다. 한편 미국 정부가 에픽게임즈 『포트나이트』 이용자에게 4,800만 달러 규모의 추가 환불금을 지급하고, 크래프톤 『BGMI』·액티비전 『콜 오브 듀티』·엑스엘게임즈 『아키에이지 크로니클』·부시로드까지 각자의 전선에서 구조적 시험대에 오르면서, 연말 게임 산업은 '기술 내재화'와 '신뢰·수익 모델 재정비'라는 두 과제를 동시에 마주하고 있습니다.",
+      "points": "AI를 둘러싼 '공식적 신중론'과 '물밑 내재화'의 대비가 선명해지고 있습니다. 닌텐도가 2027년 4월 1일부로 파나소닉 사내벤처 출신 소프트웨어 개발사 PUX의 지분율을 49.22%에서 70%로 높여 연결 자회사로 편입하기로 한 결정이 대표적입니다. PUX는 과거 『포켓몬스터 X·Y』에 안면 인식 엔진 'FaceU'를, 『메이드 인 와리오 고저스』에 손글씨 인식 엔진 '라쿠히라'를 공급해 온 핵심 기술 파트너로, 이번 편입은 센싱·비전 기반 AI 역량을 그룹 내부 개발·검증 파이프라인에 직접 흡수하려는 실리적 행보입니다. 반면 『기어스 오브 워』의 아버지 클리프 블레진스키가 최근 \"25년 넘게 업계에 몸담으며 아는 대다수 개발자가 어떤 형태로든 AI를 활용하면서도, 『클레르 옵스퀴르: 33 원정대』가 초기 임시 아트로 인디 게임 어워드 수상을 박탈당한 '주홍글씨' 사례 때문에 이를 숨기고 있다\"고 지적한 대목은, 기술 도입 속도와 이용자 정서 사이의 간극이 여전히 산업의 뇌관임을 보여줍니다.\n\n동시에 규제 책임, 신흥 시장 점유율, 조직 지속 가능성이라는 현실적 시험대도 거세지고 있습니다. 미국 연방거래위원회(FTC)는 2022년 5억 2,000만 달러 합의의 후속 조치로 『포트나이트』 이용자들에게 4,800만 달러 이상의 추가 환불금을 집행하며 다크 패턴과 미성년자 결제 설계의 장기 리스크를 다시 일깨웠습니다. 흥행 공식이 흔들리는 현장도 포착됩니다. 2009년부터 2024년까지 연간 판매 1·2위를 놓치지 않던 『콜 오브 듀티』는 지난해 『블랙 옵스 7』에 이어 올해 『모던 워페어 4』마저 호평 속에 『GTA 6』·『젤다의 전설: 시간의 오카리나』 리메이크 등에 밀려 5위권에 머무르며 절대 강자의 위상이 흔들리고 있습니다. 인도에서는 4년 만에 현지 전용판으로 복귀한 가레나 『프리파이어 인디아』가 『프리파이어 맥스』와 나란히 구글 플레이 매출 1·2위를 휩쓸며 크래프톤 『BGMI』를 3위로 밀어냈습니다. 국내에서는 엑스엘게임즈 최관호 대표가 얼리 액세스 판매 부진에 따른 구조조정을 직접 설명하며 『아키에이지 크로니클』의 개발 지속과 소규모 플레이 보완을 약속했고, 일본 부시로드는 SBI 홀딩스와의 자본업무제휴로 약 23억 엔을 조달해 영문판 TCG 증산과 대회 플랫폼 고도화에 나섰습니다.\n\n**결국 2027년을 앞둔 게임 산업의 승부처는 화려한 수사보다 '검증된 기술 내재화, 투명한 거버넌스, 현지 맞춤형 실행력'으로 좁혀지고 있습니다.** 크래프톤이 용량을 65% 줄인 경량판 『BGMI 에어』로 인도 저사양 기기 이용자 확보에 나서고, 엑스엘게임즈가 구조조정 이후 이용자 소통 복원을 최우선 과제로 내건 것처럼, 기술의 과시보다 실제 이용자 접점의 마찰을 줄이고 장기적 신뢰를 지켜내는 조직이 다음 사이클의 주도권을 확보하게 될 것입니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": true,
+      "title": "Sea of Stars: Sunset Edition",
+      "url": "https://store.epicgames.com/ko/p/sea-of-stars-sunset-edition-c9cf97",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+      "comment": "🎁 **이번 주 에픽 무료 배포**: **Sea of Stars: Sunset Edition** (2026-12-26 01:00 KST까지)\n90년대 클래식 감성을 현대적으로 재해석한 사보타주 스튜디오의 호평 턴제 RPG입니다. 태양과 달의 힘을 다루는 두 지점의 아이들이 연금술사 플레시맨서에 맞서는 감동적인 모험과 타이밍 액션 전투를 지금 무료로 소장하세요!\n⏭️ **Next Week**: 에픽 연말 홀리데이 세일 **미스터리 게임 #10**이 12월 26일 01:00 KST에 새롭게 공개됩니다!\n\n🔥 **스팀 겨울 할인 추천**: 락스타 게임즈의 방대한 서부 오픈월드 액션 어드벤처 『Red Dead Redemption 2』가 75% 역대급 할인 중이니 아서 모건의 서사시를 놓치지 마세요! (2027-01-05 03:00 KST까지)",
+      "steam_deal": {
+        "type": "deal",
+        "name": "Red Dead Redemption 2",
+        "app_id": 1174180,
+        "url": "https://store.steampowered.com/app/1174180",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+        "discount_percent": 75,
+        "original_price": 7300000,
+        "final_price": 1825000,
+        "end_date": "2027-01-05 03:00"
+      },
+      "epic_current": [
+        {
+          "title": "Sea of Stars: Sunset Edition",
+          "description": "Sea of Stars: Sunset Edition",
+          "url": "https://store.epicgames.com/ko/p/sea-of-stars-sunset-edition-c9cf97",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+          "end_date": "2026-12-26 01:00"
+        }
+      ],
+      "epic_upcoming": [
+        {
+          "title": "Mystery Game 10 - Holiday Sale 2026",
+          "description": "Mystery Game 10 - Holiday Sale 2026",
+          "url": "https://store.epicgames.com/ko/p/[]",
+          "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+          "start_date": "2026-12-26 01:00"
+        }
+      ],
+      "epic_discounted": []
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Dice Ark Ver. 2.0: The Cursed Great Tree",
+        "releases.0.note": "Yoigoshi Studio's deckbuilding roguelite board game rolls out its first major free update, Ver. 2.0 'The Cursed Great Tree,' on Steam on December 25, adding a dynamic branching board dungeon, five new bosses, demon transformations, and arena time-attack rankings.",
+        "releases.0.dev": "Yoigoshi Studio",
+        "releases.1.game": "hololive Dreams Ver. 1.3.100",
+        "releases.1.note": "Launching December 25, the major update introduces the five-rule PvP mode 'Variety Battle' supporting custom user charts alongside 'PERFECT+' timing and Technical Achievement rate, followed by 10 days of free 10-pull gacha starting December 26.",
+        "releases.1.dev": "QualiArts / COVER",
+        "releases.2.game": "Lumi: A Cat in the Mist",
+        "releases.2.note": "A feline puzzle-adventure where players scramble across rooftops and bushes in a mist-shrouded village, guiding lost spirits to peace with a magic amulet while evading dangers, launches on Steam on December 25.",
+        "releases.2.dev": "Commando Panda",
+        "releases.3.game": "RAIDEN FIGHTERS REMIX COLLECTION",
+        "releases.3.note": "Collecting the classic Seibu Kaihatsu vertical-scrolling arcade shooter trilogy (Raiden Fighters, 2, and Jet), the Steam bundle and standalone releases launched December 24 alongside the announcement of 'Raiden I·II·DX COLLECTION.'",
+        "releases.3.dev": "MOSS / H2 INTERACTIVE",
+        "releases.4.game": "Vivid World",
+        "releases.4.note": "Asobism's party-building roguelike RPG, where players collect and merge jewel-transformed allies for two-player online co-op runs through underworld dungeons, launched on Nintendo Switch 2 and Switch on December 24.",
+        "releases.4.dev": "Asobism",
+        "events.0.name": "Whiff 2026 SOOP LoL League Winter (SLL) Finals",
+        "events.0.note": "Best-of-five Hard Fearless Draft League of Legends finals featuring a marquee top-lane clash between Khan and Nuguri",
+        "events.0.venue": "Jamsil DN Colosseum, Seoul, South Korea",
+        "events.1.name": "Taipei Game Show 2027",
+        "events.1.note": "Major Asian offline game exhibition featuring B2C/B2B showcases, Indie Game Awards, and the Asia Pacific Game Summit",
+        "events.1.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Nintendo to Raise Stake in AI Image-Recognition Firm PUX to 70% as Consolidated Subsidiary by April 2027",
+        "items.0.source": "4Gamer",
+        "items.0.time": "2026-12-24",
+        "items.1.title": "US FTC Sends Another $48M in Fortnite Refunds to Players Under Epic Games Dark Patterns & COPPA Settlement",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-24",
+        "items.2.title": "Cliff Bleszinski Likens AI in Video Games to Ozempic in Hollywood: 'Everyone's Doing It, No One Is Admitting It'",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-23",
+        "items.3.title": "Krafton's BGMI Drops to #3 on Google Play India Grossing Behind Garena's Free Fire Max and Free Fire India",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-24",
+        "items.4.title": "XLGAMES CEO Choi Kwan-ho Pledges Continued Development of ArcheAge Chronicles Amid Restructuring",
+        "items.4.source": "Inven",
+        "items.4.time": "2026-12-24",
+        "items.5.title": "Bushiroad Forms Capital Alliance With SBI Holdings, Raising ¥2.3B for English TCG Expansion and Tournament Tech",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-24",
+        "items.6.title": "Activision Touts 'Meaningful' YoY Growth for Call of Duty: Modern Warfare 4, Yet Franchise Remains Stuck at #5",
+        "items.6.source": "IGN India",
+        "items.6.time": "2026-12-24"
+      },
+      "drk": {
+        "title": "Quiet AI Infrastructure Consolidation and the Survival Equation for Legacy Franchises and Platforms",
+        "intro": "As Nintendo moves to lift its stake in AI image-recognition specialist PUX to 70% as a consolidated subsidiary, Cliff Bleszinski compared generative AI in games to Ozempic in Hollywood—used everywhere yet rarely admitted. Meanwhile, $48 million in fresh US government refunds for Fortnite players, heightened competition for Krafton's BGMI and Activision's Call of Duty, XLGAMES' restructuring pledge on ArcheAge Chronicles, and Bushiroad's capital alliance show an industry simultaneously tested on technical internalization and stakeholder trust.",
+        "points": "The contrast between public hesitation and quiet technical internalization around AI is growing sharper. Nintendo's decision to raise its stake in Panasonic spin-off PUX from 49.22% to 70% effective April 1, 2027 brings a longtime partner—provider of the FaceU facial engine for Pokémon X & Y and RakuHira handwriting recognition for WarioWare Gold—directly into its consolidated software and verification pipeline. Conversely, Gears of War creator Cliff Bleszinski observed that nearly every developer he knows is using AI in some form while hiding it out of fear of backlash, pointing to Clair Obscur: Expedition 33 losing an Indie Game Award over early placeholder art as a modern 'scarlet letter' warning.\n\nAt the same time, regulatory accountability, regional rivalry, and organizational resilience are putting major players to the test. The US FTC's latest $48 million payout to Fortnite players—part of Epic's $520 million settlement from 2022—underscores the lasting financial and reputational cost of dark patterns and weak parental safeguards. On the sales charts, Call of Duty—which ranked #1 or #2 every year from 2009 to 2024—finds Modern Warfare 4 sitting at #5 behind GTA 6, NBA 2K27, Resident Evil Requiem, and Zelda: Ocarina of Time remake despite strong campaign reviews. In India, Garena's newly returned Free Fire India joined Free Fire Max atop Google Play grossing to push Krafton's BGMI down to #3, prompting Krafton's push into low-spec devices with the 65%-smaller BGMI Air. In Korea, XLGAMES CEO Choi Kwan-ho openly addressed restructuring caused by sluggish Early Access sales while committing to sustain ArcheAge Chronicles and improve small-group accessibility, whereas in Japan Bushiroad secured roughly ¥2.3 billion from SBI Holdings to scale English TCG production and its Bushinavi tournament system.\n\n**Heading into 2027, competitive advantage belongs less to loud tech slogans than to proven R&D internalization, transparent governance, and localized execution.** Whether shrinking client footprints to reach emerging-market hardware or rebuilding player trust after painful studio restructuring, the organizations that remove friction at real player touchpoints will lead the next cycle."
+      },
+      "epic": {
+        "comment": "🎁 **Epic Free Game This Week**: **Sea of Stars: Sunset Edition** (Until December 25, 16:00 UTC)\nSabotage Studio's acclaimed turn-based RPG reimagines 90s classics with gorgeous pixel art, timed-hit combat, and the journey of two Solstice Warriors against the Fleshmancer—claim it free to keep!\n⏭️ **Next Week**: Epic's **Holiday Sale Mystery Game #10** unlocks starting December 25, 16:00 UTC!\n\n🔥 **Steam Winter Sale Pick**: Rockstar Games' sprawling Western open-world epic Red Dead Redemption 2 is 75% off—don't miss Arthur Morgan's unforgettable saga! (Until January 4, 2027, 18:00 UTC)"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "ダイスアーク（Dice Ark）Ver.2.0「呪われた大樹」",
+        "releases.0.note": "宵越スタジオのデッキ構築ローグライト・ボードゲーム初の大型無料アップデートが12月25日21時（JST）にSteamで配信され、可変ボード型ダンジョンや新ボス5体、悪魔変身、闘技場タイムアタックランキングが追加されます。",
+        "releases.0.dev": "宵越スタジオ（Yoigoshi Studio）",
+        "releases.1.game": "hololive Dreams Ver.1.3.100",
+        "releases.1.note": "12月25日の大型アップデートで自作譜面による5ルール対戦モード「バラエティバトル」や「PERFECT+」判定・テクニカル達成率が実装され、26日からは10日連続無料10連ガチャ企画も開催されます。",
+        "releases.1.dev": "QualiArts / カバー",
+        "releases.2.game": "Lumi: A Cat in the Mist",
+        "releases.2.note": "霧に包まれた村で屋根や茂みを駆け巡り、魔法のお守りを頼りに迷える魂を導きながらパズルを解く猫のアドベンチャーゲームが12月25日にSteamで発売されます。",
+        "releases.2.dev": "Commando Panda",
+        "releases.3.game": "RAIDEN FIGHTERS REMIX COLLECTION",
+        "releases.3.note": "セイブ開発の名作縦スクロールSTG『ライデンファイターズ』3部作をまとめたSteam版コレクション＆単品が12月24日に発売され、『雷電I・II・DX COLLECTION』の制作決定も発表されました。",
+        "releases.3.dev": "モス / H2 INTERACTIVE",
+        "releases.4.game": "Vivid World",
+        "releases.4.note": "宝石となった仲間を集めて合体させ、2人オンライン協力プレイで冥界ダンジョンに挑むアソビズムのパーティ構築型ローグライクRPGが12月24日にNintendo Switch 2およびSwitch向けに発売されました。",
+        "releases.4.dev": "アソビズム",
+        "events.0.name": "Whiff 2026 SOOP LoLリーグ・ウィンター（SLL）決勝戦",
+        "events.0.note": "Khan選手とNuguri選手のトップレーナー対決と「ハード・フィアレス・ドラフト」方式で争われる5戦3勝制のLeague of Legends公式決勝戦",
+        "events.0.venue": "韓国ソウル・蚕室DNコロシアム",
+        "events.1.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.1.note": "B2C・B2B展示やインディーゲームアワード、アジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム展示会",
+        "events.1.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "任天堂、AI画像認識技術を持つPUXの持株比率を70％へ引き上げ2027年4月に連結子会社化",
+        "items.0.source": "4Gamer",
+        "items.0.time": "2026-12-24",
+        "items.1.title": "米FTC、Epic Games『フォートナイト』ダークパターン・COPPA和解に基づきプレイヤーへ4,800万ドルを追加返金",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-24",
+        "items.2.title": "クリフ・ブレジンスキー氏「ゲーム業界のAIはハリウッドのオゼンピックと同じ…皆使っているのに認めない」",
+        "items.2.source": "PC Gamer",
+        "items.2.time": "2026-12-23",
+        "items.3.title": "KRAFTON『BGMI』、Garena『Free Fire』2作に押されインドGoogle Playゲーム売上ランキング3位に",
+        "items.3.source": "Inven",
+        "items.3.time": "2026-12-24",
+        "items.4.title": "XLGAMESチェ・グァンホ代表、リストラの中でも『ArcheAge Chronicles』の開発・サービス継続を約束",
+        "items.4.source": "Inven",
+        "items.4.time": "2026-12-24",
+        "items.5.title": "ブシロード、SBIホールディングスと資本業務提携…約23億円を調達し英語版TCG増産や大会基盤を強化",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-24",
+        "items.6.title": "Activision「『CoD: Modern Warfare 4』は前年比で有意な成長」と強調も、年間売上チャートでは2年連続5位圏に停滞",
+        "items.6.source": "IGN India",
+        "items.6.time": "2026-12-24"
+      },
+      "drk": {
+        "title": "水面下で進むAI基盤の内製化と、大型IP・プラットフォームに突き付けられた生存の方程式",
+        "intro": "任天堂がAI画像認識を手掛けるPUXの持株比率を70％へ引き上げ連結子会社化を決めた一方、クリフ・ブレジンスキー氏はゲーム業界の生成AI活用を「誰もが使いながら公言を避けるハリウッドのオゼンピック」になぞらえ、現場と世論のギャップを指摘しました。米国での『フォートナイト』4,800万ドル追加返金や『BGMI』『Call of Duty』の競争激化、XLGAMESの立て直し、ブシロードの資本提携まで、年末の業界は技術の内製化と信頼・収益構造の再設計という二つの試練に直面しています。",
+        "points": "AIを巡る「表向きの慎重姿勢」と「裏での実利的な内製化」のコントラストが鮮明になっています。任天堂が2027年4月1日付でパナソニック社内ベンチャー発のPUXへの出資比率を49.22％から70％に引き上げ連結子会社化する動きはその象徴です。同社はこれまで『ポケットモンスター X・Y』の画像認識エンジン「FaceU」や『メイド イン ワリオ ゴージャス』の手書き文字認識「楽ひら」などを提供してきた技術パートナーであり、センシングや画像認識といった基盤AIをグループ内部の開発・検証体制へ深く組み込む狙いがうかがえます。対照的に『Gears of War』生みの親であるクリフ・ブレジンスキー氏は、業界で知る開発者の大多数が何らかの形でAIを活用しつつも、『Clair Obscur: Expedition 33』が初期プレースホルダー素材を理由に賞を取り消されたような「緋文字」的批判を恐れて沈黙していると指摘しており、開発現場とユーザー感情の溝が依然として深いことを浮き彫りにしました。\n\n同時に、規制遵守や地域市場でのシェア防衛、組織の持続可能性を巡る圧力も強まっています。米連邦取引委員会（FTC）が2022年の5億2,000万ドル和解の一環として『フォートナイト』利用者に4,800万ドル超を追加返金した件は、ダークパターンや未成年者課金の設計不備が長期的な財務・信用リスクとなる現実を示しています。市場競争の地図も塗り替わりつつあり、2009年から2024年まで年間売上1・2位の常連だった『Call of Duty』は、『Black Ops 7』に続き高評価の『Modern Warfare 4』でも『GTA 6』や『ゼルダの伝説 時のオカリナ』リメイクの後塵を拝し5位圏に留まりました。インドでは現地専用版として4年ぶりに復帰したGarena『Free Fire India』が『Free Fire Max』と並び売上1・2位を独占し、KRAFTON『BGMI』を3位へ押し下げています。韓国ではXLGAMESのチェ・グァンホ代表がアーリーアクセス販売不振によるリストラを認めたうえで『ArcheAge Chronicles』の開発継続と少人数プレイ改善を約束し、日本ではブシロードがSBIホールディングスとの提携で調達した約23億円を英語版TCG増産と「ブシナビ」強化へ投じます。\n\n**結局のところ、2027年に向けた勝敗を分けるのは派手な技術スローガンではなく、「確実な技術内製化・透明なガバナンス・地域密着の実行力」に集約されます。** KRAFTONが容量を65％削減した軽量版『BGMI Air』で新興国の低スペック端末層を取り込み、XLGAMESが痛みを伴う再編後にユーザーとの対話再建を掲げたように、実際のプレイ体験の摩擦を減らし長期的な信頼を守り抜く企業こそが次のサイクルの主導権を握るでしょう。"
+      },
+      "epic": {
+        "comment": "🎁 **今週のEpic無料配布**: **Sea of Stars: Sunset Edition**（2026年12月26日 01:00 JSTまで）\n90年代の名作RPGへのオマージュを現代の表現力で磨き上げたSabotage Studioのターン制RPGです。太陽と月の力を操る2人の至点の子が繰り広げる壮大な冒険とタイミングアクション戦闘を、この機会にぜひ無料で入手しましょう！\n⏭️ **来週の予告**: Epicホリデーセールの**ミステリーゲーム第10弾**が12月26日 01:00 JSTより解禁されます！\n\n🔥 **Steamウィンターセール注目作**: Rockstar Gamesの重厚な西部劇オープンワールド・アクション『Red Dead Redemption 2』が75％オフの特別価格で配信中！（2027年1月5日 03:00 JSTまで）"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "닌텐도 AI 기업 PUX 자회사화 & 블레진스키 '게임계 AI=오젬픽', 포트나이트 4,800만 달러 환불 ⚡",
+    "en": "Nintendo Acquires AI Firm PUX, Cliff Bleszinski's AI 'Ozempic' Remark & $48M Fortnite Refunds ⚡",
+    "ja": "任天堂がAI企業PUXを連結子会社化＆ブレジンスキー氏の「ゲーム業界AI＝オゼンピック」発言、フォートナイト4,800万ドル追加返金 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "닌텐도가 AI 이미지 인식 기업 PUX를 연결 자회사로 편입하는 가운데 클리프 블레진스키는 게임업계 AI를 '할리우드의 오젬픽'에 비유했고, 미국 FTC는 포트나이트 이용자에게 4,800만 달러 추가 환불을 집행했습니다! 🎮⚡\nhttps://www.gtplayer.net/edition-191/\n#닌텐도 #게임AI #포트나이트 #크래프톤 #게임산업 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 25일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 닌텐도 AI 이미지 인식 기업 'PUX' 자회사화 · 미국 FTC 『포트나이트』 4,800만 달러 추가 환불 · 클리프 블레진스키 \"게임계 AI=오젬픽\" · 크래프톤 『BGMI』 인도 매출 3위 · 엑스엘게임즈 『아키에이지 크로니클』 개발 지속 약속 · 부시로드×SBI 약 23억 엔 제휴 · 『콜 오브 듀티 MW4』 판매 5위권 정체\n📅 [출시·업데이트] 다이스 아크 v2.0 · 홀로라이브 드림즈 Ver.1.3.100 · 루미: 안개 속의 고양이 · 라이덴 파이터즈 리믹스 컬렉션 · 비비드 월드\n✍️ [인사이트] 보이지 않는 AI 인프라의 조용한 장악과 대형 프랜차이즈·플랫폼의 생존 방정식\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #닌텐도 #게임AI #포트나이트 #에픽게임즈 #크래프톤 #배틀그라운드모바일 #아키에이지크로니클 #콜오브듀티 #부시로드 #다이스아크 #홀로라이브드림즈 #라이덴파이터즈 #비비드월드 #스팀게임 #게임산업 #GTPlayer",
+          "posted": false
+        }
+      },
+      "freegames_results": {
+        "caption": "12월 25일 🎁 놓치면 손해인 이번 주 무료 게임 소식!\n\n에픽게임즈 스토어에서 호평의 턴제 RPG Sea of Stars: Sunset Edition이 12월 26일 새벽 1시(KST)까지 무료로 배포됩니다! 90년대 클래식 감성과 전략적인 타이밍 전투를 지금 바로 라이브러리에 영구 소장하세요 ✨\n\n또한 12월 26일 새벽 1시에는 에픽 홀리데이 세일 미스터리 게임 #10이 새롭게 공개되며, 스팀 겨울 할인에서는 락스타 게임즈의 걸작 오픈월드 Red Dead Redemption 2가 75% 파격 할인 중이니(1월 5일 새벽 3시까지) 연말 연휴 명작 플레이 기회를 놓치지 마세요! 🔥\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀할인 #스팀겨울할인 #SeaofStars #씨오브스타즈 #레데리2 #레드데드리뎀션2 #게임추천 #인디게임 #RPG추천 #오픈월드게임 #연말게임 #크리스마스게임 #PC게임 #스팀게임추천 #게임뉴스 #게임소식 #게이머 #GTPlayer"
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "보이지 않는 AI 인프라의 조용한 장악과 대형 프랜차이즈·플랫폼의 생존 방정식 ⚡\n\n닌텐도가 파나소닉 사내벤처 출신 AI 이미지 인식 기업 'PUX'의 지분을 70%로 끌어올려 2027년 4월 연결 자회사로 편입합니다. 『포켓몬스터 X·Y』의 'FaceU'와 『메이드 인 와리오 고저스』의 손글씨 인식 기술을 제공해 온 핵심 파트너를 내부 파이프라인으로 흡수하는 실리적 행보입니다. 반면 클리프 블레진스키는 게임업계의 생성형 AI 활용을 '모두가 쓰지만 아무도 인정하지 않는 할리우드의 오젬픽'에 빗대며 기술 도입 속도와 이용자 수용성 사이의 깊은 간극을 짚었습니다.\n\n한편 미국 FTC는 다크 패턴 및 COPPA 합의 후속으로 『포트나이트』 이용자에게 4,800만 달러 이상의 추가 환불을 집행했고, 인도에서는 『프리파이어 인디아』의 복귀로 크래프톤 『BGMI』가 매출 3위로 내려오며 경량판 『BGMI 에어』로 맞불을 놓고 있습니다. 『콜 오브 듀티: 모던 워페어 4』의 연간 5위권 정체와 엑스엘게임즈의 『아키에이지 크로니클』 구조조정·개발 지속 선언, 부시로드와 SBI 홀딩스의 약 23억 엔 규모 TCG 제휴까지, 2027년을 앞둔 게임 산업은 결국 기술 내재화와 거버넌스·현지 실행력에서 승부가 갈리고 있습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 신작 캘린더, 에픽·스팀 연말 혜택, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #닌텐도 #게임AI #포트나이트 #크래프톤 #콜오브듀티 #아키에이지크로니클 #부시로드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-191/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 닌텐도가 AI 이미지 인식 기업 'PUX'를 연결 자회사로 편입하고, 미국 FTC가 『포트나이트』 이용자에게 4,800만 달러 추가 환불금을 지급했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 닌텐도, AI 이미지 인식 기업 PUX 지분 70%로 확대해 2027년 4월 자회사 편입\n- 미국 FTC, 에픽게임즈 합의 후속으로 『포트나이트』 이용자에 4,800만 달러 추가 환불 집행\n- 클리프 블레진스키 \"게임업계 AI는 할리우드의 오젬픽…대다수 사용하지만 비난 두려워 숨겨\"\n- 크래프톤 『BGMI』, 가레나 『프리파이어』 2종에 밀려 인도 구글 플레이 매출 3위\n- 엑스엘게임즈 최관호 대표, 구조조정 속 『아키에이지 크로니클』 개발·서비스 지속 약속\n- 부시로드×SBI 홀딩스 약 23억 엔 자본업무제휴 · 『콜 오브 듀티 MW4』 판매 5위권 정체\n- 금요일 게임 혜택: 에픽 『Sea of Stars: Sunset Edition』 무료 배포(12/26 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 오늘의 신작 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-191/"
+      }
+    }
+  }
+}
