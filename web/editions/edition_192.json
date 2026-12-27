@@ -388,22 +388,67 @@
             "web/instagram/edition_192/card_calendar.png",
             "web/instagram/edition_192/card_drk.png"
           ],
-          "posted": false
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-28T06:10:58.926503"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "AI의 두 얼굴과 플랫폼 신뢰의 청구서: 창작·공정성·안전의 기준선이 재편된다 ⚡\n\n연말 게임 산업이 AI 기술의 양면성과 플랫폼 신뢰라는 시험대에 올랐습니다. 『킹덤 컴』 원작자 다니엘 바브라가 약 1,000달러로 제작한 AI 1인 오픈월드 프로토타입을 공개하며 \"AI를 외면하는 개발자는 도태될 것\"이라고 발언해 거센 찬반 논쟁이 일었습니다. 같은 시기 사이게임즈는 시각 AI 부정행위에 대응해 2027년 『섀도우버스 월즈 비욘드』 공식 대회 규정에서 온라인 세계대회 진출을 폐지하고 예선부터 손동작·화면 촬영을 의무화했습니다.\n\n플랫폼 사업자의 책임과 투자 경쟁도 한층 치열해졌습니다. 로블록스는 미국 텍사스주 아동 안전 소송에서 7,500만 달러(약 1,003억 원) 지급과 연령 확인·채팅 제한 등 5년간의 외부 점검에 합의했고, SOOP은 2027년 창작자·이벤트 지원을 120억 원으로 확대하며 AI 매니저와 4화면 멀티뷰 도입을 예고했습니다. 나고시 토시히로 대표의 스튜디오 해산 후 첫 영상 출연, 『명일방주: 엔드필드』 2.0 공장 시스템 개편, 『VRChat』의 스팀 동시 접속자 8만 9,979명 신기록까지 오늘의 핵심 이슈를 정리했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 연말 신작·업데이트 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #로블록스 #섀도우버스 #게임AI #e스포츠 #SOOP #명일방주엔드필드 #VRChat #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-192/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-192/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543061008731463680/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-28.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Seon woo Lee님에게 1촌 신청",
+            "黄媛님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-28T06:12:10.367592"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 로블록스가 텍사스주 소송에서 7,500만 달러(약 1,003억 원) 합의를 결정하고, 사이게임즈가 AI 치트를 막기 위해 『섀도우버스 월즈 비욘드』 대회 예선 촬영을 의무화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 로블록스, 미 텍사스주 아동 안전 소송 7,500만 달러 합의…연령 확인·채팅 제한 5년간 이행\n- 사이게임즈, AI 부정행위 여파로 『섀도우버스 월즈 비욘드』 2027년 예선 손·화면 촬영 의무화\n- 『킹덤 컴』 원작자 다니엘 바브라, 1,000달러 AI 1인 오픈월드 공개 후 \"AI 외면 시 도태\" 논란\n- SOOP, 2027년 콘텐츠·이벤트 지원 120억 원 확대 및 AI 매니저·4화면 멀티뷰 도입 예고\n- 나고시 토시히로, 스튜디오 해산 후 첫 영상 출연서 『GANG OF DRAGON』 아쉬움 속 재도약 시사\n- 『명일방주: 엔드필드』 2.0 개편 청사진 & 『VRChat』 출시 10년 만에 스팀 동시 접속 8만 9,979명 신기록\n- 이번 주 주목 신작·업데이트: 『빌린 빛(Borrowed Glow)』, 『WHAT THE BOOM AM I?』, 『스워 랫』, 『론 시티』, 『승리의 여신: 니케』 신년 이벤트\n\n🎮 레딧 3.1만 추천 '가족 식사 중 와우(WoW) 켜는 아빠' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-192/"
-      }
+        "text": "🔥 로블록스가 텍사스주 소송에서 7,500만 달러(약 1,003억 원) 합의를 결정하고, 사이게임즈가 AI 치트를 막기 위해 『섀도우버스 월즈 비욘드』 대회 예선 촬영을 의무화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 로블록스, 미 텍사스주 아동 안전 소송 7,500만 달러 합의…연령 확인·채팅 제한 5년간 이행\n- 사이게임즈, AI 부정행위 여파로 『섀도우버스 월즈 비욘드』 2027년 예선 손·화면 촬영 의무화\n- 『킹덤 컴』 원작자 다니엘 바브라, 1,000달러 AI 1인 오픈월드 공개 후 \"AI 외면 시 도태\" 논란\n- SOOP, 2027년 콘텐츠·이벤트 지원 120억 원 확대 및 AI 매니저·4화면 멀티뷰 도입 예고\n- 나고시 토시히로, 스튜디오 해산 후 첫 영상 출연서 『GANG OF DRAGON』 아쉬움 속 재도약 시사\n- 『명일방주: 엔드필드』 2.0 개편 청사진 & 『VRChat』 출시 10년 만에 스팀 동시 접속 8만 9,979명 신기록\n- 이번 주 주목 신작·업데이트: 『빌린 빛(Borrowed Glow)』, 『WHAT THE BOOM AM I?』, 『스워 랫』, 『론 시티』, 『승리의 여신: 니케』 신년 이벤트\n\n🎮 레딧 3.1만 추천 '가족 식사 중 와우(WoW) 켜는 아빠' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-192/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-28T06:12:17.392041"
     }
+  },
+  "email_delivery": {
+    "edition_num": "192",
+    "date": "2026-12-28",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-28T06:10:49.746979"
   }
 }
