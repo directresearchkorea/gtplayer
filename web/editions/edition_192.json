@@ -1,0 +1,409 @@
+{
+  "num": "192",
+  "date": "2026-12-28",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-28",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_192.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: The double-edged sword of AI in game development and esports integrity alongside platform child-safety accountability and resilient virtual communities. Composition: On the left, a glowing wireframe fantasy landscape emerges from floating algorithmic nodes while critics and creators look on across a luminous divide; in the center, a crystalline security shield and digital courtroom scale balance above futuristic trading-card holograms monitored by an overhead camera lens; on the right, vibrant holographic avatars gather inside a warm neon virtual plaza glowing under a winter night sky. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "빌린 빛 (Borrowed Glow)",
+          "dev": "Fluvilume",
+          "date": "12월 28일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "폭파 철거를 앞둔 폐공장 사택에서 손발전 랜턴이 비추는 원 안쪽만 20년 전 1999년의 기억으로 변하는 연출을 통해 4가지 엔딩의 진실을 추적하는 2.5D 서스펜스 내러티브 퍼즐 게임이 12월 28일 스팀에 출시됩니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98496",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "release",
+          "game": "WHAT THE BOOM AM I?",
+          "dev": "Good Mood Games",
+          "date": "12월 28일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "각자 이마에 붙은 단어를 예/아니오 질문으로 추리하고, 오답이 나올 때마다 폭탄 전선을 하나씩 잘라야 하는 2~8인 온라인 파티 게임이 12월 28일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5283140/WHAT_THE_BOOM_AM_I/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "스워 랫 (Sewer Rat)",
+          "dev": "Rattus Interactive",
+          "date": "12월 28일(월)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "로컬 화면 분할 멀티플레이를 지원하며 지하 하수도 속 쥐들의 은밀한 삶과 독특한 사회 구조를 탐험하는 인디 어드벤처 신작이 12월 28일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5471130/Sewer_Rat/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "론 시티 (Lone City)",
+          "dev": "YangYuanJie",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1·3인칭 시점을 오가며 폐허가 된 도시를 탐험해 물자를 모으고 좀비 및 변이 괴물에 맞서 싸우는 포스트 아포칼립스 오픈월드 생존 슈팅 게임이 12월 31일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3764180/Lone_City/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "승리의 여신: 니케 신년 업데이트 'FAIRY TALE'S END'",
+          "dev": "시프트업 (SHIFT UP)",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PC",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "12월 31일 풀 보이스 신년 스토리 이벤트 'FAIRY TALE'S END'와 기간 한정 '레이드 러시'가 시작되며, 1월 1일 0시부터 신규 니케 '도로시 : 갓데스' 픽업 및 최대 115회 이상 무료 모집 혜택이 이어집니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324966",
+          "source_name": "인벤"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-18",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "legal",
+          "tag": "규제·안전",
+          "title": "로블록스, 미 텍사스주 아동 안전 과장 홍보 소송서 7,500만 달러(약 1,003억 원) 합의…연령 확인·채팅 제한 5년간 이행",
+          "source": "인벤",
+          "time": "2026-12-26",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324956"
+        },
+        {
+          "category": "issue",
+          "tag": "e스포츠·AI",
+          "title": "사이게임즈, AI 부정행위 여파로 『섀도우버스 월즈 비욘드』 2027년 대회 전면 개편…예선부터 손·화면 촬영 의무화",
+          "source": "게임메카",
+          "time": "2026-12-26",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786394"
+        },
+        {
+          "category": "issue",
+          "tag": "개발·AI",
+          "title": "『킹덤 컴』 원작자 다니엘 바브라, 1,000달러 AI 1인 오픈월드 프로토타입 공개 후 팬 반발 속 \"AI 외면 개발자 도태\" 논란",
+          "source": "게임메카",
+          "time": "2026-12-27",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786427"
+        },
+        {
+          "category": "issue",
+          "tag": "플랫폼·투자",
+          "title": "SOOP, 2027년 콘텐츠·이벤트 지원 총 120억 원 확대…AI 매니저·4화면 멀티뷰·LCK 데이터 연동 모드 도입",
+          "source": "게임메카",
+          "time": "2026-12-26",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786422"
+        },
+        {
+          "category": "issue",
+          "tag": "스튜디오",
+          "title": "『용과 같이』 나고시 토시히로, 스튜디오 해산 후 첫 영상 출연…미출시작 『GANG OF DRAGON』 아쉬움 속 새 도전 시사",
+          "source": "Famitsu",
+          "time": "2026-12-27",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98738"
+        },
+        {
+          "category": "issue",
+          "tag": "라이브·개편",
+          "title": "하이퍼그리프·그리프라인, 『명일방주: 엔드필드』 2.0 청사진 공개…\"공장 자동화 피드백 반영해 진입장벽 완화·로도스 재합류\"",
+          "source": "IGN India",
+          "time": "2026-12-27",
+          "country": "IN",
+          "article_url": "https://in.ign.com/arknights-endfield/280380/arknights-endfield-20-devs-address-factory-feedback-rhodes-island-reunion-whats-next"
+        },
+        {
+          "category": "issue",
+          "tag": "커뮤니티",
+          "title": "『VRChat』, 출시 약 10년 만에 스팀 동시 접속자 8만 9,979명으로 역대 최고치 경신…연말 VR 기기 특수 입증",
+          "source": "PC Gamer",
+          "time": "2026-12-27",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "AI의 두 얼굴과 플랫폼 신뢰의 청구서: 창작·공정성·안전의 기준선이 재편된다",
+      "intro": "연말 게임 산업이 AI 기술의 양면성과 플랫폼 신뢰라는 거대한 시험대에 올랐습니다. 『킹덤 컴』 원작자 다니엘 바브라가 약 1,000달러로 제작한 AI 1인 오픈월드 프로토타입을 공개하며 업계의 거센 찬반 논쟁을 촉발한 가운데, 사이게임즈는 시각 AI 부정행위에 맞서 2027년 『섀도우버스 월즈 비욘드』 대회 예선부터 손과 화면 촬영을 의무화하는 초강수를 뒀습니다. 여기에 로블록스의 7,500만 달러 아동 안전 소송 합의, SOOP의 120억 원 규모 창작자·AI 투자, 나고시 스튜디오 해산 이후의 행보, 『명일방주: 엔드필드』 2.0 개편과 『VRChat』 역대 최고 동시 접속 기록까지 더해지며 게임 산업의 지속 가능성을 가르는 새로운 기준선이 선명해지고 있습니다.",
+      "points": "생성형 AI가 개발 생산성의 혁신 도구를 넘어 '창작 윤리'와 '경기 공정성'을 동시에 뒤흔드는 변수로 부상했습니다. 과거 수작업 고증과 장인 정신을 강조해 온 다니엘 바브라는 언리얼 마켓플레이스 '팹(FAB)' 에셋과 AI 크레딧 약 1,000달러만으로 3㎢ 규모 오픈월드 프로토타입을 하룻밤 만에 구현했다고 밝히며 \"AI를 외면하는 개발자는 도태될 것\"이라고 주장해 기존 팬층의 강한 반발을 샀습니다. 같은 시기 사이게임즈는 대만 이용자의 시각 AI 기반 랭킹 1위 독식 사건 이후 2027년 『섀도우버스 월즈 비욘드』 공식 대회 규정을 전면 개편해, 온라인 세계대회(WGP) 진출 경로를 폐쇄하고 예선 참가자에게 삼각대 카메라로 손동작과 화면을 함께 촬영·제출하도록 의무화했습니다. 메모리 변조 없이 화면만 인식하는 차세대 AI 치트가 확산되면서, 디지털 카드 게임의 경쟁 무결성을 지키기 위해 오프라인 검증과 물리적 촬영이라는 고전적 안전장치로 회귀할 수밖에 없는 역설이 드러난 셈입니다.\n\n플랫폼 사업자에게는 '이용자 안전'과 '생태계 투자'에 대한 더욱 구체적인 책임이 요구되고 있습니다. 로블록스는 아동 안전 기능 과장 홍보를 문제 삼은 미국 텍사스주 소송에서 법적 책임은 부인하면서도 7,500만 달러(약 1,003억 원)를 5차례에 걸쳐 분할 지급하기로 합의했습니다. 이번 합의는 단순 벌금을 넘어 연령 확인 미완료 계정의 채팅 전면 차단, 미성년 신고 결과 고지 의무화, 5년간 외부 점검 수용 등 촘촘한 규제 이행을 강제해 향후 글로벌 UGC 플랫폼의 안전 기준을 한층 끌어올릴 전망입니다. 반면 국내 스트리밍 플랫폼 SOOP은 2027년 창작자·이벤트 지원을 120억 원으로 확대하고 AI 매니저·4화면 멀티뷰·LCK 데이터 연동을 도입하며 창작자 락인과 양방향 소통 강화에 자본을 집중했습니다.\n\n**결국 급변하는 기술과 시장 변동성 속에서도 IP와 플랫폼의 수명을 결정짓는 핵심은 '투명한 거버넌스'와 '이용자 피드백에 대한 기민한 응답'입니다.** 넷이즈 자금 중단 끝에 지난 10월 말 해산한 나고시 스튜디오의 나고시 토시히로 대표가 미출시작 『GANG OF DRAGON』에 대한 아쉬움 속에서도 재도약을 다짐한 사례는 대형 외부 자본 의존 리스크를 일깨웁니다. 반대로 『명일방주: 엔드필드』가 2.0 업데이트에서 이용자 불만이 컸던 공장 배선·컨베이어 복잡도를 완화하고 빠른 합류 경로를 열어주며 2년 차 도약을 준비하고, 『VRChat』이 출시 10년 만에 스팀 동시 접속자 8만 9,979명으로 신기록을 세운 모습은 결국 오래 살아남는 게임·플랫폼의 비결이 커뮤니티와의 신뢰 축적에 있음을 분명히 보여줍니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": true,
+      "items": [],
+      "title": "Beast Mode",
+      "score": 31296,
+      "url": "https://i.redd.it/wvroul96tq9i1.png",
+      "preview_img": "https://i.redd.it/wvroul96tq9i1.png",
+      "permalink": "https://www.reddit.com/comments/1ytfqir",
+      "subreddit": "pcmasterrace",
+      "author": "luck_and_skill",
+      "num_comments": 0,
+      "what_happened": "레딧 r/pcmasterrace에서 3만 1천 개 이상의 추천을 받은 연말 화제 밈입니다. '가족 식사 도중에 와우(WoW)를 켜며 해피 홀리데이를 외치는 아빠'라는 글과 함께, 책상 아래 보라빛 RGB 수랭 쿨링 게이밍 PC를 가동한 채 진지하게 공격대 UI를 마주한 백발 아버지의 뒷모습이 담겨 진정한 '야수 모드(Beast Mode)'를 보여줍니다.",
+      "one_liner": "크리스마스 만찬도, 흐르는 세월도 진정한 아제로스 용사의 레이드 출근을 막을 순 없죠 🛡️🎄"
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Borrowed Glow",
+        "releases.0.note": "A 2.5D suspense narrative puzzle game where only the circle illuminated by your hand-crank lantern shifts into memories of 1999 inside an abandoned factory dorm slated for demolition launches on Steam on December 28.",
+        "releases.0.dev": "Fluvilume",
+        "releases.1.game": "WHAT THE BOOM AM I?",
+        "releases.1.note": "A 2-to-8 player online party game where players deduce the word on their forehead through yes/no questions—and must cut a bomb wire on every wrong guess—launches on Steam on December 28.",
+        "releases.1.dev": "Good Mood Games",
+        "releases.2.game": "Sewer Rat",
+        "releases.2.note": "An indie adventure featuring local split-screen multiplayer that explores the hidden lives and unique social construct of rats beneath the streets launches on Steam on December 28.",
+        "releases.2.dev": "Rattus Interactive",
+        "releases.3.game": "Lone City",
+        "releases.3.note": "A post-apocalyptic open-world survival shooter blending first- and third-person exploration, scavenging, and combat against zombies and mutants launches on Steam on December 31.",
+        "releases.3.dev": "YangYuanJie",
+        "releases.4.game": "Goddess of Victory: NIKKE New Year Update 'FAIRY TALE'S END'",
+        "releases.4.note": "The full-voiced New Year story event 'FAIRY TALE'S END' and limited-time Raid Rush begin on December 31, followed on January 1 (15:00 UTC on Dec 31) by the 'Dorothy: Goddess' banner and 115+ free recruitments.",
+        "releases.4.dev": "SHIFT UP",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Roblox Agrees to $75M Settlement With Texas Over Child-Safety Claims, Mandating Age-Verified Chat & 5-Year External Audits",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-26",
+        "items.1.title": "Cygames Overhauls 2027 Shadowverse: Worlds Beyond Esports Rules After AI Cheating, Requiring Over-the-Shoulder Camera Recording From Qualifiers",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-12-26",
+        "items.2.title": "Kingdom Come Creator Daniel Vavra Sparks Backlash Over $1,000 Solo AI Open-World Prototype, Warning Devs Who Ignore AI Will Fall Behind",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-27",
+        "items.3.title": "SOOP Expands 2027 Creator & Event Support to 12B KRW (~$8.5M) With AI Manager, 4-Screen Multiview, and LCK Data Mode",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-26",
+        "items.4.title": "Yakuza Creator Toshihiro Nagoshi Makes First Video Appearance Since Nagoshi Studio Dissolution, Reflecting on Unreleased Gang of Dragon",
+        "items.4.source": "Famitsu",
+        "items.4.time": "2026-12-27",
+        "items.5.title": "Arknights: Endfield 2.0 Devs Detail Factory Automation Streamlining and Rhodes Island Reunion Ahead of Year Two",
+        "items.5.source": "IGN India",
+        "items.5.time": "2026-12-27",
+        "items.6.title": "VRChat Hits All-Time Steam Concurrent Player Peak of 89,979 Nearly a Decade After Release Amid Holiday VR Hardware Surge",
+        "items.6.source": "PC Gamer",
+        "items.6.time": "2026-12-27"
+      },
+      "drk": {
+        "title": "AI's Double-Edged Sword and Platform Trust: How Creative Ethics, Fair Play, and Safety Are Being Redrawn",
+        "intro": "As the year closes, the game industry faces a twin reckoning over AI's disruptive reach and platform accountability. Kingdom Come creator Daniel Vavra ignited fierce debate after showcasing a $1,000 solo AI open-world prototype, while Cygames responded to visual-AI cheating in Shadowverse: Worlds Beyond by mandating tripod camera recordings from 2027 qualifiers onward. Alongside Roblox's $75 million Texas child-safety settlement, SOOP's 12-billion-won creator push, Toshihiro Nagoshi's post-dissolution return, Arknights: Endfield 2.0's overhaul, and VRChat's new concurrent record, the baseline for long-term survival is rapidly shifting.",
+        "points": "Generative AI is no longer just a productivity talking point—it is simultaneously testing creative ethics and competitive integrity. Daniel Vavra, long celebrated for meticulous historical craftsmanship on Kingdom Come: Deliverance, unveiled a 3-square-kilometer open-world prototype built overnight using roughly $1,000 in Fab assets and AI credits, drawing sharp criticism from longtime fans after declaring that developers who shun AI will become obsolete. At the exact same moment, Cygames completely restructured its 2027 esports circuit for Shadowverse: Worlds Beyond after a player used custom visual-recognition AI to top four class leaderboards. By scrapping online pathways to the World Grand Prix and requiring qualifier entrants to film both their hands and screen over the shoulder, the publisher highlighted a striking paradox: as screen-reading AI cheats bypass memory detection, digital esports are being forced back toward physical, camera-verified checks.\n\nPlatform holders are also confronting stricter expectations around user protection and ecosystem investment. Without admitting legal liability, Roblox agreed to pay $75 million over five installments to settle Texas's child-safety lawsuit—coupled with binding rules that block chat without age verification, mandate reporting updates to minors, and subject the platform to five years of external oversight. Meanwhile, Korean streaming platform SOOP unveiled a 2027 roadmap backed by 12 billion won in creator and event funding, betting on an AI broadcast manager, four-screen multiview, and real-time LCK data integration to deepen creator-viewer engagement.\n\n**Ultimately, across volatile capital cycles and rapid tech shifts, enduring success comes down to transparent governance and responsive iteration.** Toshihiro Nagoshi's first video appearance since NetEase cut funding and dissolved Nagoshi Studio in October—leaving Gang of Dragon unreleased—underscores the fragility of big-budget bets tied to external capital. By contrast, Hypergryph and Gryphline directly addressing player friction in Arknights: Endfield 2.0's factory mechanics, and VRChat climbing to a record 89,979 concurrent Steam users nearly ten years after launch, prove that lasting franchises are built on listening to communities and earning trust every day."
+      },
+      "meme": {
+        "what_happened": "This r/pcmasterrace post racked up over 31,000 upvotes with a wholesome holiday snapshot captioned 'happy holidays, says my dad as he opens wow during the family meal.' Underneath the desk sits a glowing purple-and-blue RGB liquid-cooled gaming rig while the white-haired dad locks into his full World of Warcraft raid UI—true Beast Mode.",
+        "one_liner": "Not even Christmas dinner or the passage of time can stop a true hero of Azeroth from making raid night 🛡️🎄"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "借りた光（Borrowed Glow）",
+        "releases.0.note": "爆破解体を控えた廃工場社宅を舞台に、手回しランタンが照らす円の内側だけが20年前の1999年へ変貌するギミックで4つの結末を追う2.5Dサスペンス謎解きゲームが12月28日にSteamで配信されます。",
+        "releases.0.dev": "Fluvilume",
+        "releases.1.game": "WHAT THE BOOM AM I?",
+        "releases.1.note": "自分の額に貼られた単語を「はい／いいえ」の質問で推理し、不正解のたびに爆弾のコードを1本ずつ切断していく2〜8人向けオンラインパーティーゲームが12月28日にSteamで発売されます。",
+        "releases.1.dev": "Good Mood Games",
+        "releases.2.game": "Sewer Rat",
+        "releases.2.note": "ローカル画面分割マルチプレイに対応し、下水道に暮らすネズミたちの知られざる生態と独自の社会構造を体験するインディーアドベンチャーが12月28日にSteamで発売されます。",
+        "releases.2.dev": "Rattus Interactive",
+        "releases.3.game": "Lone City",
+        "releases.3.note": "一人称と三人称視点を切り替えながら廃墟都市を探索して物資を集め、ゾンビや変異モンスターと戦うポストアポカリプス・オープンワールドサバイバルシューターが12月31日にSteamで発売されます。",
+        "releases.3.dev": "YangYuanJie",
+        "releases.4.game": "勝利の女神：NIKKE 新年アップデート「FAIRY TALE'S END」",
+        "releases.4.note": "12月31日よりフルボイスの新年ストーリーイベント「FAIRY TALE'S END」と期間限定「レイドラッシュ」が開幕し、1月1日0時からは新ニケ「ドロシー：ゴッデス」実装および最大115回以上の無料募集施策が実施されます。",
+        "releases.4.dev": "SHIFT UP",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム展示会",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "Roblox、児童安全を巡る米テキサス州との訴訟で7,500万ドル（約1,003億ウォン）の和解に合意…年齢確認やチャット制限を5年間履行へ",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-26",
+        "items.1.title": "Cygames、AI不正行為を受け『シャドウバース ワールズビヨンド』2027年大会規定を全面刷新…予選から手元・画面の撮影提出を義務化",
+        "items.1.source": "GameMeca",
+        "items.1.time": "2026-12-26",
+        "items.2.title": "『キングダムカム』原作者ダニエル・ヴァヴラ氏、約1,000ドルのAI製1人オープンワールド試作公開に反発殺到…「AIを拒む開発者は淘汰される」と物議",
+        "items.2.source": "GameMeca",
+        "items.2.time": "2026-12-27",
+        "items.3.title": "韓国配信プラットフォームSOOP、2027年のコンテンツ・イベント支援を120億ウォンへ拡大…AIマネージャーや4画面マルチビュー・LCK連動を導入",
+        "items.3.source": "GameMeca",
+        "items.3.time": "2026-12-26",
+        "items.4.title": "『龍が如く』名越稔洋氏、名越スタジオ解散後初の映像媒体出演…未発売『GANG OF DRAGON』への名残惜しさをにじませつつ新たな挑戦を示唆",
+        "items.4.source": "ファミ通",
+        "items.4.time": "2026-12-27",
+        "items.5.title": "Hypergryph・Gryphline、『アークナイツ：エンドフィールド』2.0の方針を公開…工場自動化の複雑さを緩和しロドスとの再合流へ",
+        "items.5.source": "IGN India",
+        "items.5.time": "2026-12-27",
+        "items.6.title": "『VRChat』、配信開始から約10年でSteam同時接続プレイヤー数8万9,979人の過去最高記録を更新…年末のVR機器需要を追い風に",
+        "items.6.source": "PC Gamer",
+        "items.6.time": "2026-12-27"
+      },
+      "drk": {
+        "title": "AIの両面性とプラットフォームへの信頼請求書：創作倫理・競技の公正性・安全基準が再編される",
+        "intro": "年末のゲーム業界が、AI技術の光と影およびプラットフォームの信頼性という大きな試練に直面しています。『キングダムカム』の原作者ダニエル・ヴァヴラ氏が約1,000ドルで制作したAIオープンワールド試作を公開し激しい議論を再燃させた一方、Cygamesは視覚認識AIによる不正行為を受け『シャドウバース ワールズビヨンド』の2027年予選から手元と画面の撮影義務化に踏み切りました。さらにRobloxの7,500万ドル和解やSOOPの120億ウォン投資、名越スタジオ解散後の動向、『エンドフィールド』2.0の刷新、そして『VRChat』の記録更新まで、業界の持続可能性を測る新たな基準線が浮かび上がっています。",
+        "points": "生成AIは開発効率化の手段を超え、「創作の倫理」と「競技の公正性」を同時に揺さぶる変数へと変わりました。これまで手作業の歴史考証と職人技を掲げてきたダニエル・ヴァヴラ氏が、FabアセットとAIクレジット約1,000ドルだけで3平方キロメートル規模のオープンワールド試作を一晩で構築したと明かし、「AIを無視する開発者は淘汰される」と主張したことで、従来ファンから強い反発が起きています。同時期、Cygamesは台湾プレイヤーによる視覚AIを用いたランク1位独占事案を受け、2027年シーズンの公式eスポーツ規定を全面改定しました。オンライン経由での世界大会（WGP）出場枠を廃止し、予選参加者にも三脚カメラでの手元・画面撮影を義務付けた今回の措置は、メモリ改ざんを伴わない画面認識チートの広がりによってデジタル競技が物理的な監視へと立ち返らざるを得ない逆説を示しています。\n\nプラットフォーム事業者に対しても、ユーザー保護とエコシステム投資の具体的な責任が一段と重くなっています。Robloxは児童安全機能の誇張宣伝を巡る米テキサス州の訴訟で、法的責任を認めない条件ながら7,500万ドルを5回にわたり支払うことで合意しました。この和解では年齢確認未完了アカウントのチャット全面停止や未成年者への通報結果通知の義務化、5年間の外部監査受け入れまで課されており、UGCプラットフォームの安全基準を大きく引き上げる契機となります。一方で韓国の配信大手SOOPは2027年にクリエイター・イベント支援を120億ウォン規模へ拡充し、AIマネージャーや4画面マルチビュー、LCKデータ連動機能によってコミュニティの定着を強化する方針を示しました。\n\n**結局のところ、技術革新と資本環境が激変する中でもIPとプラットフォームの寿命を左右するのは「透明なガバナンス」と「プレイヤーの声への機敏な応答」です。** NetEaseの資金支援打ち切りを経て10月末に解散した名越スタジオの名越稔洋氏が、『GANG OF DRAGON』への心残りを滲ませながらも前向きに再起を図る姿は、外部資本依存のリスクを物語っています。対照的に『アークナイツ：エンドフィールド』が2.0で工場ラインの複雑さに対する不満へ真摯に応え、『VRChat』が約10年を経てSteam同接8万9,979人の新記録を打ち立てた事実は、長期的な信頼こそが最大の競争力であることを証明しています。"
+      },
+      "meme": {
+        "what_happened": "Redditのr/pcmasterraceで3万1,000件以上の高評価を集めた年末のほっこりミームです。「家族の食事中にWoW（World of Warcraft）を立ち上げてハッピーホリデーと言う父」という投稿とともに、机の下の紫と青のRGB水冷PCを稼働させ、真剣にレイド用UIに向き合う白髪のお父さんの後ろ姿が真の「ビーストモード」を体現しています。",
+        "one_liner": "クリスマスのご馳走も流れる歳月も、真のアゼロスの勇者のレイド出勤は止められません 🛡️🎄"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "로블록스 1,000억 합의 & 『섀도우버스』 AI 부정 방지 촬영 의무화, 『킹덤 컴』 원작자 AI 발언 논란 ⚡ (feat. 오늘의 밈)",
+    "en": "Roblox's $75M Safety Settlement, Shadowverse Mandates Camera Checks Against AI Cheats & Daniel Vavra AI Backlash ⚡ (feat. Meme of the Day)",
+    "ja": "Robloxが7,500万ドル和解＆『シャドウバース』AI不正対策で撮影義務化、『キングダムカム』原作者のAI発言物議 ⚡ (feat. 今日のミーム)"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "로블록스의 7,500만 달러 아동 안전 합의부터 사이게임즈의 AI 치트 차단용 촬영 의무화, 『킹덤 컴』 원작자의 AI 프로토타입 논란, 레딧 3.1만 추천 와우(WoW) 아빠 밈까지! 🎮⚡\nhttps://www.gtplayer.net/edition-192/\n#게임산업 #로블록스 #섀도우버스 #VRChat #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 28일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 로블록스 미 텍사스주 아동 안전 소송 7,500만 달러 합의 · 사이게임즈 『섀도우버스 월즈 비욘드』 AI 부정 방지 촬영 의무화 · 『킹덤 컴』 원작자 다니엘 바브라 AI 1인 오픈월드 논란 · SOOP 2027년 120억 원 지원 확대 · 나고시 토시히로 스튜디오 해산 후 첫 출연 · 『명일방주: 엔드필드』 2.0 청사진 · 『VRChat』 스팀 동접 역대 최고 경신\n📅 [출시·업데이트] 빌린 빛 (Borrowed Glow) · WHAT THE BOOM AM I? · 스워 랫 · 론 시티 · 승리의 여신: 니케 'FAIRY TALE'S END'\n✍️ [인사이트] AI의 두 얼굴과 플랫폼 신뢰의 청구서: 창작·공정성·안전의 기준선이 재편된다\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #로블록스 #섀도우버스 #킹덤컴 #SOOP #나고시토시히로 #명일방주엔드필드 #니케 #VRChat #빌린빛 #스팀게임 #게임산업 #게임트렌드 #와우 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_192/card_cover.png",
+            "web/instagram/edition_192/card_news.png",
+            "web/instagram/edition_192/card_calendar.png",
+            "web/instagram/edition_192/card_drk.png"
+          ],
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "AI의 두 얼굴과 플랫폼 신뢰의 청구서: 창작·공정성·안전의 기준선이 재편된다 ⚡\n\n연말 게임 산업이 AI 기술의 양면성과 플랫폼 신뢰라는 시험대에 올랐습니다. 『킹덤 컴』 원작자 다니엘 바브라가 약 1,000달러로 제작한 AI 1인 오픈월드 프로토타입을 공개하며 \"AI를 외면하는 개발자는 도태될 것\"이라고 발언해 거센 찬반 논쟁이 일었습니다. 같은 시기 사이게임즈는 시각 AI 부정행위에 대응해 2027년 『섀도우버스 월즈 비욘드』 공식 대회 규정에서 온라인 세계대회 진출을 폐지하고 예선부터 손동작·화면 촬영을 의무화했습니다.\n\n플랫폼 사업자의 책임과 투자 경쟁도 한층 치열해졌습니다. 로블록스는 미국 텍사스주 아동 안전 소송에서 7,500만 달러(약 1,003억 원) 지급과 연령 확인·채팅 제한 등 5년간의 외부 점검에 합의했고, SOOP은 2027년 창작자·이벤트 지원을 120억 원으로 확대하며 AI 매니저와 4화면 멀티뷰 도입을 예고했습니다. 나고시 토시히로 대표의 스튜디오 해산 후 첫 영상 출연, 『명일방주: 엔드필드』 2.0 공장 시스템 개편, 『VRChat』의 스팀 동시 접속자 8만 9,979명 신기록까지 오늘의 핵심 이슈를 정리했습니다.\n\n오늘의 글로벌 게임 산업 브리핑과 연말 신작·업데이트 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #로블록스 #섀도우버스 #게임AI #e스포츠 #SOOP #명일방주엔드필드 #VRChat #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-192/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 로블록스가 텍사스주 소송에서 7,500만 달러(약 1,003억 원) 합의를 결정하고, 사이게임즈가 AI 치트를 막기 위해 『섀도우버스 월즈 비욘드』 대회 예선 촬영을 의무화했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 로블록스, 미 텍사스주 아동 안전 소송 7,500만 달러 합의…연령 확인·채팅 제한 5년간 이행\n- 사이게임즈, AI 부정행위 여파로 『섀도우버스 월즈 비욘드』 2027년 예선 손·화면 촬영 의무화\n- 『킹덤 컴』 원작자 다니엘 바브라, 1,000달러 AI 1인 오픈월드 공개 후 \"AI 외면 시 도태\" 논란\n- SOOP, 2027년 콘텐츠·이벤트 지원 120억 원 확대 및 AI 매니저·4화면 멀티뷰 도입 예고\n- 나고시 토시히로, 스튜디오 해산 후 첫 영상 출연서 『GANG OF DRAGON』 아쉬움 속 재도약 시사\n- 『명일방주: 엔드필드』 2.0 개편 청사진 & 『VRChat』 출시 10년 만에 스팀 동시 접속 8만 9,979명 신기록\n- 이번 주 주목 신작·업데이트: 『빌린 빛(Borrowed Glow)』, 『WHAT THE BOOM AM I?』, 『스워 랫』, 『론 시티』, 『승리의 여신: 니케』 신년 이벤트\n\n🎮 레딧 3.1만 추천 '가족 식사 중 와우(WoW) 켜는 아빠' 밈과 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-192/"
+      }
+    }
+  }
+}
