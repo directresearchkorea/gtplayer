@@ -1,0 +1,408 @@
+{
+  "num": "193",
+  "date": "2026-12-29",
+  "status": "draft",
+  "schedule": {
+    "date": "2026-12-29",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: The reckoning of AI acceptance in gaming—contrasting player sentiment analysis and platform AI data governance with handcrafted open-world artistry and live-service game preservation. Composition: On the left, a sleek holographic diagnostic prism scans thousands of glowing player review cards floating above a crowded digital storefront gate; in the center, a luminous glass data vault reflects user consent shields and neural filaments; on the right, a giant mecha silhouette powers down gently into a crystalline museum archive beside a medieval-fantasy open-world warrior rendered in warm atmospheric light. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "티아라 (Tiara)",
+          "dev": "Musa Haydar",
+          "date": "12월 29일(화)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "낮에는 일상을 살아가고 밤에는 꿈속을 거닐며 주인공 '티아라'의 숨겨진 삶의 이야기를 밝혀나가는 탐험 중심의 내러티브 인디 RPG가 12월 29일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3977770/Tiara/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "제로 아워 (Zero Hour) 콘솔판",
+          "dev": "AttritoM7 Productions",
+          "date": "12월 29일(화)",
+          "platforms": [
+            "PS5",
+            "Xbox Series X/S"
+          ],
+          "color": "#10b981",
+          "note": "현대 방글라데시 실제 경찰 특수작전에서 영감을 받아 인질 구출과 폭탄 해체 등 고위험 팀 전술 임무를 수행하는 택티컬 FPS 『제로 아워』의 PS5·Xbox Series X/S 콘솔 버전이 12월 29일 출시됩니다.",
+          "country": "IN",
+          "article_url": "https://in.ign.com/zero-hour-1/280445/zero-hour-official-console-launch-trailer",
+          "source_name": "IGN India"
+        },
+        {
+          "category": "release",
+          "game": "버즈 헌팅 (BIRDS HUNTING)",
+          "dev": "Buggy Code",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1~4인의 플레이어가 사냥견과 함께 몰려드는 새 떼와 황금 오리, 하늘을 나는 무지개 유니콘을 추격하며 장비를 업그레이드하는 1인칭 협동 사냥 액션 게임이 12월 30일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5484230/BIRDS_HUNTING/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "기동전사 건담 배틀 오퍼레이션 2 — ∀건담·턴X 참전",
+          "dev": "반다이남코 엔터테인먼트",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PS5",
+            "PS4"
+          ],
+          "color": "#3b82f6",
+          "note": "12월 31일 오후 2시 '월광접'을 발동하는 코스트 750 ★5 범용 기체 '∀건담'과 '턴X'가 동시 참전하며, 기간 한정 임무 달성 시 '턴X'를 획득할 수 있는 신년 캠페인이 시작됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/550/G055019/20261226001/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "update",
+          "game": "젠레스 존 제로 — 카프카 합류·신년 이벤트",
+          "dev": "호요버스 (HoYoverse)",
+          "date": "1월 1일(금)",
+          "platforms": [
+            "PC",
+            "PS5",
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "1월 1일 오전 11시 누적 7일 출석 시 폴리크롬 1,600개를 지급하는 신년 이벤트와 함께 오후 1시 『붕괴: 스타레일』의 '카프카'가 전기 속성 이상 에이전트로 한정 변조에 합류하며 '앨리스' 복각도 열립니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324985",
+          "source_name": "인벤"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "B2C·B2B 전시와 인디 게임 어워드, 아시아태평양 게임 서밋이 함께 열리는 아시아 주요 오프라인 게임 전시회",
+          "venue": "대만 타이페이",
+          "date": "2027-01-15~2027-01-19",
+          "tag": "오프라인 행사",
+          "d_day_str": "D-17",
+          "website": "https://tgs.tca.org.tw"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "GDC·AI",
+          "title": "넥슨, GDC 2027서 '환영받는 게임 AI' 조건 공개…스팀 172개 게임 AI 리뷰 7만 6,025건 분석·18개 진단 도구 선보여",
+          "source": "인벤",
+          "time": "2026-12-28",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324994"
+        },
+        {
+          "category": "legal",
+          "tag": "개인정보·AI",
+          "title": "소니 플레이스테이션, 개인정보 처리방침 변경해 이용자 데이터 AI 모델 학습·개발 활용…3개월 뒤 사후 통지·옵트아웃 부재 논란",
+          "source": "IGN India",
+          "time": "2026-12-28",
+          "country": "IN",
+          "article_url": "https://in.ign.com/playstation-5-1/280434/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-informatio"
+        },
+        {
+          "category": "issue",
+          "tag": "플랫폼·AI",
+          "title": "밸브, 생성형 AI 출시 급증·심사 지연에 취소했던 '스팀 넥스트 페스트' 내년 6월 14일 재개…추천·탐색 도구 전면 개편",
+          "source": "인벤",
+          "time": "2026-12-28",
+          "country": "GLOBAL",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324980"
+        },
+        {
+          "category": "issue",
+          "tag": "서비스 종료",
+          "title": "반다이남코 『기동전사 건담 배틀 오퍼레이션 2』, 2027년 봄 온라인 서비스 종료 발표…기체 열람·연습 지원 무료 오프라인판 준비",
+          "source": "電撃オンライン",
+          "time": "2026-12-28",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98820"
+        },
+        {
+          "category": "issue",
+          "tag": "사회·책임",
+          "title": "미국 응급의학회(ACEP), 락스타 게임즈에 공개 서한 발송…『GTA 6』 병원 내 폭력 미션 삭제 및 안전지대 지정 촉구",
+          "source": "IGN",
+          "time": "2026-12-28",
+          "country": "GLOBAL",
+          "article_url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+        },
+        {
+          "category": "issue",
+          "tag": "글로벌·개발",
+          "title": "펄어비스, GDC 2027서 『붉은사막』 단독 강연 3건 확정…전투 디자인·의상 시뮬레이션·블랙스페이스 엔진 렌더링 기술 공개",
+          "source": "인벤",
+          "time": "2026-12-28",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=324992"
+        },
+        {
+          "category": "legal",
+          "tag": "IP·보안",
+          "title": "스파이크 춘소프트, 내년 1월 출시 『단간론파 2x2』 무단 유출 영상 확산에 저작권 침해 규정·게시자 정보 공개 청구 등 법적 대응 경고",
+          "source": "게임메카",
+          "time": "2026-12-28",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786468"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "게임 AI의 성적표가 나온다: '기술 도입'에서 '이용자 동의·발견성·보존'의 시험대로",
+      "intro": "게임 산업의 AI 담론이 '도입할 것인가'라는 선언을 넘어 냉정한 이용자 검증과 플랫폼 책임의 영역으로 진입했습니다. 넥슨이 스팀 리뷰 7만 6,025건을 계량 분석해 '환영받는 게임 AI'의 조건을 GDC 2027에서 공개하기로 한 가운데, 소니 플레이스테이션은 이용자 개인정보를 AI 학습에 활용하도록 바꾼 약관을 3개월 뒤에야 통지해 역풍을 맞았습니다. 여기에 생성형 AI 물량 공세로 2월 행사를 취소했던 밸브의 스팀 넥스트 페스트 개편, 『건담 배틀 오퍼레이션 2』의 무료 오프라인판 전환 예고, 펄어비스 『붉은사막』의 GDC 기술 공유, 『단간론파 2x2』 유출 경고와 『GTA 6』 의료계 공개 서한까지 겹치며 산업 전반의 신뢰 기준이 재정립되고 있습니다.",
+      "points": "첫째, 게임 내 AI 활용은 이제 '이용자 수용성'과 '투명한 사전 동의'라는 두 축으로 엄격히 평가받기 시작했습니다. 넥슨 데이터 분석팀은 IEEE 학술대회 최우수논문상 수상 연구에 이어 스팀 172개 작품의 AI 관련 리뷰 7만 6,025건을 8개 차원으로 분류하고, 출시 전 AI 기능의 호감도와 위험 요인을 점검하는 18개 항목 진단 도구를 GDC 2027에서 공개할 예정입니다. 플레이어 경험을 자연스럽게 돕는 협력적 AI는 환영받지만, 맥락을 해치는 무분별한 도입은 즉각 반발로 이어진다는 데이터 기반 경고입니다. 반면 소니 플레이스테이션은 지난 9월 말 개인정보 처리방침을 개정해 이용자 데이터를 AI 모델 개발·학습에 활용할 수 있도록 해놓고 약 3개월이 지난 연말에야 안내 이메일을 발송한 데다 별도 거부(옵트아웃) 절차도 불명확해 커뮤니티의 강한 불신을 자초했습니다.\n\n둘째, 공급 폭증 시대에 플랫폼과 개발사가 풀어야 할 숙제는 '발견성 회복'과 '장인적 기술 차별화'입니다. 스팀DB 집계 기준 2026년 스팀 전체 출시작이 3만 5,618편에 달하는 가운데 생성형 AI 사용 명시 게임이 전년 4,689편에서 1만 5,760편으로 3배 넘게 급증하자, 밸브는 심사 지연을 수습하기 위해 2월 스팀 넥스트 페스트를 취소하고 6월 재개와 함께 추천·탐색 알고리즘 개편을 예고했습니다. 물량이 넘칠수록 역설적으로 탄탄한 자체 기술력의 가치는 돋보입니다. 펄어비스가 GDC 2027에서 『붉은사막』의 오픈월드 전투 설계, 의상 겹쳐 입기 물리 시뮬레이션, 자체 '블랙스페이스 엔진' 렌더링을 주제로 3개의 단독 강연을 여는 행보는 양산형 AI 콘텐츠와 선을 긋는 정공법의 상징입니다.\n\n**결국 이용자의 시간과 신뢰를 얻는 게임사는 '끝까지 책임지는 사후 관리'와 '사회적 맥락에 대한 감수성'에서 갈립니다.** 반다이남코가 『기동전사 건담 배틀 오퍼레이션 2』의 2027년 봄 온라인 서비스 종료를 알리면서도 보유 기체 열람과 자유 연습이 가능한 무료 오프라인판을 함께 준비하는 결정은, 라이브 서비스 종료 이후를 고민하는 업계의 모범적인 출구 전략입니다. 아울러 스파이크 춘소프트가 『단간론파 2x2』 출시 전 무단 유출에 무관용 법적 대응을 선언해 서사 IP의 가치를 방어하고, 미국 응급의학회(ACEP)가 락스타 게임즈에 『GTA 6』 병원 내 폭력 미션 삭제를 요청한 사례는 대형 프랜차이즈일수록 IP 보호와 사회적 책임 사이의 정교한 균형이 필수적임을 일깨워 줍니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Tiara",
+        "releases.0.note": "An exploration-driven narrative indie RPG where players live through the days and dream through the nights to uncover the story of Tiara's life launches on Steam on December 29.",
+        "releases.0.dev": "Musa Haydar",
+        "releases.1.game": "Zero Hour (Console Edition)",
+        "releases.1.note": "Inspired by real-world police operations in modern-day Bangladesh, the tactical FPS featuring hostage rescues and bomb disposal launches on PS5 and Xbox Series X/S on December 29.",
+        "releases.1.dev": "AttritoM7 Productions",
+        "releases.2.game": "BIRDS HUNTING",
+        "releases.2.note": "A chaotic 1-to-4 player co-op first-person bird hunting game where you send out hunting dogs, upgrade gear, and chase golden ducks and flying rainbow unicorns launches on Steam on December 30.",
+        "releases.2.dev": "Buggy Code",
+        "releases.3.game": "Mobile Suit Gundam Battle Operation 2 — Turn A Gundam & Turn X Update",
+        "releases.3.note": "Starting December 31 at 05:00 UTC (14:00 JST), 5-star 750-cost general units Turn A Gundam and Turn X—both capable of activating Moonlight Butterfly—join the roster alongside a New Year campaign to earn Turn X via limited missions.",
+        "releases.3.dev": "Bandai Namco Entertainment",
+        "releases.4.game": "Zenless Zone Zero — Kafka Debut & New Year Event",
+        "releases.4.note": "On January 1, a New Year check-in event rewarding 1,600 Polychromes for 7 cumulative login days begins at 02:00 UTC (11:00 KST), followed at 04:00 UTC (13:00 KST) by Honkai: Star Rail's Kafka joining as an Electric Anomaly agent alongside Alice's rerun.",
+        "releases.4.dev": "HoYoverse",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "One of Asia's flagship offline gaming expos featuring B2C/B2B showcases, indie game awards, and the Asia Pacific Game Summit",
+        "events.0.venue": "Taipei, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Nexon to Unveil What Makes Game AI Welcome or Rejected at GDC 2027 Based on 76,025 Steam Reviews Across 172 Titles",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-28",
+        "items.1.title": "Sony PlayStation Faces Backlash After Notifying Users Months Late of Privacy Policy Update Allowing AI Training on Personal Data",
+        "items.1.source": "IGN India",
+        "items.1.time": "2026-12-28",
+        "items.2.title": "Valve Sets Steam Next Fest Return for June 14 After Canceling February Edition Over AI-Driven Submission Surge, Overhauling Discovery Tools",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-28",
+        "items.3.title": "Bandai Namco to End Mobile Suit Gundam Battle Operation 2 Online Service in Spring 2027 While Preparing a Free Offline Edition",
+        "items.3.source": "Dengeki Online",
+        "items.3.time": "2026-12-28",
+        "items.4.title": "American College of Emergency Physicians Urges Rockstar Games in Open Letter to Remove Violent Hospital Missions From GTA 6",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-12-28",
+        "items.5.title": "Pearl Abyss Locks Three Crimson Desert GDC 2027 Sessions Covering Open-World Combat, Layered Cloth Sim, and BlackSpace Engine Rendering",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-28",
+        "items.6.title": "Spike Chunsoft Warns of Strict Legal Action Over Unauthorized Danganronpa 2x2 Leaks Ahead of January Launch",
+        "items.6.source": "GameMeca",
+        "items.6.time": "2026-12-28"
+      },
+      "drk": {
+        "title": "Game AI's Report Card Arrives: From Tech Adoption to a Test of Consent, Discovery, and Preservation",
+        "intro": "The gaming industry's AI conversation has moved past whether to adopt the technology and into a rigorous test of player acceptance and platform accountability. While Nexon prepares to present a quantitative breakdown of 76,025 AI-related Steam reviews at GDC 2027, Sony PlayStation drew sharp backlash for notifying users three months late that its privacy policy now permits AI training on personal data. Paired with Valve's Steam Next Fest discovery overhaul after an AI-driven release surge, Gundam Battle Operation 2's free offline transition, Pearl Abyss's Crimson Desert tech showcase, Spike Chunsoft's leak crackdown, and emergency doctors' open letter on GTA 6, industry standards of trust are being redrawn.",
+        "points": "First, AI in games is now judged squarely on two axes: player receptiveness and transparent consent. Building on its IEEE ICTAI 2026 Best Paper study, Nexon's data analytics team mapped 76,025 AI-related reviews across 172 Steam games into eight dimensions and will unveil an 18-point pre-launch diagnostic tool at GDC 2027. Their findings underscore a clear divide: players welcome AI that acts as a natural, helpful companion, while intrusive or tone-deaf implementations trigger immediate backlash. By contrast, Sony PlayStation quietly updated its privacy policy in late September to allow training AI and machine learning models on user personal information, only alerting players via email roughly three months later—without an obvious AI-specific opt-out, sparking widespread frustration.\n\nSecond, in an era of explosive release volume, platforms and studios must solve both discoverability and technological differentiation. According to SteamDB figures, total annual Steam releases climbed to 35,618 in 2026, with games disclosing generative AI jumping more than threefold from 4,689 in 2025 to 15,760. That deluge overwhelmed review queues, prompting Valve to cancel February's Steam Next Fest and overhaul recommendation and browsing tools ahead of its June 14 return. Amid such oversupply, proprietary engineering stands out even more sharply: Pearl Abyss's three dedicated GDC 2027 talks on Crimson Desert's combat design, layered outfit simulation, and custom BlackSpace Engine rendering exemplify how deep technical craft separates flagship titles from mass-produced noise.\n\n**Ultimately, long-term credibility rests on responsible end-of-life stewardship and social awareness.** Bandai Namco's decision to follow Gundam Battle Operation 2's Spring 2027 online shutdown with a free offline update—preserving mobile suit viewing and free practice—sets a constructive benchmark for live-service preservation. Meanwhile, Spike Chunsoft's zero-tolerance legal stance against Danganronpa 2x2 spoiler leaks and the American College of Emergency Physicians' open letter asking Rockstar Games to designate Vice City hospitals as safe zones in GTA 6 highlight that major franchises must balance fierce IP protection with thoughtful real-world responsibility."
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Tiara",
+        "releases.0.note": "昼は日常を過ごし、夜は夢の中を歩きながら主人公ティアラの隠された人生の物語を紐解いていく探索型ナラティブ・インディーRPGが12月29日にSteamで発売されます。",
+        "releases.0.dev": "Musa Haydar",
+        "releases.1.game": "Zero Hour（コンソール版）",
+        "releases.1.note": "現代のバングラデシュにおける実際の警察特殊作戦に着想を得て、人質救出や爆弾処理など高リスクの戦術任務に挑むタクティカルFPSのPS5・Xbox Series X/S版が12月29日にリリースされます。",
+        "releases.1.dev": "AttritoM7 Productions",
+        "releases.2.game": "BIRDS HUNTING",
+        "releases.2.note": "1〜4人のプレイヤーが猟犬とともに押し寄せる鳥の群れや黄金のアヒル、空飛ぶ虹色のユニコーンを追いながら装備を強化する協力型FPSハンティングアクションが12月30日にSteamで発売されます。",
+        "releases.2.dev": "Buggy Code",
+        "releases.3.game": "機動戦士ガンダム バトルオペレーション2 — ∀ガンダム＆ターンX参戦",
+        "releases.3.note": "12月31日14時より「月光蝶」を発動できるコスト750の★5汎用機「∀ガンダム」と「ターンX」が同時参戦し、期間限定任務の達成でターンXを獲得できる年末年始キャンペーンが始まります。",
+        "releases.3.dev": "バンダイナムコエンターテインメント",
+        "releases.4.game": "ゼンレスゾーンゼロ — カフカ参戦＆新年イベント",
+        "releases.4.note": "1月1日11時より累計7日ログインでポリクローム1,600個がもらえる新年イベントが始まり、13時からは『崩壊：スターレイル』のカフカが電気属性・異常エージェントとして限定変調に登場し、アリスも復刻されます。",
+        "releases.4.dev": "HoYoverse",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "B2C・B2B展示に加えインディーゲームアワードやアジア太平洋ゲームサミットが同時開催されるアジア主要オフラインゲーム展示会",
+        "events.0.venue": "台湾・台北"
+      },
+      "briefing": {
+        "items.0.title": "ネクソン、GDC 2027で「歓迎されるゲームAI」の条件を発表へ…Steam 172作品のAIレビュー7万6,025件を分析・18項目の診断ツールも公開",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-28",
+        "items.1.title": "ソニー・プレイステーション、個人情報をAI学習に利用可能とするプライバシーポリシー改定を約3か月後に事後通知…オプトアウト不在で物議",
+        "items.1.source": "IGN India",
+        "items.1.time": "2026-12-28",
+        "items.2.title": "Valve、生成AI作品の急増による審査遅延で中止した「Steam Nextフェス」を来年6月14日に再開…レコメンド・検索機能を全面刷新",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-28",
+        "items.3.title": "バンダイナムコ、『機動戦士ガンダム バトルオペレーション2』のオンラインサービスを2027年春頃に終了…機体閲覧・フリー演習対応の無償オフライン版を準備中",
+        "items.3.source": "電撃オンライン",
+        "items.3.time": "2026-12-28",
+        "items.4.title": "米国救急医学会（ACEP）、ロックスター・ゲームズに公開書簡を送付…『GTA 6』の病院内暴力ミッション削除と安全地帯指定を要請",
+        "items.4.source": "IGN",
+        "items.4.time": "2026-12-28",
+        "items.5.title": "Pearl Abyss、GDC 2027で『紅の砂漠』単独講演3件が確定…戦闘デザイン・衣装シミュレーション・独自エンジン「BlackSpace」描画技術を公開",
+        "items.5.source": "Inven",
+        "items.5.time": "2026-12-28",
+        "items.6.title": "スパイク・チュンソフト、来年1月発売『ダンガンロンパ2x2』の無断リーク映像拡散に対し著作権侵害として法的措置を強く警告",
+        "items.6.source": "GameMeca",
+        "items.6.time": "2026-12-28"
+      },
+      "drk": {
+        "title": "ゲームAIの通信簿が出る：「技術導入」から「ユーザー同意・発見性・作品保存」の試練へ",
+        "intro": "ゲーム業界におけるAI議論は、「導入するか否か」という段階を越え、プレイヤーによるシビアな検証とプラットフォームの責任が問われる局面に入りました。ネクソンがSteamレビュー7万6,025件を定量分析した「歓迎されるゲームAI」の条件をGDC 2027で発表する一方、ソニー・プレイステーションは個人情報をAI学習に利用する規約改定を約3か月後に通知し反発を招いています。さらにAI作品の急増で2月開催を中止したSteam Nextフェスの刷新、『バトオペ2』の無償オフライン版移行、Pearl Abyss『紅の砂漠』の技術発信、『ダンガンロンパ2x2』のリーク警告や『GTA 6』を巡る医療団体の書簡まで、信頼の基準線が塗り替えられつつあります。",
+        "points": "第一に、ゲームにおけるAI活用は「プレイヤーの受容性」と「透明な事前同意」の二軸で厳しく測られるようになりました。ネクソンのデータ分析チームはIEEE国際会議での最優秀論文賞受賞に続き、Steam 172作品のAI関連レビュー7万6,025件を8つの次元で分析し、リリース前にAI機能の好感度やリスクを点検できる18項目の診断ツールをGDC 2027で披露します。プレイ体験を自然に支える協力的AIは評価される一方、文脈を損なう安易な導入は即座に反発を招くというデータに基づく警鐘です。対照的に、ソニー・プレイステーションは9月末に個人情報保護方針を改定し、ユーザーデータをAIモデルの学習・開発に使えるようにしたうえで約3か月後の年末にメール通知を行い、明確なAI学習拒否（オプトアウト）手段が見当たらない点でも不信感を広げています。\n\n第二に、供給過多の時代にプラットフォームと開発会社が向き合うべき課題は「発見性の回復」と「職人的な技術差別化」です。SteamDBの集計では2026年のSteam年間リリース本数が3万5,618本に達し、そのうち生成AI使用を明記したタイトルは2025年の4,689本から1万5,760本へと3倍以上に急増しました。この審査負荷を受けてValveは2月のSteam Nextフェスを中止し、6月14日の再開に向けてレコメンドと探索ツールの抜本的な改善を進めています。玉石混交の供給が増えるほど、確かな独自技術の価値は際立ちます。Pearl AbyssがGDC 2027で『紅の砂漠』のオープンワールド戦闘設計、重ね着の衣装シミュレーション、独自「BlackSpaceエンジン」の描画技術を3つの単独セッションで語るのは、量産型コンテンツと一線を画す王道のアプローチです。\n\n**結局のところ、ユーザーの信頼を長期的に繋ぎ止める鍵は「責任あるサービス終了後のケア」と「社会的な文脈への配慮」にあります。** バンダイナムコが『機動戦士ガンダム バトルオペレーション2』の2027年春頃のオンライン終了を発表しつつ、保有MSの閲覧やフリー演習ができる無償オフライン版を並行して準備する姿勢は、ライブサービス終了後の保存における良質な指針といえます。また、スパイク・チュンソフトが『ダンガンロンパ2x2』の無断リークに毅然とした法的措置を警告して物語IPの価値を守り、米国救急医学会（ACEP）が『GTA 6』の病院内ミッション削除をロックスターに要請した事例は、大型タイトルほどIP防衛と社会的責任の両立が不可欠であることを示しています。"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "넥슨 GDC '환영받는 게임 AI' 조건 공개 & PS 개인정보 AI 학습 논란, 스팀 넥스트 페스트 6월 개편·건담 바토오페2 오프라인판 ⚡",
+    "en": "Nexon Reveals What Game AI Players Accept at GDC, Sony Faces AI Privacy Backlash & Gundam Battle Operation 2 Plans Free Offline Edition ⚡",
+    "ja": "ネクソンGDCで「歓迎されるゲームAI」条件公開＆PS個人情報AI学習物議、Steam Nextフェス刷新・バトオペ2無償オフライン版 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "넥슨이 스팀 리뷰 7.6만 건으로 밝혀낸 '환영받는 게임 AI' 조건부터 소니 PS 개인정보 AI 학습 사후 통지 논란, 스팀 넥스트 페스트 6월 탐색 개편, 『건담 배틀 오퍼레이션 2』 무료 오프라인판 소식까지! 🎮⚡\nhttps://www.gtplayer.net/edition-193/\n#게임산업 #게임AI #넥슨 #붉은사막 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 29일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 넥슨 GDC 2027서 스팀 리뷰 7.6만 건 기반 '환영받는 게임 AI' 발표 · 소니 플레이스테이션 개인정보 AI 학습 사후 통지 논란 · 밸브 '스팀 넥스트 페스트' 내년 6월 탐색 개편 재개 · 『기동전사 건담 배틀 오퍼레이션 2』 2027년 봄 온라인 종료 및 무료 오프라인판 준비 · 미국 응급의학회 『GTA 6』 병원 폭력 미션 삭제 서한 · 펄어비스 『붉은사막』 GDC 강연 3건 확정 · 스파이크 춘소프트 『단간론파 2x2』 유출 법적 조치 경고\n📅 [출시·업데이트] 티아라 (Tiara) · 제로 아워 콘솔판 · 버즈 헌팅 · 건담 바토오페2 ∀건담·턴X · 젠레스 존 제로 카프카 합류\n✍️ [인사이트] 게임 AI의 성적표가 나온다: '기술 도입'에서 '이용자 동의·발견성·보존'의 시험대로\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #넥슨 #붉은사막 #플레이스테이션 #스팀 #GTA6 #건담 #단간론파 #젠레스존제로 #티아라 #제로아워 #게임AI #게임산업 #게임트렌드 #오늘의게임 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_193/card_cover.png",
+            "web/instagram/edition_193/card_news.png",
+            "web/instagram/edition_193/card_calendar.png",
+            "web/instagram/edition_193/card_drk.png"
+          ],
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": true,
+        "text": "게임 AI의 성적표가 나온다: '기술 도입'에서 '이용자 동의·발견성·보존'의 시험대로 ⚡\n\n게임 산업의 AI 담론이 '도입 여부'를 넘어 냉정한 이용자 검증과 플랫폼 책임의 영역으로 접어들었습니다. 넥슨 데이터 분석팀은 스팀 172개 게임의 AI 관련 리뷰 7만 6,025건을 8개 차원으로 분석해 '이용자가 반기는 AI와 거부하는 AI'의 차이와 18개 항목의 출시 전 진단 도구를 GDC 2027에서 공개할 예정입니다. 반면 소니 플레이스테이션은 지난 9월 말 이용자 개인정보를 AI 모델 개발·학습에 활용할 수 있도록 처리방침을 개정한 뒤 약 3개월이 지나서야 이메일로 통지했고, 별도 옵트아웃 절차도 불명확해 커뮤니티의 거센 비판을 받았습니다.\n\n동시에 AI발 공급 폭증 속 '발견성'과 '기술 차별화'의 격차도 커지고 있습니다. 올해 스팀 전체 출시작이 3만 5,618편으로 늘고 생성형 AI 명시 타이틀이 전년 대비 3배 이상 급증(1만 5,760편)하자, 밸브는 심사 지연을 수습하기 위해 2월 스팀 넥스트 페스트를 취소하고 6월 재개와 함께 추천·탐색 도구 전면 개편을 예고했습니다. 이런 가운데 펄어비스는 GDC 2027에서 『붉은사막』의 전투 설계·의상 시뮬레이션·블랙스페이스 엔진 렌더링을 다루는 단독 강연 3건을 확정하며 정공법 기술 경쟁력을 부각했습니다.\n\n이와 함께 반다이남코의 『기동전사 건담 배틀 오퍼레이션 2』 무료 오프라인판 준비, 스파이크 춘소프트의 『단간론파 2x2』 유출 법적 경고, 미국 응급의학회(ACEP)의 『GTA 6』 공개 서한까지 오늘의 글로벌 핵심 뉴스와 신작 캘린더, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #게임AI #넥슨 #펄어비스 #붉은사막 #스팀 #플레이스테이션 #GTA6 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-193/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7543511210340843520/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-29.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Mohammad Abu Aleis님에게 1촌 신청",
+            "Ryan Willhite님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-29T12:01:09.652886"
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 넥슨이 스팀 리뷰 7만 6천여 건을 분석해 '환영받는 게임 AI'의 조건을 GDC 2027에서 공개하고, 소니 플레이스테이션은 이용자 데이터 AI 학습 약관의 사후 통지로 논란에 휩싸였습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 넥슨, GDC 2027서 스팀 172개 게임 AI 리뷰 7만 6,025건 분석·18개 진단 도구 공개\n- 소니 플레이스테이션, 개인정보 AI 모델 학습 활용 약관 3개월 뒤 사후 통지·옵트아웃 부재 논란\n- 밸브, AI 신작 급증·심사 지연으로 취소했던 '스팀 넥스트 페스트' 내년 6월 14일 탐색 개편 재개\n- 반다이남코 『기동전사 건담 배틀 오퍼레이션 2』 2027년 봄 온라인 종료 및 무료 오프라인판 준비\n- 미국 응급의학회(ACEP), 락스타 게임즈에 『GTA 6』 병원 내 폭력 미션 삭제 공개 서한\n- 펄어비스, GDC 2027서 『붉은사막』 전투·의상·자체 엔진 렌더링 강연 3건 확정\n- 스파이크 춘소프트, 『단간론파 2x2』 무단 유출 영상 확산에 법적 조치 경고\n- 연말·새해 주목 신작·업데이트: 『티아라(Tiara)』, 『제로 아워』 콘솔판, 『버즈 헌팅』, 『건담 바토오페2』 ∀건담·턴X 참전, 『젠레스 존 제로』 카프카 합류\n\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-193/"
+      }
+    }
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "num": "194",
+  "date": "2026-12-30",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-30",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_194.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Navigating a shrinking domestic player market and the battle lines of generative AI trust in gaming—contrasting defensive indie clones and AI disclosure tensions with transparent long-term live-service roadmaps and global cultural crossovers. Composition: On the left, an indie tabletop card game glows beneath a holographic shield while pixel marbles race across a stormy review dashboard; in the center, a sleek illuminated horizon bridge connects East Asian game studios toward a luminous 2027 skyline; on the right, a grand orchestral concert hall of floating crystal staves radiates warm golden light around sci-fi starfighters and playful chibi mascots. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "아워 유니버시티: 스튜던트 이어즈 (Our University: Student Years)",
+          "dev": "Baiyue Yitian Studio",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "입학부터 졸업까지 대학 4년간의 수강 신청, 친구 관계, 연애, 아르바이트와 진로 설계를 자유롭게 그려 나가는 캠퍼스 생활 육성 시뮬레이션이 12월 30일 스팀 앞서 해보기로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/1104400/Our_University_Student_Years/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "언핏 (UNFIT)",
+          "dev": "wyrz, am.",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "2~8명의 친구들이 40여 종의 짧고 치열한 미니게임에서 서로를 밀치고 속이며 최후의 1인이 되기 위해 경쟁하는 멀티플레이어 파티 액션 게임이 12월 31일 스팀에 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/5402540/UNFIT/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "release",
+          "game": "데이지 라 플뢰르 (Daisy la Fleur)",
+          "dev": "Hyacinth",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1900년대 초 프랑스를 배경으로 90년대 클래식 PS1 감성의 그래픽과 아르누보 미학을 결합해 기괴한 괴물들의 미스터리를 파헤치는 액션 어드벤처가 12월 31일 스팀 앞서 해보기로 출시됩니다.",
+          "country": "GLOBAL",
+          "article_url": "https://store.steampowered.com/app/3959230/Daisy_la_Fleur/",
+          "source_name": "Steam"
+        },
+        {
+          "category": "update",
+          "game": "SD건담 지 제네레이션 이터널 — 데스티니 SpecII·G-셀프 참전",
+          "dev": "반다이남코 엔터테인먼트",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "12월 31일 연말 픽업 업데이트를 통해 한정 UR '데스티니 건담 SpecII(EX)'와 'G-셀프(퍼펙트 팩)(EX)', 통상 UR '카바칼리(EX)' 및 한정 UR 서포터 '아이다 스루간/메가파우나'가 새롭게 합류합니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98870",
+          "source_name": "電撃オンライン"
+        },
+        {
+          "category": "update",
+          "game": "머나먼 시공 속에서 용궁의 무녀 — 용궁신년제 2027",
+          "dev": "코에이 테크모 게임스",
+          "date": "1월 1일(금)",
+          "platforms": [
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "1월 1일부터 19일까지 대형 시나리오 이벤트 '길상회권 용궁신년제 2027'이 열리며, 하카마 차림의 팔엽 SSR 카드 픽업 소환과 이벤트 한정 무구·호부 보상이 제공됩니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98873",
+          "source_name": "電撃オンライン"
+        }
+      ],
+      "events": [
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "닌텐도·반다이남코·캡콤·네오위즈 등이 참가하고 스마일게이트 스토브가 스폰서로 참여하는 아시아 주요 오프라인 게임쇼",
+          "venue": "대만 타이베이 난강 전시센터",
+          "date": "2027-01-21~2027-01-24",
+          "tag": "행사",
+          "d_day_str": "D-22",
+          "website": "https://tgs.tca.org.tw",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325000"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "국내 게임 이용률 48.2%로 역대 첫 50% 하회…콘진원 \"과거 70~80%대 복귀 어렵다\", 문체부·콘진원 2027년 제작·인디 지원 확대",
+          "source": "인벤",
+          "time": "2026-12-29",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325010"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "강유정 문체부 장관, 민관 '한중 문화로 가까이 TF' 첫 회의 주재…게임업계 '예측 가능한 판호·예비 판호' 도입 촉구",
+          "source": "인벤",
+          "time": "2026-12-29",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325008"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "블루스파이 스튜디오, 인디 카드 게임 『드로우 어 라이』 AI 모방작 방어 위해 스팀 출시 전 공식 로블록스판 선제 공개",
+          "source": "인벤",
+          "time": "2026-12-29",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325014"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "무료 인디 게임 『마블스 온 스트림』, 생성형 AI 활용 고지 후 스팀 '압도적으로 부정적' 리뷰 폭탄…개발진 강경 대응 논란",
+          "source": "IGN India",
+          "time": "2026-12-29",
+          "country": "IN",
+          "article_url": "https://in.ign.com/marbles-on-stream/280495/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『테이블탑 시뮬레이터』 개발사 \"플레이어 노출 AI 아트 없으나 AI 보조 코딩 사용\" 해명…스팀 AI 고지 기준 논쟁 재점화",
+          "source": "PC Gamer",
+          "time": "2026-12-29",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
+        },
+        {
+          "category": "update",
+          "tag": "업데이트",
+          "title": "세가 『PSO2 뉴 제네시스 ver.2』, 2027년 상반기 로드맵 공개…내년 6~7월 4년 만의 신규 클래스·15주년 기념 전개 예고",
+          "source": "4Gamer",
+          "time": "2026-12-29",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/521/G052100/20261228033/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "『트릭컬』 일본 신년 테마송 '신년 모찌모찌 지상주의', 공개 하루 만에 100만 조회수 돌파…신규 사도 '란' 31일 업데이트 예고",
+          "source": "Famitsu",
+          "time": "2026-12-29",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98884"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "이용률 50% 붕괴와 'AI 선제 방어·고지 전쟁': 2027년을 앞둔 게임 산업의 생존 방정식",
+      "intro": "국내 게임 이용률이 통계 작성 이후 처음으로 50% 아래(48.2%)로 내려앉은 날, 정부와 업계는 '예측 가능한 중국 판호' 확보를 목표로 민관 협의체를 가동하며 활로 모색에 나섰습니다. 한편 글로벌 인디 생태계에서는 생성형 AI를 둘러싼 두 가지 상반된 전선이 동시에 펼쳐졌습니다. 카드 게임 『드로우 어 라이』 개발팀이 AI 복제를 막기 위해 로블록스 공식판을 먼저 내놓는 선제 방어에 나선 반면, 『마블스 온 스트림』과 『테이블탑 시뮬레이터』는 AI 사용 공개 방식과 범위를 두고 커뮤니티의 거센 검증대에 올랐습니다. 여기에 세가 『PSO2 NGS』의 2027년 로드맵과 『트릭컬』의 일본 내 바이럴 흥행까지 겹치며, 새해를 앞둔 게임 산업의 생존 조건이 선명하게 드러나고 있습니다.",
+      "points": "첫째, 국내 시장의 구조적 축소가 현실화되면서 '정책 지원의 정교화'와 '해외 판로 예측 가능성'이 사활적 과제로 떠올랐습니다. 한국콘텐츠진흥원의 '2026 게임 이용자 조사'에서 게임 이용률은 2022년 74.4%에서 4년 연속 하락해 48.2%에 그쳤으며, 이탈 사유로 시간 부족(33.3%)과 더 흥미로운 여가활동 등장(28.2%)이 꼽혔습니다. 김성준 콘진원 본부장이 과거 70~80%대 복귀가 어렵다고 진단한 가운데, 정부는 2027년 '글로벌 프런티어' 신설(과제당 30억 원)·인디 지원 확대(93억→138억 원)·중소기업 제작비 세액공제로 허리층 육성에 나섰습니다. 동시에 강유정 문체부 장관이 펍지 성수에서 발족한 '한중 문화로 가까이 TF'에서 업계가 '예측 가능한 판호'와 '예비 판호'를 건의한 것은, 한국 게임 수출의 29.7%(약 85억 달러 중 최대 비중)를 차지하는 중국 시장의 불확실성을 줄이지 않고는 성장 모멘텀을 되살리기 어렵다는 절박함을 보여줍니다.\n\n둘째, 생성형 AI 시대의 개발 현장은 이제 'AI 복제 선제 방어'와 '개발 과정의 투명한 고지'라는 이중 압박을 동시에 견뎌야 합니다. X에서 플레이 영상이 주목받자 한 이용자가 AI로 로블록스에 이식하자고 언급하자, 블루스파이 스튜디오는 내년 1월 15일 스팀 정식 출시에 앞서 직접 공식 로블록스판을 공개하는 역발상 방어전을 펼쳤습니다. 반면 『마블스 온 스트림』은 스팀 페이지에 AI 기반 아트·로딩 화면·홍보물 사용을 뒤늦게 명시했다가 최근 평가 '압도적으로 부정적' 역풍에 직면했고, 『테이블탑 시뮬레이터』 개발사 버서크 게임즈는 2.0 업데이트의 AI 아트 의혹을 전면 부인하면서도 \"레거시 코드 재작성과 테스트에 AI 보조 프로그래밍을 썼다\"고 해명했습니다. 밸브의 '플레이어 노출 애셋' 중심 고지 규정과 달리, 게이머들은 개발 철학과 투명성 전체를 문제 삼고 있다는 점이 핵심입니다.\n\n**결국 여가 시간 경쟁과 AI 불신이 깊어질수록 이용자를 붙잡는 힘은 '장기 로드맵의 신뢰'와 '대체 불가능한 팬덤 감성'에서 나옵니다.** 세가가 『PSO2 뉴 제네시스 ver.2』 공식 방송을 통해 내년 2월 15주년 기념 이벤트부터 6~7월 4년 만의 신규 클래스 추가까지 상반기 로드맵을 촘촘히 공개하며 장기 운영의 예측 가능성을 높인 점이나, 『트릭컬』이 캐릭터 고유의 유머와 커뮤니티 밈을 녹인 일본 신년 테마송 『신년 모찌모찌 지상주의』로 하루 만에 100만 조회수를 돌파한 사례는 인간 창작자의 기획력과 팬덤 소통이 여전히 가장 강력한 해자임을 증명합니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": true,
+      "title": "FINAL FANTASY XIV Soundtrack Special Live Stream【Station】",
+      "channel": "SQUARE ENIX MUSIC Channel",
+      "videoId": "FFUa4S7kXko",
+      "url": "https://www.youtube.com/watch?v=FFUa4S7kXko",
+      "thumbnail": "https://i.ytimg.com/vi/FFUa4S7kXko/hqdefault.jpg",
+      "comment": "오늘 낮 12시부터 약 176시간 동안 이어지는 『파이널 판타지 14』 공식 사운드트랙 특별 스트리밍이에요! '신생 에오르제아'부터 '황금의 유산'까지 모험의 선율로 오늘 퇴근길을 채워 보세요. 🎶✨",
+      "search_query": "FINAL FANTASY XIV Soundtrack Special Live Stream",
+      "ai_game_name": "파이널 판타지 14 (FINAL FANTASY XIV)",
+      "ai_reason": "12월 30일 정오부터 1월 6일까지 약 176시간 동안 진행되는 스퀘어 에닉스 뮤직 공식 채널의 『파이널 판타지 14』 역대 OST 특별 라이브 스트리밍"
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Our University: Student Years",
+        "releases.0.note": "A laid-back campus life simulation covering four years from enrollment to graduation—choosing classes, making friends, working part-time, and planning your future—launches into Steam Early Access on December 30.",
+        "releases.0.dev": "Baiyue Yitian Studio",
+        "releases.1.game": "UNFIT",
+        "releases.1.note": "A 2-to-8 player party action game where friends compete across more than 40 short, chaotic trials—shoving, tricking, and outlasting each other until only one survives—launches on Steam on December 31.",
+        "releases.1.dev": "wyrz, am.",
+        "releases.2.game": "Daisy la Fleur",
+        "releases.2.note": "A PS1-inspired Art Nouveau action-adventure set in early 1900s France, where Daisy confronts strange tentacle monsters and mysteries, launches into Steam Early Access on December 31.",
+        "releases.2.dev": "Hyacinth",
+        "releases.3.game": "SD Gundam G Generation ETERNAL — Destiny Spec II & G-Self Debut",
+        "releases.3.note": "On December 31, the year-end featured banner adds Limited UR Destiny Gundam Spec II (EX), Limited UR G-Self (Perfect Pack) (EX), standard UR Kabakali (EX), and Limited UR Supporter Aida Surugan / Megafauna.",
+        "releases.3.dev": "Bandai Namco Entertainment",
+        "releases.4.game": "Haruka: Beyond the Stream of Time – Ryugu no Miko — New Year Festival 2027",
+        "releases.4.note": "Running from January 1 to January 19 (UTC+9), the major story event 'Ryugu New Year Festival 2027' introduces Hakama-themed Hachiyo SSR summon banners alongside limited gear and talisman rewards.",
+        "releases.4.dev": "Koei Tecmo Games",
+        "events.0.name": "Taipei Game Show 2027",
+        "events.0.note": "Major Asian offline gaming expo featuring Nintendo, Bandai Namco, Capcom, and Neowiz, with Smilegate Stove joining as a sponsor",
+        "events.0.venue": "Taipei Nangang Exhibition Center, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "South Korea's Gaming Participation Drops Below 50% for the First Time at 48.2%; KOCCA and MCST Expand 2027 Indie and Tax Credit Support",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-29",
+        "items.1.title": "Korea's Culture Minister Launches Joint China Cultural Task Force; Game Industry Calls for Predictable and Preliminary Publishing Licenses",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-29",
+        "items.2.title": "Bluespy Studios Launches Official Roblox Version of Card Party Game Draw a Lie Ahead of Steam Debut to Preempt AI Clones",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-29",
+        "items.3.title": "Marbles on Stream Faces 'Overwhelmingly Negative' Review Bombing After Disclosing Generative AI Use as Developer Doubles Down",
+        "items.3.source": "IGN India",
+        "items.3.time": "2026-12-29",
+        "items.4.title": "Tabletop Simulator Dev Denies AI Art After 2.0 Backlash While Confirming AI-Assisted Coding, Reigniting Steam Disclosure Debate",
+        "items.4.source": "PC Gamer",
+        "items.4.time": "2026-12-29",
+        "items.5.title": "Sega Unveils PSO2 New Genesis ver.2 1H 2027 Roadmap, Teasing First New Class in Four Years and 15th Anniversary Events",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-29",
+        "items.6.title": "Trickcal's Japanese New Year Theme Song Surpasses 1 Million Views in One Day Ahead of December 31 Apostle Update",
+        "items.6.source": "Famitsu",
+        "items.6.time": "2026-12-29"
+      },
+      "drk": {
+        "title": "Sub-50% Player Participation and the AI Trust War: Gaming's Survival Formula Heading Into 2027",
+        "intro": "On the same day South Korea's annual gaming participation rate fell below 50% for the first time at 48.2%, government officials and game executives launched a joint Korea-China cultural task force seeking predictable publishing approvals. Across the global indie scene, two contrasting fronts in the generative AI battle emerged simultaneously: Draw a Lie's developer preemptively shipped an official Roblox build to head off AI cloners, while Marbles on Stream and Tabletop Simulator drew intense player scrutiny over how AI is used and disclosed. Paired with Sega's transparent PSO2 NGS 2027 roadmap and Trickcal's viral song in Japan, the core pillars of survival for 2027 are coming into sharp focus.",
+        "points": "First, structural domestic contraction is making targeted policy backing and predictable overseas expansion existential priorities. According to KOCCA's 2026 Game User Survey, Korea's annual gaming participation fell for the fourth straight year from 74.4% in 2022 to 48.2%, with lack of time (33.3%) and competing leisure activities (28.2%) leading player churn. Acknowledging that a return to 70–80% participation is unlikely, authorities are expanding 2027 funding for mid-tier studios ('Global Frontier' at KRW 3B per project), indie grants (KRW 9.3B to 13.8B), and SME production tax credits. At the inaugural Korea-China Cultural Task Force hosted by Culture Minister Kang Yoo-jung at PUBG Seongsu, industry leaders urged for predictable timelines and preliminary license approvals—reflecting how vital China remains as Korea's top export market at 29.7% of total game exports.\n\nSecond, studios in the generative AI era now face a two-front squeeze: defending against rapid AI cloning while navigating player backlash over disclosure boundaries. After a viral X clip of Draw a Lie prompted calls to recreate it on Roblox using Claude, Bluespy Studios launched its own official Roblox version ahead of the January 15 Steam release. Meanwhile, Marbles on Stream suffered an 'Overwhelmingly Negative' recent review wave after adding a Steam disclaimer for AI-generated artwork, loading screens, and promo materials, and Berserk Games had to clarify that Tabletop Simulator 2.0 contains zero AI art despite relying on AI-assisted programming for legacy code refactoring and tests. While Valve only mandates disclosing player-facing AI assets, players are increasingly judging studios on overall creative transparency.\n\n**Ultimately, amid fierce competition for leisure time and rising AI skepticism, durable loyalty belongs to transparent roadmaps and irreplaceable fandom charm.** Sega's detailed 1H 2027 roadmap for PSO2 New Genesis—spanning February's 15th-anniversary festivities to its first new class in four years—builds long-term confidence, while Trickcal's character-driven New Year song crossing 1 million views in 24 hours in Japan proves that authentic human humor and community rapport remain a moat AI cannot replicate."
+      },
+      "soundtrack": {
+        "title": "FINAL FANTASY XIV Soundtrack Special Live Stream【Station】",
+        "comment": "Square Enix Music's official ~176-hour FINAL FANTASY XIV soundtrack special live stream kicks off today at 03:00 UTC (12:00 KST/JST)! Journey from A Realm Reborn to Dawntrail on your commute home tonight. 🎶✨"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "Our University: Student Years",
+        "releases.0.note": "入学から卒業まで大学4年間の履修登録や友人関係、恋愛、アルバイト、就職・進学を自由に描くキャンパスライフ育成シミュレーションが12月30日にSteamで早期アクセス配信されます。",
+        "releases.0.dev": "Baiyue Yitian Studio",
+        "releases.1.game": "UNFIT",
+        "releases.1.note": "2〜8人のプレイヤーが40種類以上の短く過酷なチャレンジで押し合いや駆け引きを繰り広げ、最後の1人を目指すマルチプレイ・パーティーアクションが12月31日にSteamで発売されます。",
+        "releases.1.dev": "wyrz, am.",
+        "releases.2.game": "Daisy la Fleur",
+        "releases.2.note": "1900年代初頭のフランスを舞台に、90年代の初代PS風ビジュアルとアール・ヌーヴォーの美学を融合させて奇妙な怪物の謎に挑むアクションアドベンチャーが12月31日にSteamで早期アクセス開始予定です。",
+        "releases.2.dev": "Hyacinth",
+        "releases.3.game": "SDガンダム ジージェネレーション エターナル — デスティニーSpecII＆G-セルフ参戦",
+        "releases.3.note": "12月31日のピックアップガシャで限定UR「デスティニーガンダムSpecII（EX）」や限定UR「G-セルフ（パーフェクトパック）（EX）」、恒常UR「カバカーリー（EX）」、限定URサポーターが登場します。",
+        "releases.3.dev": "バンダイナムコエンターテインメント",
+        "releases.4.game": "遙かなる時空の中で 龍宮の神子 — 龍宮新年祭2027",
+        "releases.4.note": "1月1日から19日まで大型シナリオ付きイベント「吉祥絵巻 龍宮新年祭2027」が開催され、袴姿の八葉SSR召喚や限定武具・護符などの報酬が用意されます。",
+        "releases.4.dev": "コーエーテクモゲームス",
+        "events.0.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.0.note": "任天堂・バンダイナムコ・カプコン・NEOWIZらが出展し、スマイルゲートSTOVEがスポンサー参加するアジア主要オフラインゲーム展示会",
+        "events.0.venue": "台湾・台北南港展覧館"
+      },
+      "briefing": {
+        "items.0.title": "韓国のゲーム利用率48.2%で初の50%割れ…KOCCA「70〜80%台への回帰は困難」、文体部と2027年の制作・インディー支援を拡大",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-29",
+        "items.1.title": "韓国・文体部長官が官民「韓中文化TF」初会合を主宰…ゲーム業界は「予測可能な版号・予備版号」の導入を要請",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-29",
+        "items.2.title": "Bluespy Studios、カードゲーム『Draw a Lie』のAI模倣作を防ぐためSteam発売に先駆け公式Roblox版を先行公開",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-29",
+        "items.3.title": "無料インディー作『Marbles on Stream』、生成AI使用の開示後にSteamで「圧倒的に不評」レビュー爆撃…開発者の強硬姿勢に反発",
+        "items.3.source": "IGN India",
+        "items.3.time": "2026-12-29",
+        "items.4.title": "『Tabletop Simulator』開発元「AIアート不使用だがAI支援プログラミングは活用」と釈明…SteamのAI開示基準をめぐる議論再燃",
+        "items.4.source": "PC Gamer",
+        "items.4.time": "2026-12-29",
+        "items.5.title": "セガ『PSO2 ニュージェネシス ver.2』2027年前半ロードマップを公開…来年6〜7月に4年ぶりの新クラスや15周年企画を予告",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-29",
+        "items.6.title": "『トリッカル』新年テーマソング『新年もちもち至上主義』公開1日で再生100万回突破…新使徒ランのテーマ劇場も31日開幕",
+        "items.6.source": "ファミ通.com",
+        "items.6.time": "2026-12-29"
+      },
+      "drk": {
+        "title": "ゲーム利用率50%割れと「AI先行防衛・開示戦争」：2027年に向けたゲーム産業の生存方程式",
+        "intro": "韓国国内のゲーム利用率が調査開始以来初めて50%を下回る48.2%を記録した日、政府と業界は「予測可能な中国版号」の確保を目指して官民協議会を始動させました。一方、グローバルのインディー市場では生成AIをめぐる二つの対照的な前線が同時に顕在化しています。『Draw a Lie』開発元がAIクローンを防ぐため公式Roblox版を先行公開する防衛策に出た一方、『Marbles on Stream』や『Tabletop Simulator』はAI利用の開示範囲と姿勢を巡ってコミュニティの厳しい検証に晒されました。セガ『PSO2 NGS』の2027年ロードマップや『トリッカル』の日本でのバイラルヒットとあわせ、新年を迎える業界の生き残り条件が鮮明になっています。",
+        "points": "第一に、国内市場の構造的縮小が現実味を帯びるなか、「政策支援の精緻化」と「海外販路の予測可能性」が死活的な課題となっています。韓国コンテンツ振興院（KOCCA）の「2026年ゲーム利用者調査」によると、利用率は2022年の74.4%から4年連続で低下し48.2%に留まり、離脱理由では時間不足（33.3%）や他の魅力的な余暇の増加（28.2%）が上位を占めました。過去の70〜80%台への回帰は難しいとの見方が示されるなか、政府は2027年に中堅企業育成事業「グローバルフロンティア」（課題あたり30億ウォン）やインディー支援増額（93億→138億ウォン）、中小企業向け制作費税額控除を打ち出しています。同時にカン・ユジョン文体部長官が発足させた「韓中文化TF」で業界が予測可能な版号審査と予備版号を求めたのは、輸出額の29.7%を占める中国市場の透明化なしに成長の再加速は難しいという切実さの表れです。\n\n第二に、生成AI時代の開発現場は「AIクローンへの先行防衛」と「開発プロセスの透明な開示」という二重のプレッシャーに向き合っています。Xでプレイ動画が拡散され生成AIによるRoblox移植が話題になるや、Bluespy Studiosは1月15日のSteam正式版に先駆けて公式Roblox版を自ら公開しました。対照的に『Marbles on Stream』はAI生成アートや販促素材の利用を後からストアに明記したことで直近評価が「圧倒的に不評」に急落し、『Tabletop Simulator』開発元Berserk Gamesは2.0アップデートのAIアート疑惑を否定しつつ「レガシーコードの書き換えやテストにAI支援プログラミングを用いた」と釈明しています。プレイヤーの目に触れる素材のみ開示を求めるValveの基準と、制作姿勢全体の透明性を問うユーザーの感覚との間には深い溝が存在します。\n\n**結局のところ、余暇時間の奪い合いとAIへの不信感が強まるほど、長期的な支持を繋ぎ止めるのは「ロードマップの信頼性」と「代替不可能なファンダムの熱量」です。** セガが『PSO2 ニュージェネシス ver.2』の公式番組で来年2月の15周年企画から6〜7月の4年ぶり新クラス実装まで上半期計画を明確に示したことや、『トリッカル』が独自のユーモアとミームを詰め込んだ新年楽曲で公開初日に100万再生を突破した事例は、人間ならではの企画力とコミュニティとの対話こそが最強の参入障壁であることを示しています。"
+      },
+      "soundtrack": {
+        "title": "FINAL FANTASY XIV Soundtrack Special Live Stream【Station】",
+        "comment": "本日12時より約176時間にわたって配信される『ファイナルファンタジーXIV』公式サウンドトラック特別ライブ配信です！『新生』から『黄金』までの冒険の旋律で、今日の帰り道を彩ってみませんか。🎶✨"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "국내 게임 이용률 48.2% 첫 50% 붕괴·한중 문화 TF '예측 가능한 판호' 촉구 & AI 복제 방어·고지 전쟁 ⚡",
+    "en": "Korea Gaming Rate Falls Below 50%, China License Task Force Launches & Indie AI Cloning/Disclosure Battles ⚡",
+    "ja": "韓国ゲーム利用率初の50%割れ・韓中TFで予測可能な版号要請＆インディーAI模倣防衛・開示論争 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "국내 게임 이용률 48.2% 첫 50% 붕괴와 '예측 가능한 중국 판호'를 내건 한중 문화 TF 출범! 인디 게임 『드로우 어 라이』의 AI 복제 선제 방어부터 『마블스 온 스트림』·『테이블탑 시뮬레이터』 AI 고지 논쟁, 『FF14』 176시간 OST 스트리밍까지! 🎮⚡\nhttps://www.gtplayer.net/edition-194/\n#게임산업 #게임AI #게임이용률 #파이널판타지14 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 30일 오늘의 게임 소식 🎮\n\n📰 [뉴스] 국내 게임 이용률 48.2% 역대 첫 50% 하회·2027 지원책 · 강유정 문체부 장관 '한중 문화 TF' 첫 회의 및 예측 가능한 판호 건의 · 인디 『드로우 어 라이』 AI 모방작 방어용 공식 로블록스판 선제 공개 · 『마블스 온 스트림』 AI 활용 고지 후 리뷰 폭탄 · 『테이블탑 시뮬레이터』 \"AI 아트 없으나 보조 코딩 사용\" 해명 · 세가 『PSO2 NGS』 2027 로드맵 공개 · 『트릭컬』 日 신년 테마송 하루 만에 100만 뷰 돌파\n📅 [출시·업데이트] 아워 유니버시티: 스튜던트 이어즈 · 언핏(UNFIT) · 데이지 라 플뢰르 · SD건담 지 제네레이션 이터널 데스티니 SpecII·G-셀프 · 머나먼 시공 속에서 용궁의 무녀 용궁신년제\n🎧 [수요일 OST] 파이널 판타지 14 공식 사운드트랙 176시간 특별 스트리밍\n✍️ [인사이트] 이용률 50% 붕괴와 'AI 선제 방어·고지 전쟁': 2027년을 앞둔 게임 산업의 생존 방정식\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #게임AI #로블록스 #스팀게임 #파이널판타지14 #트릭컬 #PSO2NGS #SD건담지제네레이션 #언핏 #게임산업 #게임트렌드 #오늘의게임 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_194/card_cover.png",
+            "web/instagram/edition_194/card_news.png",
+            "web/instagram/edition_194/card_calendar.png",
+            "web/instagram/edition_194/card_drk.png"
+          ],
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "이용률 50% 붕괴와 'AI 선제 방어·고지 전쟁': 2027년을 앞둔 게임 산업의 생존 방정식 ⚡\n\n국내 게임 이용률이 통계 집계 이후 처음으로 50% 아래(48.2%)로 내려앉았습니다. 한국콘텐츠진흥원(KOCCA)의 '2026 게임 이용자 조사'에서 2022년 74.4% 이후 4년 연속 하락세가 이어지자, 정부는 2027년 중견기업 육성('글로벌 프런티어')과 인디 지원 확대(138억 원), 제작비 세액공제를 예고했고, 강유정 문체부 장관이 출범시킨 '한중 문화로 가까이 TF'에서는 한국 게임 수출의 29.7%를 차지하는 중국 시장의 '예측 가능한 판호·예비 판호' 도입이 핵심 과제로 논의됐습니다.\n\n동시에 글로벌 인디 현장에서는 생성형 AI를 둘러싼 두 갈래 전선이 동시에 불거졌습니다. 블루스파이 스튜디오가 X에서 주목받은 카드 게임 『드로우 어 라이』의 AI 복제를 막기 위해 스팀 출시 전 공식 로블록스판을 선제 공개한 반면, 『마블스 온 스트림』은 뒤늦은 AI 아트·홍보물 사용 고지로 스팀 리뷰 폭탄을 맞았고, 『테이블탑 시뮬레이터』 개발사는 2.0 업데이트의 AI 아트 의혹을 부인하며 \"레거시 코드 재작성과 테스트에만 AI 보조 프로그래밍을 활용했다\"고 해명했습니다.\n\n여가 시간 경쟁과 AI 불신이 깊어질수록 결국 승부처는 '장기 로드맵의 투명성'(세가 『PSO2 NGS』 2027 로드맵)과 '대체 불가능한 팬덤 감성'(『트릭컬』 日 신년 테마송 하루 만에 100만 조회수 돌파)입니다. 오늘의 글로벌 브리핑, 신작 캘린더, 수요일 OST 추천, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #게임이용률 #판호 #생성형AI #인디게임 #스팀 #로블록스 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-194/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 국내 게임 이용률이 48.2%로 역대 첫 50% 아래로 내려앉은 가운데 한중 문화 TF에서 '예측 가능한 판호' 논의가 시작됐고, 글로벌 인디 시장에서는 AI 복제 방어전과 고지 논쟁이 동시에 벌어졌습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 국내 게임 이용률 48.2% 첫 50% 하회…콘진원·문체부 2027년 제작·인디·세액공제 지원 확대\n- 강유정 문체부 장관, '한중 문화로 가까이 TF' 첫 회의 주재…게임업계 '예측 가능한 판호·예비 판호' 촉구\n- 블루스파이 스튜디오, 인디 카드 게임 『드로우 어 라이』 AI 모방작 방어 위해 공식 로블록스판 선제 공개\n- 『마블스 온 스트림』, 생성형 AI 활용 고지 후 스팀 '압도적으로 부정적' 리뷰 폭탄 직면\n- 『테이블탑 시뮬레이터』 개발사 \"AI 아트 없으나 AI 보조 코딩 활용\" 해명…스팀 AI 고지 기준 논쟁\n- 세가 『PSO2 뉴 제네시스 ver.2』, 2027년 상반기 로드맵 공개…내년 6~7월 4년 만의 신클래스 예고\n- 『트릭컬』 일본 신년 테마송 '신년 모찌모찌 지상주의', 공개 하루 만에 100만 조회수 돌파\n- 연말·새해 주목 신작·업데이트: 『아워 유니버시티: 스튜던트 이어즈』, 『언핏(UNFIT)』, 『데이지 라 플뢰르』, 『SD건담 지 제네레이션 이터널』, 『머나먼 시공 속에서 용궁의 무녀』\n\n🎧 수요일 퇴근길 추천 OST: 오늘 낮 12시부터 약 176시간 동안 진행되는 『파이널 판타지 14』 공식 사운드트랙 특별 라이브 스트리밍!\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-194/"
+      }
+    }
+  }
+}
