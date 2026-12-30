@@ -407,22 +407,67 @@
             "web/instagram/edition_195/card_calendar.png",
             "web/instagram/edition_195/card_drk.png"
           ],
-          "posted": false
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
-      }
+      },
+      "updated_at": "2026-12-31T06:11:30.796572"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "2027년을 앞둔 게임 산업의 세 가지 시험대: 고용·거버넌스, AI 경계선, 그리고 장르·인디의 돌파구 ⚡\n\n2026년의 마지막 날, 글로벌 게임 산업이 새해에 마주할 구조적 쟁점들이 한꺼번에 드러났습니다. 구직 지원 커뮤니티 ASGC가 2027년 전 세계 게임업계 감원 규모를 사상 최대인 2만 명(폐업 83곳)으로 전망한 가운데, 국내에서는 디플러스 기아 급여 미지급 사태를 계기로 문체부가 e스포츠 임금 체불과 계약 구조 전수조사에 나서겠다고 밝혔고, 러시아 법무부는 『메트로 2039』 출시를 앞둔 4A 게임즈를 '바람직하지 않은 단체'로 지정하며 지정학적 리스크를 키웠습니다.\n\nAI를 둘러싼 전선도 개발 도구를 넘어 '플랫폼 정책과 생태계 관리'로 번지고 있습니다. 소니가 PlayStation 개인정보 처리방침을 개정해 음성·텍스트 채팅과 게임플레이 녹화 등을 별도 옵트아웃 없이 AI 학습에 활용할 수 있게 하면서 반발이 일었고, 스팀은 2026년 신작이 약 3만 5,000건으로 폭증하며 AI 양산작 대응과 큐레이션 사이의 딜레마에 직면했습니다.\n\n그럼에도 엔씨소프트가 '길드워' IP 기반 카드게임 『미스트바운드』로 빌리빌리와 함께 중국 외자판호를 확보하고, 일본 1인 개발작 『메챠 카멜레온』이 올해 2,200만 장 판매를 돌파한 사례는 전략적 다변화와 명확한 콘셉트가 여전히 강력한 해자임을 보여줍니다. 오늘의 글로벌 브리핑, 신작 캘린더, 목요일 공식 트레일러, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #e스포츠 #생성형AI #플레이스테이션 #스팀 #엔씨소프트 #인디게임 #게임트렌드 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-195/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-195/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7544148308102074368/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2026-12-31.png",
+        "grow": {
+          "connected": 2,
+          "followed": 0,
+          "connected_targets": [
+            "Adeliya B.님에게 1촌 신청",
+            "Thiago Cabral님에게 1촌 신청"
+          ],
+          "followed_targets": []
+        },
+        "error": null
+      },
+      "updated_at": "2026-12-31T06:12:41.027539"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 2027년 글로벌 게임업계 감원 2만 명 전망과 문체부 e스포츠 전수조사 추진! 소니 PlayStation 데이터 AI 학습 논란부터 스팀 신작 3.5만 건 폭증, 엔씨 『미스트바운드』 중국 판호, 『메챠 카멜레온』 2,200만 장 돌파까지 2026년 마지막 날의 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- ASGC \"2027년 글로벌 게임업계 감원 2만 명·폐업 83곳 전망\"…역대 최대치 우려\n- 문체부, '디플러스 기아 사태' 계기 e스포츠 임금 체불·계약 구조 전수조사 추진\n- 엔씨소프트 '길드워' IP 카드게임 『미스트바운드』 중국 외자판호 획득 (빌리빌리 퍼블리싱)\n- 소니, PlayStation 개인정보 처리방침 개정…이용자 데이터 AI 학습 활용·옵트아웃 부재 논란\n- 2026년 스팀 신작 출시 약 3만 5,000건 폭증…'AI 저품질 양산작' 속 밸브 큐레이션 딜레마\n- 러시아 법무부, 『메트로 2039』 개발사 4A 게임즈 '바람직하지 않은 단체' 지정\n- 일본 인디 『메챠 카멜레온』 2026년 2,200만 장 판매 돌파 및 신작 대전 게임 예고\n- 연말·새해 주목 신작·업데이트: 『아케이드 아카이브스 2 쿵푸 타이쿤』, 『사내규정위반입니다』, 『진초게』, 『럼블 메이헴 벨트: 레슬링』, 『헤븐 번즈 레드』\n\n🎬 목요일 추천 트레일러: 넥슨 『빈딕투스: 디파잉 페이트』 신규 캐릭터 '녹티아' 공식 스토리 트레일러\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-195/"
-      }
+        "text": "🔥 2027년 글로벌 게임업계 감원 2만 명 전망과 문체부 e스포츠 전수조사 추진! 소니 PlayStation 데이터 AI 학습 논란부터 스팀 신작 3.5만 건 폭증, 엔씨 『미스트바운드』 중국 판호, 『메챠 카멜레온』 2,200만 장 돌파까지 2026년 마지막 날의 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- ASGC \"2027년 글로벌 게임업계 감원 2만 명·폐업 83곳 전망\"…역대 최대치 우려\n- 문체부, '디플러스 기아 사태' 계기 e스포츠 임금 체불·계약 구조 전수조사 추진\n- 엔씨소프트 '길드워' IP 카드게임 『미스트바운드』 중국 외자판호 획득 (빌리빌리 퍼블리싱)\n- 소니, PlayStation 개인정보 처리방침 개정…이용자 데이터 AI 학습 활용·옵트아웃 부재 논란\n- 2026년 스팀 신작 출시 약 3만 5,000건 폭증…'AI 저품질 양산작' 속 밸브 큐레이션 딜레마\n- 러시아 법무부, 『메트로 2039』 개발사 4A 게임즈 '바람직하지 않은 단체' 지정\n- 일본 인디 『메챠 카멜레온』 2026년 2,200만 장 판매 돌파 및 신작 대전 게임 예고\n- 연말·새해 주목 신작·업데이트: 『아케이드 아카이브스 2 쿵푸 타이쿤』, 『사내규정위반입니다』, 『진초게』, 『럼블 메이헴 벨트: 레슬링』, 『헤븐 번즈 레드』\n\n🎬 목요일 추천 트레일러: 넥슨 『빈딕투스: 디파잉 페이트』 신규 캐릭터 '녹티아' 공식 스토리 트레일러\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-195/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2026-12-31T06:12:48.460897"
     }
+  },
+  "email_delivery": {
+    "edition_num": "195",
+    "date": "2026-12-31",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2026-12-31T06:11:21.411894"
   }
 }
