@@ -1,0 +1,428 @@
+{
+  "num": "195",
+  "date": "2026-12-31",
+  "status": "published",
+  "schedule": {
+    "date": "2026-12-31",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_195.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: Gaming industry entering 2027 across three fronts—workforce restructuring and esports governance reform, AI data privacy and an overflow of 35,000 indie releases, and global breakthroughs from licensed card battles to viral indie hits. Composition: On the left, dramatic glowing server racks and swirling privacy shields surround a futuristic game controller beneath stormy clouds; in the center, a gleaming holographic bridge leads toward a luminous 2027 neon metropolis where a lone dark-fantasy warrior stands beside an arena spotlight; on the right, a giant playful chameleon character leaps from a vibrant indie arcade cabinet surrounded by luminous strategy cards. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "release",
+          "game": "아케이드 아카이브스 2 쿵푸 타이쿤 (Arcade Archives 2 Kung-Fu Taikun)",
+          "dev": "햄스터 / 세이부 개발",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "Switch",
+            "PS4",
+            "Switch 2",
+            "PS5",
+            "Xbox Series X|S",
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "1984년 세이부 개발의 아케이드 액션 게임 복각작이 12월 31일 출시됩니다(Switch·PS4는 아케이드 아카이브스, Switch 2·PS5·Xbox Series X|S·PC는 아케이드 아카이브스 2). 첸과 킨포가 문을 두드려 아이템의 짝을 맞추고 근두운·천마 변신 액션으로 스테이지를 공략합니다.",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98875",
+          "source_name": "Famitsu"
+        },
+        {
+          "category": "release",
+          "game": "사내규정위반입니다 (Violation of Company Rules)",
+          "dev": "웨이빙 / 엔박스게임즈",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "텀블벅 펀딩 825%를 달성한 오피스 로맨스 비주얼노벨이 스마일게이트 스토브(STOVE)에 선출시됐습니다. 대화에 맞춰 표정과 시선, 자세가 바뀌는 연출과 선택지에 따른 멀티 엔딩, 6개 언어를 지원합니다.",
+          "country": "KR",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786662",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "진초게 (Jinchoge)",
+          "dev": "후쿠다 료",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "iOS",
+            "Web"
+          ],
+          "color": "#10b981",
+          "note": "정통 4인 리치마작과 뒷세계 느와르 서사를 결합한 작품이 버전 1.5.1과 함께 한국어 포함 5개 언어를 지원하며 iOS와 웹 브라우저로 글로벌 정식 출시됐습니다. 신경망 AI 기보 복기 시스템을 탑재했고 광고·확률형 아이템을 배제했습니다.",
+          "country": "JP",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786634",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "럼블 메이헴 벨트: 레슬링 (Rumble Mayhem Belt: Wrestling)",
+          "dev": "카랄레스키 랩스",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "iOS"
+          ],
+          "color": "#10b981",
+          "note": "로프 반동과 코너 다이브를 펼치는 물리 기반 프로레슬링 대전 게임이 12월 30일 애플 앱스토어에 정식 출시되며 크로스 플랫폼 멀티플레이가 추가됐습니다. 1대1·2대2·4인 난투와 한국어 자막, 아시아 전용 서버를 지원합니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786601",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "update",
+          "game": "헤븐 번즈 레드 — 영춘 2027 & 신 스타일 업데이트",
+          "dev": "WFS / Key",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "12월 31일 신규 레조넌스 SS 스타일 '키류 미야'와 '오가사와라 히사메' 픽업 플라티나 가챠가 시작되며, 1월 1일부터 최대 170연 무료 가챠와 3,000 쿼츠 세뱃돈을 제공하는 영춘 2027 캠페인이 이어집니다.",
+          "country": "JP",
+          "article_url": "https://dengekionline.com/article/202612/98811",
+          "source_name": "電撃オンライン"
+        }
+      ],
+      "events": [
+        {
+          "name": "아라비안 리저널 챔피언십 2026 결승전 (ARC 2026 Finals)",
+          "note": "사우디 e스포츠 연맹과 라이엇 게임즈가 리야드 SEF 아레나에서 공동 개최하는 중동 리그 오브 레전드(LoL) 지역 리그 결승전",
+          "venue": "사우디아라비아 리야드 SEF 아레나",
+          "date": "2027-01-14~2027-01-17",
+          "tag": "e스포츠",
+          "d_day_str": "D-14",
+          "website": "https://www.gamemeca.com/view.php?gid=1786604",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786604"
+        },
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "닌텐도·반다이남코·캡콤·네오위즈 등이 참가하고 스마일게이트 스토브가 스폰서로 참여하는 아시아 주요 오프라인 게임쇼",
+          "venue": "대만 타이베이 난강 전시센터",
+          "date": "2027-01-21~2027-01-24",
+          "tag": "행사",
+          "d_day_str": "D-21",
+          "website": "https://tgs.tca.org.tw",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325000"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "ASGC \"2027년 글로벌 게임업계 감원 2만 명·폐업 83곳 전망\"…올해 1만 3,924명 대비 44% 늘어난 역대 최대치 우려",
+          "source": "인벤",
+          "time": "2026-12-30",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325052"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "문체부, '디플러스 기아 사태' 계기 e스포츠 임금 체불·계약 구조 전수조사 추진…온라인 비방 수익화 대책도 검토",
+          "source": "인벤",
+          "time": "2026-12-30",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325035"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "엔씨소프트 '길드워' IP 카드게임 『미스트바운드』 중국 외자판호 획득…빌리빌리 퍼블리싱으로 모바일·PC 승인",
+          "source": "인벤",
+          "time": "2026-12-30",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325050"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "소니, 플레이스테이션 개인정보 처리방침 개정…이용자 데이터 AI 학습 활용 허용 및 '옵트아웃(거부)' 수단 부재 논란",
+          "source": "PC Gamer",
+          "time": "2026-12-30",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "2026년 스팀 신작 출시 약 3만 5,000건 폭증…'AI 저품질 양산작(Slop)' 범람 속 밸브 큐레이션 강화 딜레마",
+          "source": "PC Gamer",
+          "time": "2026-12-30",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "러시아 법무부, 『메트로 2039』 개발사 4A 게임즈 '바람직하지 않은 단체' 지정…원작자 글루홉스키 \"러시아 내 구매·방송도 불법화\" 비판",
+          "source": "IGN India",
+          "time": "2026-12-30",
+          "country": "IN",
+          "article_url": "https://in.ign.com/metro-2039/280539/metro-author-hits-back-as-russia-designates-developer-4a-games-an-undesirable-organization"
+        },
+        {
+          "category": "issue",
+          "tag": "이슈",
+          "title": "일본 인디 숨바꼭질 게임 『메챠 카멜레온』 2026년 판매 2,200만 장 돌파…개발자 레모리온 \"2027년 신규 플랫폼·신작 대전 게임 준비\"",
+          "source": "4Gamer",
+          "time": "2026-12-30",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/007/G100712/20261230002/"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "2027년을 앞둔 게임 산업의 세 가지 시험대: 고용·거버넌스, AI 경계선, 그리고 장르·인디의 돌파구",
+      "intro": "2026년의 마지막 날, 글로벌 게임 산업은 새해에 마주할 세 갈래 구조적 과제를 한눈에 보여주고 있습니다. ASGC가 2027년 감원 규모를 사상 최대인 2만 명으로 내다본 가운데 국내에서는 디플러스 기아 사태를 계기로 문체부가 e스포츠 업계 전수조사에 착수했고, 러시아 정부의 4A 게임즈 제재는 지정학 리스크가 게임 제작·유통 전반으로 번지는 현실을 드러냈습니다. 동시에 소니의 PlayStation 개인정보 처리방침 개정과 연간 약 3만 5,000건으로 불어난 스팀 신작 홍수는 AI 시대의 데이터 신뢰와 플랫폼 큐레이션 문제를 정면으로 제기하고 있으며, 엔씨소프트의 『미스트바운드』 중국 판호 획득과 『메챠 카멜레온』의 2,200만 장 돌파는 위기 속 새로운 돌파구가 어디에 있는지를 시사합니다.",
+      "points": "첫째, 산업 전반의 체력 저하와 거버넌스 균열을 메우는 '제도적 투명성'이 시급해졌습니다. 아미르 사트밧이 이끄는 ASGC는 2026년 감원 1만 3,924명(폐업 67곳)에 이어 2027년 감원 2만 명·폐업 83곳이라는 역대 최대 규모 전망을 제시했으며, 북미(66%)와 유럽(34% 건수)에 구조조정이 집중되는 양상이 뚜렷합니다. 국내 역시 디플러스 기아의 급여 미지급 사태로 LCK가 1·2군 슬롯 매각 절차에 돌입한 가운데 강유정 문체부 장관이 30일 e스포츠 선수 권익보호 간담회에서 임금 체불·계약 구조 전수조사와 온라인 비방 수익화 대책 검토를 선언했습니다. 여기에 러시아 검찰총장실과 법무부가 내년 2월 『메트로 2039』 출시를 앞둔 4A 게임즈를 '바람직하지 않은 단체'로 등재해 협조 시 최대 징역형 위험까지 거론되면서, 스튜디오와 리그는 제작비·인력뿐 아니라 노무·지정학 거버넌스까지 관리해야 하는 국면에 들어섰습니다.\n\n둘째, 생성형 AI는 이제 개발 보조 도구를 넘어 '플랫폼 정책과 이용자 권리'의 충돌 지점으로 이동했습니다. 소니가 9월 29일 자로 소급 적용한 PlayStation 글로벌 개인정보 처리방침 업데이트를 통해 IP·기기 정보뿐 아니라 음성·텍스트 채팅과 게임플레이 녹화 등을 AI 도구 개발·학습에 활용할 수 있도록 명문화하면서도 별도 옵트아웃 수단을 제공하지 않아 비판이 커지고 있습니다. 한편 SteamDB 집계 기준 올해 스팀 신작 출시가 전년(약 2만 1,000건) 대비 3만 5,000건 수준으로 급증하고 밸브가 심사 적체 속에 내년 2월 스팀 넥스트 페스트를 취소하는 사태까지 벌어지자, 'AI 저품질 양산작을 거르기 위해 심사 장벽을 높여야 하는가'를 두고 논쟁이 거셉니다. 다만 인위적 게이트키핑 역시 선의의 인디 개발자를 막을 수 있어, 투명한 AI 고지·동의 체계와 정교한 추천 알고리즘의 균형이 핵심 과제로 떠올랐습니다.\n\n**셋째, 한파와 과밀 경쟁 속에서도 '파트너십·장르 다변화'와 '초명확한 콘셉트'는 여전히 강력한 해자입니다.** 엔씨소프트가 아레나넷 원작 '길드워' 세계관으로 개발 중인 수집형 카드게임 『미스트바운드』의 중국 외자판호를 빌리빌리 퍼블리싱으로 확보한 것은, 기존 MMORPG·텐센트 중심 공식에서 벗어나 글로벌 동시 전개를 겨냥한 전략적 다변화의 결실입니다. 동시에 1인 개발자 레모리온이 올해 6월 선보인 숨바꼭질 게임 『메챠 카멜레온』이 연말 2,200만 장 판매를 돌파하고 2027년 신규 플랫폼과 신작 대전 게임을 예고한 사례는, 3만 5,000개 신작이 쏟아지는 시장에서도 직관적인 재미와 입소문이 뒷받침되면 압도적인 성과를 낼 수 있음을 증명합니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": true,
+      "game": "빈딕투스: 디파잉 페이트 (Vindictus: Defying Fate)",
+      "title": "Vindictus: Defying Fate - \"To Silence the Screams\" Noctia Character Story",
+      "channel": "Vindictus: Defying Fate",
+      "videoId": "PQVD-wEpUww",
+      "url": "https://www.youtube.com/watch?v=PQVD-wEpUww",
+      "thumbnail": "https://i.ytimg.com/vi/PQVD-wEpUww/hqdefault.jpg",
+      "comment": "넥슨이 개발 중인 다크 판타지 액션 RPG 『빈딕투스: 디파잉 페이트』(PC·PS5)의 신규 캐릭터 '녹티아' 공식 스토리 트레일러입니다. 다른 이들이 듣지 못하는 비명을 잠재우기 위해 전장에 나서는 녹티아의 어두운 서사와 강렬한 다크 판타지 연출을 엿볼 수 있습니다. 짧은 영상 속에서 묵직한 액션의 긴장감을 직접 느껴 보세요! ⚔️🌑",
+      "search_query": "Vindictus Defying Fate Noctia Character Story",
+      "ai_game_name": "빈딕투스: 디파잉 페이트 (Vindictus: Defying Fate)",
+      "ai_reason": "오늘 수집 뉴스(IGN India)에 보도된 넥슨의 다크 판타지 액션 RPG 『빈딕투스: 디파잉 페이트』 신규 캐릭터 녹티아 공식 스토리 트레일러"
+    },
+    "epic": {
+      "enabled": false,
+      "title": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Arcade Archives 2 Kung-Fu Taikun",
+        "releases.0.note": "A faithful revival of Seibu Kaihatsu's 1984 arcade action title launches on December 31 (Arcade Archives for Switch/PS4, Arcade Archives 2 for Switch 2/PS5/Xbox Series X|S/PC). Guide Chen and Kinpo to knock doors, match item pairs, and transform to clear stages.",
+        "releases.0.dev": "HAMSTER / Seibu Kaihatsu",
+        "releases.1.game": "Violation of Company Rules",
+        "releases.1.note": "Having reached 825% of its Tumblbug crowdfunding goal, this office romance visual novel launches early on Smilegate STOVE with dynamic expression and posture shifts, branching endings, and 6-language support.",
+        "releases.1.dev": "Waiving / NBOXGAMES",
+        "releases.2.game": "Jinchoge",
+        "releases.2.note": "Combining authentic four-player Riichi Mahjong with an underworld noir story, Jinchoge launches globally on iOS and web browsers with its v1.5.1 update, featuring neural-AI match analysis, five languages, and zero ads or gacha.",
+        "releases.2.dev": "Ryo Fukuda",
+        "releases.3.game": "Rumble Mayhem Belt: Wrestling",
+        "releases.3.note": "A physics-based pro-wrestling brawler featuring rope rebounds and corner dives officially launched on the iOS App Store on December 30 with new cross-platform multiplayer, 1v1/2v2/4-player brawls, and Asian servers.",
+        "releases.3.dev": "Karaleski Labs",
+        "releases.4.game": "Heaven Burns Red — New Year 2027 & New SS Styles",
+        "releases.4.note": "Featured Platinum Gacha banners for new Resonance SS Styles Miya Kiryu and Hisame Ogasawara kick off December 31, followed January 1 by the New Year 2027 campaign offering up to 170 free pulls and 3,000 Quartz.",
+        "releases.4.dev": "WFS / Key",
+        "events.0.name": "Arabian Regional Championship 2026 Finals (ARC 2026)",
+        "events.0.note": "Middle East League of Legends regional esports finals co-hosted by the Saudi Esports Federation and Riot Games at SEF Arena in Riyadh",
+        "events.0.venue": "SEF Arena, Riyadh, Saudi Arabia",
+        "events.1.name": "Taipei Game Show 2027",
+        "events.1.note": "Major Asian offline gaming expo featuring Nintendo, Bandai Namco, Capcom, and Neowiz, with Smilegate STOVE joining as a sponsor",
+        "events.1.venue": "Taipei Nangang Exhibition Center, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "ASGC Projects Record 20,000 Game Industry Layoffs and 83 Studio Closures in 2027, Up 44% From 2026",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-30",
+        "items.1.title": "Korea's Culture Ministry Launches Industry-Wide Esports Probe Over Unpaid Wages and Contracts After Dplus KIA Crisis",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-30",
+        "items.2.title": "NCSoft's Guild Wars Card Game Mistbound Wins Chinese Publishing License for Mobile and PC With Bilibili",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-30",
+        "items.3.title": "Sony Updates PlayStation Privacy Policy to Allow AI Training on User Data With No Clear Opt-Out",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-30",
+        "items.4.title": "Steam Hits ~35,000 New Releases in 2026, Fueling Debate Over AI Slop and Valve's Curation Dilemma",
+        "items.4.source": "PC Gamer",
+        "items.4.time": "2026-12-30",
+        "items.5.title": "Russia Designates Metro 2039 Developer 4A Games an 'Undesirable Organization,' Author Glukhovsky Condemns Ban",
+        "items.5.source": "IGN India",
+        "items.5.time": "2026-12-30",
+        "items.6.title": "Japanese Indie Hide-and-Seek Hit Mecha Chameleon Surpasses 22M Sales in 2026; Dev Teases New Versus Game",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-30"
+      },
+      "drk": {
+        "title": "Three Tests Heading Into 2027: Labor & Governance, AI Data Boundaries, and Indie/Genre Breakthroughs",
+        "intro": "On the final day of 2026, the global game industry reveals three defining fault lines for the year ahead. While ASGC forecasts a record 20,000 layoffs in 2027, South Korea's Culture Ministry has launched an industry-wide esports labor investigation following Dplus KIA's wage crisis, and Russia's blacklisting of Metro 2039 studio 4A Games underscores escalating geopolitical risks. Simultaneously, Sony's updated PlayStation privacy policy and a surge to ~35,000 annual Steam releases spotlight mounting tensions over AI training data and store curation—even as NCSoft's Chinese license for Mistbound and Mecha Chameleon's 22 million sales show where durable breakthroughs lie.",
+        "points": "First, institutional resilience and governance transparency are becoming urgent industry-wide priorities. Amir Satvat's ASGC tracked 13,924 layoffs and 67 studio closures in 2026 (up 51% from 2025) and projects 20,000 job losses and 83 closures in 2027—with North America (66% of cuts) and Europe (34% of events) accounting for the vast majority. In South Korea, after Dplus KIA's unpaid salaries prompted the LCK to initiate a direct sale of its 1st- and 2nd-team league slots, Culture Minister Kang Yoo-jung pledged a sweeping audit of esports wages, contracts, and online harassment monetization. Add Russia's Justice Ministry placing Malta-registered 4A Games on its 'undesirable organizations' list ahead of Metro 2039's February 4 launch—exposing anyone cooperating with the studio to potential prison terms—and studios face growing legal and operational complexity beyond development itself.\n\nSecond, generative AI has shifted from a back-office tool to a direct flashpoint between platform policies and player rights. Sony's updated PlayStation privacy policy, retroactively effective September 29, 2026, authorizes using device info, voice/text chat contents, support calls, and gameplay recordings to develop and train AI tools without offering an opt-out mechanism. Meanwhile, SteamDB data shows ~35,000 new games hit Steam in 2026 (up from ~21,000 last year) amid AI-accelerated production, straining Valve's review pipeline enough to cancel February's Next Fest and sparking debate over stricter store gatekeeping—though heavy-handed vetting risks harming genuine indie creators.\n\n**Third, even in a crowded, turbulent market, strategic diversification and crystal-clear concepts continue to win.** NCSoft securing a Chinese foreign license for its ArenaNet-supervised Guild Wars card battler Mistbound with Bilibili signals a deliberate pivot beyond MMORPGs and Tencent toward synchronized global publishing. Likewise, solo developer LEMORION crossing 22 million copies sold in 2026 with the accessible hide-and-seek hit Mecha Chameleon—while teasing new platforms and a competitive sequel for 2027—proves that unmistakable playability can still break through 35,000 competing releases."
+      },
+      "trailer": {
+        "game": "Vindictus: Defying Fate",
+        "title": "Vindictus: Defying Fate - \"To Silence the Screams\" Noctia Character Story",
+        "comment": "Here is the official character story trailer for Noctia in Nexon's dark fantasy action RPG Vindictus: Defying Fate (PC and PS5). Step into Noctia's haunting past and heavy dark-fantasy atmosphere as she fights to silence screams no one else can hear. Check out this brief trailer for a first taste of the intense combat ahead! ⚔️🌑"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "アーケードアーカイブス2 功夫大君",
+        "releases.0.note": "1984年にセイブ開発から発売されたアクションゲームが12月31日に復刻配信されます（Switch・PS4はアケアカ、Switch 2・PS5・Xbox Series X|S・PCはアケアカ2）。チェンとキンポーを操作し、ドアから現れるアイテムのペアを揃えてステージを進めます。",
+        "releases.0.dev": "ハムスター / セイブ開発",
+        "releases.1.game": "社内規定違反です（Violation of Company Rules）",
+        "releases.1.note": "Tumblbugで目標比825%を達成したオフィスロマンス・ビジュアルノベルがSmilegate STOVEで先行配信されました。会話に応じた表情・視線・姿勢の変化やマルチエンディング、6言語に対応します。",
+        "releases.1.dev": "Waiving / NBOXGAMES",
+        "releases.2.game": "沈丁花（Jinchoge）",
+        "releases.2.note": "本格4人リーチ麻雀と裏社会のノワール物語を融合した作品が、Ver.1.5.1で日本語・韓国語など5言語に対応しiOSとWebブラウザ向けにグローバル正式配信されました。AI棋譜検討を搭載し、広告・ガチャ要素を完全に排除しています。",
+        "releases.2.dev": "福田凌",
+        "releases.3.game": "Rumble Mayhem Belt: Wrestling",
+        "releases.3.note": "物理演算ベースの対戦プロレスゲームが12月30日にiOS App Storeで正式配信され、クロスプラットフォーム対戦にも対応しました。1対1や4人乱闘、アジア専用サーバーや韓国語字幕を備えています。",
+        "releases.3.dev": "Karaleski Labs",
+        "releases.4.game": "ヘブンバーンズレッド — 迎春2027＆新スタイル更新",
+        "releases.4.note": "12月31日より新レゾナンスSSスタイル「桐生美也」「小笠原緋雨」のピックアップガチャが開幕し、1月1日からは最大170連無料ガチャや3,000クォーツのお年玉がもらえる迎春2027キャンペーンが順次実施されます。",
+        "releases.4.dev": "WFS / Key",
+        "events.0.name": "アラビアン・リージョナル・チャンピオンシップ 2026 決勝（ARC 2026）",
+        "events.0.note": "サウジeスポーツ連盟とライアットゲームズがリヤドのSEFアリーナで共同開催する中東LoL地域リーグ決勝戦",
+        "events.0.venue": "サウジアラビア・リヤド SEFアリーナ",
+        "events.1.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.1.note": "任天堂・バンダイナムコ・カプコン・NEOWIZらが出展し、スマイルゲートSTOVEがスポンサー参加するアジア主要オフラインゲーム展示会",
+        "events.1.venue": "台湾・台北南港展覧館"
+      },
+      "briefing": {
+        "items.0.title": "ASGC「2027年の世界ゲーム業界リストラは2万人・スタジオ閉鎖83社へ」…2026年の1万3,924人から44%増の見通し",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-30",
+        "items.1.title": "韓国・文化体育観光部、Dplus KIA給与未払い問題を受けeスポーツ界の賃金・契約実態の全数調査を推進",
+        "items.1.source": "Inven",
+        "items.1.time": "2026-12-30",
+        "items.2.title": "NCSoft、『ギルドウォーズ』IPのカードゲーム『MISTBOUND』で中国外資版号を取得…Bilibili運営でモバイル・PC承認",
+        "items.2.source": "Inven",
+        "items.2.time": "2026-12-30",
+        "items.3.title": "ソニー、PlayStationのプライバシーポリシーを改定…ユーザーデータのAI学習利用を認めオプトアウト手段なしと物議",
+        "items.3.source": "PC Gamer",
+        "items.3.time": "2026-12-30",
+        "items.4.title": "2026年のSteam新作リリースが約3万5,000本へ急増…「AI粗製ゲーム」の氾濫とValveの審査ジレンマ",
+        "items.4.source": "PC Gamer",
+        "items.4.time": "2026-12-30",
+        "items.5.title": "ロシア法務省、『Metro 2039』開発元4A Gamesを「望ましくない団体」に指定…原作者グルホフスキー氏が非難",
+        "items.5.source": "IGN India",
+        "items.5.time": "2026-12-30",
+        "items.6.title": "日本のインディーかくれんぼゲーム『めっちゃカメレオン』2026年販売2,200万本突破…LEMORION氏「2027年に新機種・新対戦作を準備」",
+        "items.6.source": "4Gamer",
+        "items.6.time": "2026-12-30"
+      },
+      "drk": {
+        "title": "2027年を前にしたゲーム産業3つの試練：雇用とガバナンス、AIデータ境界線、そしてジャンル・インディーの突破口",
+        "intro": "2026年最後の日、世界のゲーム産業が新年を迎えるにあたって直面する3つの構造的課題が鮮明になりました。ASGCが2027年のリストラ規模を過去最大の2万人と予測するなか、韓国ではDplus KIA問題を契機に政府がeスポーツ業界の全数調査へ踏み出し、ロシアによる4A Games制裁は地政学リスクの深刻化を映し出しています。同時に、ソニーのPlayStationプライバシーポリシー改定と年間約3万5,000本に達したSteam新作の洪水はAI時代の信頼と審査の在り方を問い、NCSoftの中国版号取得や『めっちゃカメレオン』の2,200万本突破は新たな活路を示しています。",
+        "points": "第一に、業界全体の体力低下とガバナンスのほころびを補う制度面の透明性が急務となっています。アミール・サトバット氏率いるASGCの集計では2026年の人員削減が1万3,924人（閉鎖67社）と前年比51%増え、2027年には2万人・83社へ拡大する見通しで、北米（人数の66%）と欧州（件数の34%）に集中しています。韓国でもDplus KIAの給与未払いを受けLCKが1・2軍リーグ枠の売却手続きに入るなか、カン・ユジョン文体部長官が30日にeスポーツの賃金・契約構造の全数調査や誹謗中傷の収益化対策を表明しました。さらに2月4日に『Metro 2039』発売を控える4A Gamesがロシアで「望ましくない団体」に指定され、協力者に刑事罰のリスクまで生じたことは、開発以外の法務・地政学リスク管理の重みを物語っています。\n\n第二に、生成AIは制作補助から「プラットフォーム規約とユーザー権利」が衝突する主戦場へと移りました。ソニーは2026年9月29日付で遡及適用されるPlayStationのグローバル・プライバシーポリシーを改定し、端末やIPに加え音声・テキストチャットやサポート通話、プレイ録画までAIツールの開発・学習に利用可能としつつ明確なオプトアウト手段を設けず議論を呼んでいます。一方、SteamDBによると2026年のSteam新作は約3万5,000本（前年約2万1,000本）へ急増し、Valveが審査遅延を理由に2月のNext Festを中止したことで「AI粗製作品（Slop）を防ぐため審査を厳格化すべきか」という論争が再燃しています。ただし過度な検閲は誠実なインディー開発者を締め出す恐れもあり、透明な同意設計と発見性の両立が課題です。\n\n**第三に、厳しい環境と過密競争のなかでも「戦略的な多角化」と「明快なコンセプト」は依然として強い競争力となります。** NCSoftがArenaNet監修のもと『ギルドウォーズ』IPで開発するコレクタブルカードゲーム『MISTBOUND』がBilibili運営により中国外資版号を取得した事例は、従来のMMORPGとテンセント中心の枠を超え、世界同時展開を視野に入れた多角化の成果です。同時に、個人開発者LEMORION氏の『めっちゃカメレオン』が2026年だけで2,200万本を売り上げ、2027年に向けて対応機種追加と新たな対戦ゲームを予告した事実は、3万5,000本がひしめく市場でも直感的な面白さが圧倒的な突破口を開けることを証明しています。"
+      },
+      "trailer": {
+        "game": "Vindictus: Defying Fate",
+        "title": "Vindictus: Defying Fate - \"To Silence the Screams\" Noctia Character Story",
+        "comment": "ネクソンが開発中のダークファンタジー・アクションRPG『Vindictus: Defying Fate』（PC・PS5）から、新キャラクター「ノクティア」の公式ストーリー映像です。他の誰にも聞こえない叫びを鎮めるために戦うノクティアの重厚な物語と、濃密なダークファンタジーの演出を垣間見ることができます。迫力のバトルの序章を短い映像でぜひチェックしてみてください！⚔️🌑"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "2027년 게임업계 2만 명 감원 전망·소니 PS 데이터 AI 학습 논란 & 『메챠 카멜레온』 2,200만 장 돌파 ⚡",
+    "en": "20,000 Layoffs Projected for 2027, PlayStation AI Data Policy Backlash & Mecha Chameleon Hits 22M Sales ⚡",
+    "ja": "2027年ゲーム業界2万人リストラ予測・PSデータのAI学習規約物議＆『めっちゃカメレオン』2,200万本突破 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "2027년 게임업계 역대 최대 2만 명 감원 전망과 문체부 e스포츠 전수조사! 소니 PS 데이터 AI 학습 논란, 스팀 신작 3.5만 건 폭증, 엔씨 『미스트바운드』 중국 판호, 『메챠 카멜레온』 2,200만 장 돌파까지 2026년 마지막 날 핵심 브리핑을 전합니다. 🎮⚡\nhttps://www.gtplayer.net/edition-195/\n#게임산업 #게임뉴스 #빈딕투스디파잉페이트 #스팀 #AI #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "12월 31일 오늘의 게임 소식 🎮\n\n📰 [뉴스] ASGC \"2027년 게임업계 2만 명 감원·83곳 폐업 전망\" · 문체부 '디플러스 기아 사태' 계기 e스포츠 전수조사 추진 · 엔씨소프트 『미스트바운드』 중국 외자판호 획득 · 소니 PlayStation 데이터 AI 학습 정책·옵트아웃 부재 논란 · 2026년 스팀 신작 3.5만 건 폭증과 큐레이션 딜레마 · 러시아 『메트로 2039』 개발사 4A 게임즈 제재 · 『메챠 카멜레온』 2,200만 장 돌파\n📅 [출시·업데이트] 아케이드 아카이브스 2 쿵푸 타이쿤 · 사내규정위반입니다 · 진초게 · 럼블 메이헴 벨트: 레슬링 · 헤븐 번즈 레드 영춘 2027\n🎬 [목요일 트레일러] 넥슨 『빈딕투스: 디파잉 페이트』 녹티아 공식 스토리 트레일러\n✍️ [인사이트] 2027년을 앞둔 게임 산업의 세 가지 시험대: 고용·거버넌스, AI 경계선, 장르·인디의 돌파구\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #빈딕투스디파잉페이트 #메챠카멜레온 #미스트바운드 #플레이스테이션 #스팀게임 #헤븐번즈레드 #사내규정위반입니다 #게임산업 #게임트렌드 #오늘의게임 #GTPlayer",
+          "image_paths": [
+            "web/instagram/edition_195/card_cover.png",
+            "web/instagram/edition_195/card_news.png",
+            "web/instagram/edition_195/card_calendar.png",
+            "web/instagram/edition_195/card_drk.png"
+          ],
+          "posted": false
+        }
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "2027년을 앞둔 게임 산업의 세 가지 시험대: 고용·거버넌스, AI 경계선, 그리고 장르·인디의 돌파구 ⚡\n\n2026년의 마지막 날, 글로벌 게임 산업이 새해에 마주할 구조적 쟁점들이 한꺼번에 드러났습니다. 구직 지원 커뮤니티 ASGC가 2027년 전 세계 게임업계 감원 규모를 사상 최대인 2만 명(폐업 83곳)으로 전망한 가운데, 국내에서는 디플러스 기아 급여 미지급 사태를 계기로 문체부가 e스포츠 임금 체불과 계약 구조 전수조사에 나서겠다고 밝혔고, 러시아 법무부는 『메트로 2039』 출시를 앞둔 4A 게임즈를 '바람직하지 않은 단체'로 지정하며 지정학적 리스크를 키웠습니다.\n\nAI를 둘러싼 전선도 개발 도구를 넘어 '플랫폼 정책과 생태계 관리'로 번지고 있습니다. 소니가 PlayStation 개인정보 처리방침을 개정해 음성·텍스트 채팅과 게임플레이 녹화 등을 별도 옵트아웃 없이 AI 학습에 활용할 수 있게 하면서 반발이 일었고, 스팀은 2026년 신작이 약 3만 5,000건으로 폭증하며 AI 양산작 대응과 큐레이션 사이의 딜레마에 직면했습니다.\n\n그럼에도 엔씨소프트가 '길드워' IP 기반 카드게임 『미스트바운드』로 빌리빌리와 함께 중국 외자판호를 확보하고, 일본 1인 개발작 『메챠 카멜레온』이 올해 2,200만 장 판매를 돌파한 사례는 전략적 다변화와 명확한 콘셉트가 여전히 강력한 해자임을 보여줍니다. 오늘의 글로벌 브리핑, 신작 캘린더, 목요일 공식 트레일러, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #e스포츠 #생성형AI #플레이스테이션 #스팀 #엔씨소프트 #인디게임 #게임트렌드 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-195/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 2027년 글로벌 게임업계 감원 2만 명 전망과 문체부 e스포츠 전수조사 추진! 소니 PlayStation 데이터 AI 학습 논란부터 스팀 신작 3.5만 건 폭증, 엔씨 『미스트바운드』 중국 판호, 『메챠 카멜레온』 2,200만 장 돌파까지 2026년 마지막 날의 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- ASGC \"2027년 글로벌 게임업계 감원 2만 명·폐업 83곳 전망\"…역대 최대치 우려\n- 문체부, '디플러스 기아 사태' 계기 e스포츠 임금 체불·계약 구조 전수조사 추진\n- 엔씨소프트 '길드워' IP 카드게임 『미스트바운드』 중국 외자판호 획득 (빌리빌리 퍼블리싱)\n- 소니, PlayStation 개인정보 처리방침 개정…이용자 데이터 AI 학습 활용·옵트아웃 부재 논란\n- 2026년 스팀 신작 출시 약 3만 5,000건 폭증…'AI 저품질 양산작' 속 밸브 큐레이션 딜레마\n- 러시아 법무부, 『메트로 2039』 개발사 4A 게임즈 '바람직하지 않은 단체' 지정\n- 일본 인디 『메챠 카멜레온』 2026년 2,200만 장 판매 돌파 및 신작 대전 게임 예고\n- 연말·새해 주목 신작·업데이트: 『아케이드 아카이브스 2 쿵푸 타이쿤』, 『사내규정위반입니다』, 『진초게』, 『럼블 메이헴 벨트: 레슬링』, 『헤븐 번즈 레드』\n\n🎬 목요일 추천 트레일러: 넥슨 『빈딕투스: 디파잉 페이트』 신규 캐릭터 '녹티아' 공식 스토리 트레일러\n🎮 Dr. K 인사이트 전문과 전체 브리핑은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-195/"
+      }
+    }
+  }
+}
