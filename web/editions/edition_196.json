@@ -412,25 +412,82 @@
       "results": {
         "carousel": {
           "caption": "1월 1일 새해 첫 게임 소식 🎮\n\n📰 [뉴스] 에픽게임즈 팀 스위니 \"AI 적응 남은 시간 몇 달뿐\" · '게임 UI 데이터베이스' AI 무단 복제 논란 · 소니 미국 정부 상대 관세 환급 소송 · 『GTA 6』 누적 매출 57억 달러 돌파 · SNK 전사 200명 채용 및 휴면 IP 부활 · 2026년 서비스 종료 154종 vs 스팀 신작 3.4만 종 · AI 1인 개발 『슬롯바운드』 20만 장 돌파\n📅 [출시·업데이트] 승리의 여신: 니케 '도로시: 갓데스' · 우마무스메 '모리스' · FGO '아오자키 토우코' · 아웃 오브 이어샷 · 아카식\n🎁 [금요일 무료 게임] 에픽게임즈 스토어 『PAYDAY 3』 무료 배포 & 스팀 『Red Dead Redemption 2』 75% 할인\n✍️ [인사이트] 2027년 새해 첫날 마주한 AI 속도전과 저작권의 경계, 그리고 초대형 IP·레거시의 생존 전략\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #팀스위니 #생성형AI #GTA6 #소니 #플레이스테이션 #SNK #메탈슬러그 #승리의여신니케 #우마무스메 #페이트그랜드오더 #페이데이3 #레드데드리뎀션2 #무료게임 #스팀게임 #게임산업 #GTPlayer",
-          "posted": false
+          "image_paths": [
+            "web/instagram/edition_196/card_cover.png",
+            "web/instagram/edition_196/card_news.png",
+            "web/instagram/edition_196/card_calendar.png",
+            "web/instagram/edition_196/card_drk.png"
+          ],
+          "posted": false,
+          "data": {
+            "success": false,
+            "id": null,
+            "url": null,
+            "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+          },
+          "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
         }
       },
       "freegames_results": {
-        "caption": "1월 1일 🎁 놓치면 손해인 새해 첫 주 무료 게임 소식!\n\n이번 주 에픽게임즈 스토어에서 최대 4인 협동 하이스트 FPS 『PAYDAY 3』를 무료로 배포하고 있습니다! 뉴욕으로 돌아온 페이데이 갱이 되어 완벽한 잠입이나 화려한 총격전 강도 작전을 펼쳐 보세요. 무료 배포는 2027년 1월 8일 오전 1시(KST)까지 진행되니 기한 내 꼭 라이브러리에 영구 소장하세요! 🔥\n\n스팀 겨울 할인에서는 락스타 게임즈의 서부 오픈월드 명작 『Red Dead Redemption 2』가 75% 역대급 할인 중입니다! 1월 5일 오전 3시(KST)까지 이어지는 기회를 놓치지 마세요! 🤠\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀게임추천 #스팀할인 #페이데이3 #PAYDAY3 #레드데드리뎀션2 #RDR2 #게임뉴스 #게임추천 #신년게임 #PC게임 #협동게임 #FPS게임 #오픈월드게임 #게이머 #게임정보 #오늘의게임 #주말게임 #GTPlayer"
-      }
+        "success": false,
+        "id": null,
+        "url": null,
+        "error": "Instagram (instagrapi) 업로드 실패: {\"message\":\"challenge_required\",\"status\":\"fail\"} | 브라우저 폴백: Instagram 계정 보안 잠금/이메일 인증 필요 (https://www.instagram.com/auth_platform/challengepicker/)"
+      },
+      "updated_at": "2027-01-01T06:10:49.525816",
+      "freegames_updated_at": "2027-01-01T06:10:57.413815"
     },
     "linkedin": {
       "results": {
-        "posted": false,
+        "posted": true,
         "text": "2027년 새해 첫날 마주한 AI 속도전과 저작권의 경계, 그리고 초대형 IP·레거시의 생존 전략 ⚡\n\n새해 첫 아침부터 게임 산업의 구조적 변화가 선명하게 드러나고 있습니다. 에픽게임즈 팀 스위니 CEO는 \"약 3개월 전 AI가 기존 게임 개발 방식을 대체할 수준에 도달했으며, 개발자들에게 남은 적응 시간은 몇 년이 아니라 몇 달\"이라고 경고했습니다. 실제로 비전공자 1인 개발자 김민 대표(옵티마 아치)가 AI로 코드와 시각 요소를 구축하고 직접 밸런스를 다듬어 출시 일주일 만에 20만 장·18억 원 매출을 올린 『슬롯바운드』가 인벤 '올해의 인물'에 오르며 AI 활용의 상업적 잠재력을 증명했습니다. 그러나 같은 날 '게임 UI 데이터베이스 2.0' 제작자가 AI 에이전트로 수개월간 자료를 무단 수집해 유사한 이름의 아류 사이트를 만든 사례를 고발하며 창작 생태계의 윤리와 저작권 경계선 문제가 정면으로 떠올랐습니다.\n\n동시에 거시 환경과 시장 양극화도 거세지고 있습니다. 소니는 미 연방대법원의 비상 관세 위헌 판결 이후 이자 포함 전액 환급을 요구하며 미국 국제무역법원(CIT)에 소송을 제기했고, 『GTA 6』는 출시 한 달여 만에 누적 매출 57억 달러를 돌파하며 경쟁작 4종 합산의 3.6배를 기록했습니다. 2026년 한 해 동안 라이브 서비스 게임 154종(평균 수명 약 4.1년)이 막을 내리고 스팀 신작이 3만 4,823종으로 급팽창한 가운데, SNK가 전사 200명 규모의 대규모 채용을 선언하고 격투 게임·『메탈슬러그』와 휴면 IP 부활에 나선 행보는 결국 '신뢰할 수 있는 기술 내재화'와 '고유 IP·인재 기반'이 2027년의 핵심 경쟁력임을 보여줍니다.\n\n오늘의 글로벌 브리핑, 신년 게임 캘린더, 에픽·스팀 무료 및 할인 소식, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #생성형AI #저작권 #GTA6 #소니 #SNK #스팀 #인디게임 #GTPlayer",
-        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-196/"
-      }
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-196/",
+        "comment_posted": true,
+        "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7544510556146323456/",
+        "screenshot_path": "C:\\Users\\ggamy\\OneDrive\\Desktop\\R_GTplayerNet\\.tmp\\linkedin_published_2027-01-01.png",
+        "grow": {
+          "connected": 2,
+          "followed": 1,
+          "connected_targets": [
+            "김기훈님에게 1촌 신청",
+            "Siyoung Yang님에게 1촌 신청"
+          ],
+          "followed_targets": [
+            "Jihwan (Evans) Oh님 팔로우"
+          ]
+        },
+        "error": null
+      },
+      "updated_at": "2027-01-01T06:12:18.313339"
     },
     "youtube_community": {
       "results": {
         "posted": false,
-        "text": "🔥 새해 첫 게임 산업 브리핑! 팀 스위니 \"AI 적응 남은 시간 몇 달뿐\" 경고부터 소니의 미국 관세 환급 소송, 『GTA 6』 누적 매출 57억 달러 돌파, SNK 200명 대규모 채용까지 2027년 1월 1일 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 팀 스위니 CEO \"AI가 기존 게임 개발 대체 수준 도달…개발자 적응 시간 몇 달뿐\"\n- '게임 UI 데이터베이스' 제작자, AI 무단 스크래핑 모방 사이트 등장에 창작자 도용 규탄\n- 소니, 미국 비상 관세 위헌 판결에 전액 환급 요구하며 미국 국제무역법원(CIT) 제소\n- 『GTA 6』 출시 한 달여 만에 누적 매출 57억 달러 돌파…주간 판매 250만 장 기록\n- SNK, '제2의 황금기' 겨냥 전사 200명 규모 채용…격투 게임·『메탈슬러그』 및 휴면 IP 부활\n- 2026년 서비스 종료 게임 154종(평균 4.1년) 집계…스팀 신작 3만 4,823종으로 급팽창\n- 비전공자 1인 AI 개발작 『슬롯바운드』 김민 대표, 인벤 '올해의 인물' 선정 (초기 20만 장 돌파)\n- 금요일 무료·할인 혜택: 에픽 『PAYDAY 3』 무료 배포(1/8 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 신년 게임 업데이트 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-196/"
-      }
+        "text": "🔥 새해 첫 게임 산업 브리핑! 팀 스위니 \"AI 적응 남은 시간 몇 달뿐\" 경고부터 소니의 미국 관세 환급 소송, 『GTA 6』 누적 매출 57억 달러 돌파, SNK 200명 대규모 채용까지 2027년 1월 1일 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 팀 스위니 CEO \"AI가 기존 게임 개발 대체 수준 도달…개발자 적응 시간 몇 달뿐\"\n- '게임 UI 데이터베이스' 제작자, AI 무단 스크래핑 모방 사이트 등장에 창작자 도용 규탄\n- 소니, 미국 비상 관세 위헌 판결에 전액 환급 요구하며 미국 국제무역법원(CIT) 제소\n- 『GTA 6』 출시 한 달여 만에 누적 매출 57억 달러 돌파…주간 판매 250만 장 기록\n- SNK, '제2의 황금기' 겨냥 전사 200명 규모 채용…격투 게임·『메탈슬러그』 및 휴면 IP 부활\n- 2026년 서비스 종료 게임 154종(평균 4.1년) 집계…스팀 신작 3만 4,823종으로 급팽창\n- 비전공자 1인 AI 개발작 『슬롯바운드』 김민 대표, 인벤 '올해의 인물' 선정 (초기 20만 장 돌파)\n- 금요일 무료·할인 혜택: 에픽 『PAYDAY 3』 무료 배포(1/8 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 신년 게임 업데이트 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-196/",
+        "error": "YouTube Community posting failed"
+      },
+      "updated_at": "2027-01-01T06:12:25.183750"
     }
+  },
+  "email_delivery": {
+    "edition_num": "196",
+    "date": "2027-01-01",
+    "by_lang": {
+      "ko": {
+        "sent": 8,
+        "target": 8
+      },
+      "en": {
+        "sent": 1,
+        "target": 1
+      },
+      "ja": {
+        "sent": 1,
+        "target": 1
+      }
+    },
+    "total_sent": 10,
+    "unique_subscribers": 8,
+    "recorded_at": "2027-01-01T06:10:40.949569"
   }
 }
