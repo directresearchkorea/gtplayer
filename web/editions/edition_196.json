@@ -1,0 +1,436 @@
+{
+  "num": "196",
+  "date": "2027-01-01",
+  "status": "published",
+  "schedule": {
+    "date": "2027-01-01",
+    "time": "06:15",
+    "target": "all",
+    "languages": [
+      "ko",
+      "en",
+      "ja"
+    ]
+  },
+  "cover_image": "assets/scenes/cover_edition_196.png",
+  "cover_prompt": "High-detail editorial illustration for a gaming industry newsletter cover. Main theme: New Year 2027 crossroads in the global game industry—hyper-accelerated AI game creation clashing with UI copyright defense, console tariff battles against a towering mega-IP blockbuster skyline, and retro arcade legends reborn amid shifting live-service tides. Composition: On the left, luminous neural threads weave a glowing slot-machine dungeon prototype while a crystalline shield blocks a shadowy duplicate prism from copying golden interface blueprints; in the center, a sleek futuristic console stands beside classical courthouse pillars facing a colossal neon metropolis tower; on the right, classic arcade cabinets and retro action heroes emerge from warm golden light while fading holographic mobile portals drift skyward. Style: sleek modern digital concept art, atmospheric lighting, rich cinematic composition, 16:9 widescreen aspect ratio, no text, no watermarks, no logos, no letters.",
+  "sections": {
+    "calendar": {
+      "enabled": true,
+      "releases": [
+        {
+          "category": "update",
+          "game": "승리의 여신: 니케 — 신년 '도로시: 갓데스' 업데이트",
+          "dev": "시프트업 / 레벨 인피니트 (SHIFT UP / Level Infinite)",
+          "date": "1월 1일(금)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "1월 1일부터 신규 수냉 코드 SSR 필그림 니케 '도로시: 갓데스' 특수 모집과 풀 보이스 스토리 이벤트 'FAIRY TALE'S END'가 시작됩니다. 신년 스페셜 재모집('스노우 화이트: 헤비암즈')과 최대 14일 로그인 보상 이벤트도 함께 진행됩니다.",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325057",
+          "source_name": "인벤"
+        },
+        {
+          "category": "update",
+          "game": "우마무스메 프리티 더비 — 신 우마무스메 '모리스' 실장",
+          "dev": "사이게임즈 (Cygames)",
+          "date": "1월 1일(금)",
+          "platforms": [
+            "iOS",
+            "Android",
+            "PC"
+          ],
+          "color": "#3b82f6",
+          "note": "2027년 1월 1일 0시(JST) 새해 개막과 동시에 신규 육성 우마무스메 '★3 [Radiant Hero] 모리스'(CV: 미즈노 사쿠)가 프리미엄 프리티 더비 가챠에 실장됩니다. 이번 프리미엄 가챠는 전체 ★3 제공 확률이 기존 대비 1.5배로 상향됩니다.",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/414/G041434/20261231001/",
+          "source_name": "4Gamer"
+        },
+        {
+          "category": "update",
+          "game": "페이트/그랜드 오더 — 2027 정월 서번트 '아오자키 토우코' 실장",
+          "dev": "라센글 / 타입문 / 애니플렉스 (Lasengle / TYPE-MOON / Aniplex)",
+          "date": "1월 1일(금)",
+          "platforms": [
+            "iOS",
+            "Android"
+          ],
+          "color": "#3b82f6",
+          "note": "『공의 경계』와 『마법사의 밤』의 인형사 '아오자키 토우코'(CV: 아오키 루리코)가 2027년 정월 서번트 사상 첫 ★5 캐스터로 1월 1일 실장됩니다. 코야마 히로카즈가 일러스트를 담당했으며 보구명은 '가람의 당(언프레임드 스카 레드)'입니다.",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/99000",
+          "source_name": "Famitsu"
+        },
+        {
+          "category": "release",
+          "game": "아웃 오브 이어샷 (Out of Earshot)",
+          "dev": "스카릭스 / 파트메스 (Skarix / Patmes)",
+          "date": "12월 31일(목)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "빛이 전혀 없는 칠흑의 공간에서 발소리와 근거리 음성 채팅 등 '소리'의 반향만으로 시야를 밝히며 생존자와 사냥꾼으로 나뉘어 대결하는 최대 8인 멀티플레이 공포 숨바꼭질 게임이 12월 31일 스팀에 정식 출시됐습니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786721",
+          "source_name": "게임메카"
+        },
+        {
+          "category": "release",
+          "game": "아카식 (Akashic)",
+          "dev": "야야피피 / 바마오기 (Yayapipi / Bamaogi)",
+          "date": "12월 30일(수)",
+          "platforms": [
+            "PC"
+          ],
+          "color": "#10b981",
+          "note": "손그림으로 제작된 12개 무대 속에서 책 페이지의 낱말을 밖으로 꺼내 물리 상호작용과 자유 조합을 펼치고, AI 기반 자유 문장 이벤트와 오프라인 모드를 함께 즐길 수 있는 그림책 RPG가 12월 30일 스팀에 정식 출시됐습니다.",
+          "country": "GLOBAL",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786722",
+          "source_name": "게임메카"
+        }
+      ],
+      "events": [
+        {
+          "name": "아라비안 리저널 챔피언십 2026 결승전 (ARC 2026 Finals)",
+          "note": "사우디 e스포츠 연맹과 라이엇 게임즈가 리야드 SEF 아레나에서 공동 개최하는 중동 리그 오브 레전드(LoL) 지역 리그 결승전",
+          "venue": "사우디아라비아 리야드 SEF 아레나",
+          "date": "2027-01-14~2027-01-17",
+          "tag": "e스포츠",
+          "d_day_str": "D-13",
+          "website": "https://www.gamemeca.com/view.php?gid=1786604",
+          "article_url": "https://www.gamemeca.com/view.php?gid=1786604"
+        },
+        {
+          "name": "타이페이 게임쇼 2027 (Taipei Game Show 2027)",
+          "note": "닌텐도·반다이남코·캡콤·네오위즈 등이 참가하고 스마일게이트 스토브가 스폰서로 참여하는 아시아 주요 오프라인 게임쇼",
+          "venue": "대만 타이베이 난강 전시센터",
+          "date": "2027-01-21~2027-01-24",
+          "tag": "행사",
+          "d_day_str": "D-20",
+          "website": "https://tgs.tca.org.tw",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325000"
+        }
+      ]
+    },
+    "briefing": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "issue",
+          "tag": "AI·개발",
+          "title": "에픽게임즈 팀 스위니 CEO \"AI가 기존 게임 개발 대체 수준 도달…개발자 적응 시간은 몇 달뿐\"",
+          "source": "인벤",
+          "time": "2026-12-31",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=325064"
+        },
+        {
+          "category": "issue",
+          "tag": "AI·저작권",
+          "title": "'게임 UI 데이터베이스' 제작자 \"AI로 무단 복제한 아류 사이트 등장…창작자 도용에 맞선 행동 촉구\"",
+          "source": "PC Gamer",
+          "time": "2026-12-31",
+          "country": "GLOBAL",
+          "article_url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+        },
+        {
+          "category": "issue",
+          "tag": "관세·법무",
+          "title": "소니, 트럼프 행정부 '비상 관세' 위헌 판결에 전액 환급 요구하며 미국 국제무역법원(CIT) 제소",
+          "source": "IGN India",
+          "time": "2026-12-31",
+          "country": "IN",
+          "article_url": "https://in.ign.com/playstation-5-1/280593/sony-sues-us-government-to-get-full-tariff-refund-back"
+        },
+        {
+          "category": "issue",
+          "tag": "매출·흥행",
+          "title": "『GTA 6』, 출시 한 달여 만에 누적 매출 57억 달러 돌파…주간 판매량 250만 장으로 경쟁작 4종 합산 3.6배 압도",
+          "source": "IGN India",
+          "time": "2026-12-31",
+          "country": "IN",
+          "article_url": "https://in.ign.com/grand-theft-auto-vi/280580/gta-6-reportedly-generates-57-billion-in-total-revenue"
+        },
+        {
+          "category": "issue",
+          "tag": "채용·IP",
+          "title": "SNK, '제2의 황금기' 겨냥 전사 200명 규모 대규모 채용…격투 게임·『메탈슬러그』 축으로 휴면 IP 부활 추진",
+          "source": "Famitsu",
+          "time": "2026-12-31",
+          "country": "JP",
+          "article_url": "https://www.famitsu.com/article/202612/98306"
+        },
+        {
+          "category": "issue",
+          "tag": "시장·라이브",
+          "title": "2026년 서비스 종료 게임 154종(평균 수명 약 4.1년) 집계…모바일 라이브 퇴조 속 스팀 신작 3만 4,823종으로 급팽창",
+          "source": "4Gamer",
+          "time": "2026-12-31",
+          "country": "JP",
+          "article_url": "https://www.4gamer.net/games/758/G075860/20261224025/"
+        },
+        {
+          "category": "issue",
+          "tag": "인디·AI",
+          "title": "비전공자 1인 AI 개발작 『슬롯바운드』 김민 대표, 인벤 '올해의 인물' 선정…출시 1주일 20만 장·18억 원 매출 기록",
+          "source": "인벤",
+          "time": "2026-12-31",
+          "country": "KR",
+          "article_url": "https://www.inven.co.kr/webzine/news/?news=323500"
+        }
+      ]
+    },
+    "feedback": {
+      "enabled": false,
+      "game": "",
+      "period": "",
+      "count": "0",
+      "sources": "",
+      "score": "0",
+      "pos": 0,
+      "neu": 0,
+      "neg": 0,
+      "keywords": [],
+      "comments": []
+    },
+    "drk": {
+      "enabled": true,
+      "title": "2027년 새해 첫날 마주한 AI 속도전과 저작권의 경계, 그리고 초대형 IP·레거시의 생존 전략",
+      "intro": "2027년 첫 아침, 게임 산업은 기술 전환의 속도와 창작 생태계의 윤리가 정면으로 부딪히는 지점에 서 있습니다. 에픽게임즈 팀 스위니 CEO가 \"개발자들에게 남은 AI 적응 시간은 몇 년이 아니라 몇 달\"이라고 경고한 가운데, 비전공자 1인 개발자가 AI로 완성한 『슬롯바운드』는 출시 일주일 만에 20만 장을 팔아치우며 가능성을 증명했습니다. 반면 '게임 UI 데이터베이스'를 무단 수집해 복제 사이트를 만든 사태는 AI 시대의 도용 논란을 폭발시켰습니다. 여기에 소니의 미국 관세 환급 소송, 『GTA 6』의 누적 매출 57억 달러 돌파, 라이브 서비스 154종 종료와 SNK의 200명 대규모 채용까지, 새해 벽두부터 산업의 양극화와 재편 흐름이 선명하게 드러납니다.",
+      "points": "첫째, AI는 '개발 속도의 무기'인 동시에 '생태계 신뢰의 리트머스 시험지'가 됐습니다. 팀 스위니 CEO는 12월 30일 X를 통해 약 3개월 전 AI가 기존 게임 개발 방식을 대체할 수준에 도달했다며, AI로 더 빠르고 완성도 높은 게임을 만드는 팀이 수개월 내에 시장을 선점할 것이라고 단언했습니다. 실제로 코딩·아트 경험이 없던 옵티마 아치 김민 대표는 생성형 AI로 코드와 배경을 구축하면서도 직접 수차례 플레이하며 핵심 재미와 밸런스를 다듬어 『슬롯바운드』를 출시 일주일 만에 20만 장 이상·18억 원 매출로 이끌었고 스팀 '대체로 긍정적' 평가를 받았습니다. 그러나 같은 날 UI 아카이브 '게임 UI 데이터베이스 2.0'을 6년간 운영해 온 에드 코츠가 \"AI 에이전트로 수개월간 사이트를 긁어가 동일 이름의 모방 사이트를 만들었다\"며 강하게 반발한 사건은, 원작자 동의와 출처 보호 없이 속도만 앞세운 AI 활용이 개발자 커뮤니티의 거센 역풍을 부른다는 점을 분명히 보여줍니다.\n\n둘째, 거시 정책 리스크와 메가 IP 독주 체제가 플랫폼·퍼블리셔의 셈법을 바꾸고 있습니다. 소니는 트럼프 행정부의 비상 관세(IEEPA)가 미 연방대법원에서 위헌 판결을 받았음에도 환급이 지연되고 일부 제한 우려가 제기되자, 12월 28일 미국 국제무역법원(CIT)에 이자 포함 전액 환급을 청구하는 소송을 제기했습니다. 2025년 8월 관세 압박 속에 PS5 가격을 50달러 인상했던 만큼, 하드웨어 수익성을 지키기 위한 법적 정산에 직접 나선 셈입니다. 반면 소프트웨어 최상단에서는 락스타 게임즈의 『GTA 6』가 출시 한 달여 만에 누적 매출 57억 달러를 돌파했고, 12월 22~28일 한 주 동안만 250만 장(2억 390만 달러)을 판매하며 『EA 스포츠 FC 27』·『매든 NFL 27』 등 차순위 4개 타이틀 합산의 3.6배를 기록해 압도적 쏠림을 이어갔습니다.\n\n**셋째, 모바일 라이브 서비스의 퇴조와 PC 신작 과밀 속에서 중견 게임사들은 '검증된 IP와 인재 풀 재건'으로 활로를 찾고 있습니다.** 4Gamer 집계 기준 2026년 서비스를 종료한 라이브 게임은 154종(평균 운영 기간 약 4.1년)에 달한 반면, SteamDB 기준 스팀 연간 신작은 3만 4,823종으로 전년 대비 60% 이상 폭증하며 이용자 체류 지형이 급격히 이동했습니다. 이 격변기에 SNK가 일본 오사카·도쿄 스튜디오를 축으로 전사 200명 규모의 대규모 채용을 선언하고 격투 게임과 『메탈슬러그』 시리즈, 나아가 도쿄 팀 중심의 휴면 IP 부활 프로젝트에 개발·글로벌 퍼블리싱 역량을 동시 투입하는 행보는 시사하는 바가 큽니다. 2027년 승부수는 단기 유행이 아닌 창작 윤리 위에서의 AI 내재화, 그리고 고유 IP를 지탱할 인적·기술적 기반 구축에 달려 있습니다."
+    },
+    "gamescene": {
+      "enabled": false,
+      "game": "",
+      "title": "",
+      "imgUrl": "",
+      "comment": ""
+    },
+    "meme": {
+      "enabled": false,
+      "items": []
+    },
+    "soundtrack": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "trailer": {
+      "enabled": false,
+      "title": "",
+      "channel": "",
+      "videoId": "",
+      "url": "",
+      "thumbnail": "",
+      "comment": ""
+    },
+    "epic": {
+      "enabled": true,
+      "title": "PAYDAY 3",
+      "url": "https://store.epicgames.com/ko/p/payday-3",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+      "comment": "🎁 **이번 주 에픽 무료 배포**: **PAYDAY 3** (2027-01-08 01:00 KST까지)\n뉴욕으로 무대를 옮겨 돌아온 '페이데이 갱'이 되어 최대 4인 협동으로 치밀한 잠입 또는 화끈한 총격전 강도를 설계·수행하는 대표 하이스트 FPS입니다. 새해 첫 무료 배포 기한 내 라이브러리에 영구 소장하세요!\n\n🔥 **스팀 겨울 할인 추천**: 락스타 게임즈의 서부 오픈월드 명작 『Red Dead Redemption 2』가 75% 할인 중입니다. 아서 모건의 장대한 여정을 이번 할인 기간 내에 만나보세요! (2027-01-05 03:00 KST까지)",
+      "steam_deal": {
+        "type": "deal",
+        "name": "Red Dead Redemption 2",
+        "app_id": 1174180,
+        "url": "https://store.steampowered.com/app/1174180",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+        "discount_percent": 75,
+        "original_price": 7300000,
+        "final_price": 1825000,
+        "end_date": "2027-01-05 03:00"
+      },
+      "epic_current": [
+        {
+          "title": "PAYDAY 3",
+          "description": "PAYDAY 3",
+          "url": "https://store.epicgames.com/ko/p/payday-3",
+          "thumbnail": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+          "end_date": "2027-01-08 01:00"
+        }
+      ],
+      "epic_upcoming": [],
+      "epic_discounted": []
+    },
+    "chart": {
+      "enabled": false,
+      "pc": [],
+      "console": [],
+      "mobile": []
+    },
+    "newsletter_feedback": {
+      "enabled": true,
+      "question": "",
+      "upLabel": "",
+      "downLabel": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "calendar": {
+        "releases.0.game": "Goddess of Victory: Nikke — New Year 'Dorothy: Goddess' Update",
+        "releases.0.note": "Launching January 1, the New Year update introduces limited SSR Pilgrim Nikke 'Dorothy: Goddess' and the fully voiced story event 'FAIRY TALE'S END,' alongside a special rerun for 'Snow White: Heavy Arms' and up to 14 days of login rewards.",
+        "releases.0.dev": "SHIFT UP / Level Infinite",
+        "releases.1.game": "Uma Musume: Pretty Derby — 'Maurice' Release",
+        "releases.1.note": "Arriving right at midnight JST on January 1, 2027, new trainee Uma Musume '3-Star [Radiant Hero] Maurice' (CV: Saku Mizuno) debuts in the Premium Pretty Derby Gacha with 1.5x overall 3-Star drop rates.",
+        "releases.1.dev": "Cygames",
+        "releases.2.game": "Fate/Grand Order — 2027 New Year Servant 'Touko Aozaki'",
+        "releases.2.note": "Renowned puppeteer mage Touko Aozaki from Kara no Kyoukai and Witch on the Holy Night (CV: Ruriko Aoki, art by Hirokazu Koyama) joins on January 1 as FGO's first-ever 5-Star Caster New Year Servant.",
+        "releases.2.dev": "Lasengle / TYPE-MOON / Aniplex",
+        "releases.3.game": "Out of Earshot",
+        "releases.3.note": "Launched on Steam on December 31, this up-to-8-player horror hide-and-seek game plunges players into pitch-black darkness where only footsteps, proximity voice chat, and sound echoes reveal the environment.",
+        "releases.3.dev": "Skarix / Patmes",
+        "releases.4.game": "Akashic",
+        "releases.4.note": "Launched on Steam on December 30, this hand-drawn storybook RPG lets players pull blue words off book pages into physical objects and combine them freely across 12 stages, paired with AI-driven free-text story reactions and offline play.",
+        "releases.4.dev": "Yayapipi / Bamaogi",
+        "events.0.name": "Arabian Regional Championship 2026 Finals (ARC 2026)",
+        "events.0.note": "Middle East League of Legends regional esports finals co-hosted by the Saudi Esports Federation and Riot Games at SEF Arena in Riyadh",
+        "events.0.venue": "SEF Arena, Riyadh, Saudi Arabia",
+        "events.1.name": "Taipei Game Show 2027",
+        "events.1.note": "Major Asian offline gaming expo featuring Nintendo, Bandai Namco, Capcom, and Neowiz, with Smilegate STOVE joining as a sponsor",
+        "events.1.venue": "Taipei Nangang Exhibition Center, Taiwan"
+      },
+      "briefing": {
+        "items.0.title": "Epic Games CEO Tim Sweeney Warns Developers Have 'Months, Not Years' to Adapt to AI Game Development",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-31",
+        "items.1.title": "Game UI Database Creator Issues 'Call to Arms' Over AI-Scraped Copycat Website Using the Same Name",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-31",
+        "items.2.title": "Sony Sues US Government in Court of International Trade Seeking Full Tariff Refund After Supreme Court Ruling",
+        "items.2.source": "IGN India",
+        "items.2.time": "2026-12-31",
+        "items.3.title": "GTA 6 Reportedly Surpasses $5.7 Billion in Total Revenue, Outselling Next Four Titles Combined by 3.6x",
+        "items.3.source": "IGN India",
+        "items.3.time": "2026-12-31",
+        "items.4.title": "SNK Launches 200-Person Hiring Drive for 'Second Golden Age,' Eyeing Fighting Games, Metal Slug, and Dormant IP Revivals",
+        "items.4.source": "Famitsu",
+        "items.4.time": "2026-12-31",
+        "items.5.title": "154 Live-Service Games Shut Down in 2026 (Avg. 4.1-Year Lifespan) as Steam Releases Surge to 34,823 Titles",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-31",
+        "items.6.title": "Solo AI-Assisted Hit Slotbound's Kim Min Named Inven Person of the Year After Selling 200,000 Copies in Week One",
+        "items.6.source": "Inven",
+        "items.6.time": "2026-12-31"
+      },
+      "drk": {
+        "title": "New Year 2027's Fault Lines: AI Speed vs. Creator Copyright, Hardware Tariff Battles, and Mega-IP Dominance",
+        "intro": "On the first morning of 2027, the game industry sits squarely at the collision of breakneck AI adoption and creator ethics. Epic Games CEO Tim Sweeney warned developers have only months left to adapt to AI, while non-coder solo developer Kim Min proved AI-assisted production can win players with Slotbound selling 200,000 copies in a week—yet the uproar over an AI-scraped clone of Game UI Database shows how quickly trust fractures without consent. Coupled with Sony suing the US government over tariffs, GTA 6 crossing $5.7 billion, 154 live-service shutdowns, and SNK's 200-person hiring push, the year opens with sharp structural realignment.",
+        "points": "First, AI has become both an execution accelerator and a litmus test for ecosystem trust. On December 30, Tim Sweeney argued on X that AI became a viable substitute for traditional game development three months ago and teams building higher-quality games faster with AI will pull ahead within months. That potential was echoed by Optima Arch founder Kim Min, who had zero coding background yet used generative AI to build code and visuals for Slotbound while personally iterating gameplay and balance—resulting in 200,000+ week-one sales (₩1.8 billion) and Mostly Positive Steam reviews. Yet on the same day, Game UI Database 2.0 creator Edd Coates sounded a 'call to arms' after an AI-built site scraped 24% of his six-year UI catalog without consent under a near-identical name, demonstrating that speed without attribution triggers fierce community backlash.\n\nSecond, macro trade policy and blockbuster concentration are reshaping platform economics. After the US Supreme Court ruled President Trump's emergency IEEPA tariffs unconstitutional, Sony filed suit on December 28 in the US Court of International Trade demanding a full refund with interest—having previously raised the PS5 price by $50 in August 2025 amid tariff pressure. Meanwhile, at the very top of software charts, Rockstar's GTA 6 reportedly reached $5.7 billion in cumulative revenue just over a month post-launch, moving 2.5 million copies ($203.9 million) in December 22–28 alone—3.6x the next four titles combined, including EA Sports FC 27 and Madden NFL 27.\n\n**Third, amid mobile live-service attrition and Steam's hyper-crowded market, mid-tier studios are reinvesting in talent and legacy IP.** According to 4Gamer, 154 tracked live-service titles closed in 2026 with an average lifespan of ~4.1 years, even as SteamDB counted 34,823 new Steam releases (+60%+ YoY). In response, SNK announced a 200-person company-wide hiring drive across Osaka and Tokyo to pursue a 'second golden age' anchored by fighting games, Metal Slug, and dormant IP revivals. In 2027, durable advantage will belong to studios pairing ethical AI workflows with deep talent and enduring IP."
+      },
+      "epic": {
+        "comment": "🎁 **Epic Free Game This Week**: **PAYDAY 3** (Until January 7, 2027, 16:00 UTC)\nSuit up with the Payday Gang in New York City for high-stakes four-player co-op heists, choosing between precision stealth or all-out firefights—claim it free to keep forever!\n\n🔥 **Steam Winter Sale Pick**: Rockstar Games' acclaimed Western open-world epic Red Dead Redemption 2 is 75% off—experience Arthur Morgan's unforgettable journey before the sale ends! (Until January 4, 2027, 18:00 UTC)"
+      }
+    },
+    "ja": {
+      "calendar": {
+        "releases.0.game": "勝利の女神：NIKKE — 新年「ドロシー：ゴッデス」アップデート",
+        "releases.0.note": "1月1日より水冷コードのSSRピルグリム「ドロシー：ゴッデス」特殊募集とフルボイスストーリーイベント「FAIRY TALE'S END」が開幕します。新年スペシャル再募集（「スノーホワイト：ヘビーアームズ」）や最大14日間のログインボーナスも同時開催されます。",
+        "releases.0.dev": "SHIFT UP / Level Infinite",
+        "releases.1.game": "ウマ娘 プリティーダービー — 新ウマ娘「モーリス」実装",
+        "releases.1.note": "2027年1月1日0時（JST）の年明けと同時に、新育成ウマ娘「★3［Radiant Hero］モーリス」（CV：水野朔）がプレミアム プリティーダービーガチャに登場します。同ガチャでは★3育成ウマ娘全体の提供割合が通常の1.5倍に引き上げられます。",
+        "releases.1.dev": "Cygames",
+        "releases.2.game": "Fate/Grand Order — 2027年正月サーヴァント「蒼崎橙子」実装",
+        "releases.2.note": "『空の境界』『魔法使いの夜』の稀代の人形師・蒼崎橙子（CV：青木瑠璃子、イラスト：こやまひろかず）が、1月1日に正月サーヴァント史上初の★5キャスターとして実装されます。宝具名は「伽藍の堂（アンフレームド・スカー・レッド）」です。",
+        "releases.2.dev": "ラセングル / TYPE-MOON / アニプレックス",
+        "releases.3.game": "Out of Earshot",
+        "releases.3.note": "光のない漆黒の空間で足音や近接ボイスチャットなど「音」の反響だけを頼りに視界を確保し、生存者とハンターに分かれて脱出を目指す最大8人対戦ホラーかくれんぼゲームが12月31日にSteamで正式リリースされました。",
+        "releases.3.dev": "Skarix / Patmes",
+        "releases.4.game": "Akashic",
+        "releases.4.note": "手描きの12の舞台で本のページから青い単語を引き出して物理法則や自由な合成を楽しみ、AIによる自由記述の物語反映やオフラインモードも備えた絵本RPGが12月30日にSteamで正式リリースされました。",
+        "releases.4.dev": "Yayapipi / Bamaogi",
+        "events.0.name": "アラビアン・リージョナル・チャンピオンシップ 2026 決勝（ARC 2026）",
+        "events.0.note": "サウジeスポーツ連盟とライアットゲームズがリヤドのSEFアリーナで共同開催する中東LoL地域リーグ決勝戦",
+        "events.0.venue": "サウジアラビア・リヤド SEFアリーナ",
+        "events.1.name": "台北ゲームショウ2027（Taipei Game Show 2027）",
+        "events.1.note": "任天堂・バンダイナムコ・カプコン・NEOWIZらが出展し、スマイルゲートSTOVEがスポンサー参加するアジア主要オフラインゲーム展示会",
+        "events.1.venue": "台湾・台北南港展覧館"
+      },
+      "briefing": {
+        "items.0.title": "Epic Gamesティム・スウィーニーCEO「AIが従来型ゲーム開発の代替水準に到達…開発者の適応猶予は数か月」",
+        "items.0.source": "Inven",
+        "items.0.time": "2026-12-31",
+        "items.1.title": "Game UI Database制作者が抗議声明…AIスクレイピングによる同名模倣サイトの登場に創作権利擁護を訴え",
+        "items.1.source": "PC Gamer",
+        "items.1.time": "2026-12-31",
+        "items.2.title": "ソニー、米トランプ政権の緊急関税違憲判決を受け利息付き全額返還を求め米国際貿易裁判所に提訴",
+        "items.2.source": "IGN India",
+        "items.2.time": "2026-12-31",
+        "items.3.title": "『GTA 6』発売1か月余りで累計売上57億ドル突破…週間販売250万本で2〜5位合算の3.6倍を独走",
+        "items.3.source": "IGN India",
+        "items.3.time": "2026-12-31",
+        "items.4.title": "SNK、「第2の黄金期」に向け全社200人規模の大規模採用を実施…格闘ゲームと『メタルスラッグ』軸に休眠IP復活も",
+        "items.4.source": "ファミ通",
+        "items.4.time": "2026-12-31",
+        "items.5.title": "2026年のサービス終了ゲームは154本（平均運営約4.1年）…スマホ運営型退潮の裏でSteam新作は3万4,823本へ急増",
+        "items.5.source": "4Gamer",
+        "items.5.time": "2026-12-31",
+        "items.6.title": "非エンジニア1人AI開発作『Slotbound』キム・ミン代表がInven「今年の人物」に選出…初週20万本・18億ウォン達成",
+        "items.6.source": "Inven",
+        "items.6.time": "2026-12-31"
+      },
+      "drk": {
+        "title": "2027年元日に浮かび上がったAI速度戦と著作権の衝突、そして超大作・老舗IPの生存戦略",
+        "intro": "2027年最初の朝、ゲーム業界は技術革新のスピードと創作エコシステムの倫理が真正面からぶつかる局面に立っています。Epic Gamesのティム・スウィーニーCEOが「開発者に残されたAI適応の時間は数年ではなく数か月」と警鐘を鳴らす一方、非エンジニアの個人開発者がAIを活用して完成させた『Slotbound』は初週20万本を販売して可能性を示しました。他方で「Game UI Database」を無断収集したAI模倣サイトの騒動は、合意なき流用への反発を浮き彫りにしています。ソニーの対米関税返還訴訟や『GTA 6』の累計57億ドル突破、運営型154本の終了とSNKの200人採用まで、新年早々から業界の再編が鮮明です。",
+        "points": "第一に、AIは「開発速度の武器」であると同時に「エコシステムの信頼を測る試金石」となりました。スウィーニーCEOは12月30日にXで、約3か月前にAIが従来のゲーム開発を代替できる水準へ達したとし、AIで高品質なゲームを速く作るチームが数か月以内に競争をリードすると断言しました。実際、開発経験のなかったOptima Archのキム・ミン代表は、コードと背景に生成AIを使いつつ自身で幾度もテストして面白さとバランスを磨き、『Slotbound』を発売1週間で20万本超・売上18億ウォンのヒットへ導きました。しかし同日、6年間UIアーカイブを運営してきたエド・コーツ氏が、AIエージェントで24％もの画像を無断取得し同名に近い模倣サイトを作られたと訴えた事例は、創作者の同意と敬意を欠いた速度偏重がコミュニティの強い反発を招くことを示しています。\n\n第二に、通商政策リスクとメガIPの一極集中がプラットフォーマーとパブリッシャーの戦略を揺さぶっています。米連邦最高裁がトランプ政権のIEEPA緊急関税を違憲と判断したにもかかわらず返還が進まないなか、ソニーは12月28日に米国際貿易裁判所（CIT）へ利息付き全額返還を求める訴訟を起こしました。2025年8月に関税環境を理由にPS5を50ドル値上げした経緯もあり、ハードウェア採算を守る法的回収に踏み切った形です。一方ソフト市場の頂点では、ロックスター・ゲームズの『GTA 6』が発売1か月余りで累計売上57億ドルを突破し、12月22〜28日の1週間だけで250万本（2億390万ドル）を売り上げて『EA Sports FC 27』や『Madden NFL 27』など次点4作合計の3.6倍に達しました。\n\n**第三に、モバイル運営型の淘汰とSteamの過密化が進むなか、中堅スタジオは「確かなIPと人材基盤の再構築」へ舵を切っています。** 4Gamerの集計では2026年にサービスを終了した運営型タイトルが154本（平均運営期間約4.1年）にのぼった一方、SteamDBではSteamの年間新作が3万4,823本へと前年比6割以上膨張し、市場の主戦場が大きく移り変わっています。この転換期にSNKが大阪・東京スタジオを拠点に全社200人規模の採用を打ち出し、格闘ゲームと『メタルスラッグ』シリーズ、さらに休眠IPの復活プロジェクトへ開発・グローバル販売体制を総動員する動きは示唆に富んでいます。2027年の勝敗は、創作倫理と両立したAIの内製化と、独自IPを支える人材基盤の強靭さに懸かっています。"
+      },
+      "epic": {
+        "comment": "🎁 **今週のEpic無料配布**: **PAYDAY 3**（2027年1月8日 01:00 JSTまで）\nニューヨークを舞台に復活した「Payday Gang」の一員となり、最大4人協力プレイで緻密なステルスや激しい銃撃戦の強盗作戦に挑む王道ハイストFPSです。新年最初の無料配布期間中にぜひライブラリへ永久保存しましょう！\n\n🔥 **Steamウィンターセール注目作**: Rockstar Gamesの重厚な西部劇オープンワールド大作『Red Dead Redemption 2』が75％オフで配信中！アーサー・モーガンの壮大な物語をセール終了前にぜひ体験してください。（2027年1月5日 03:00 JSTまで）"
+      }
+    }
+  },
+  "email_subject": {
+    "ko": "팀 스위니 \"AI 적응 남은 시간 몇 달뿐\"·소니 美 관세 환급 소송 & 『GTA 6』 57억 달러 돌파 ⚡",
+    "en": "Tim Sweeney's AI Warning, Sony Sues US for Tariff Refund & GTA 6 Hits $5.7B Revenue ⚡",
+    "ja": "ティム・スウィーニー氏のAI警鐘・ソニーが対米関税返還提訴＆『GTA 6』累計売上57億ドル突破 ⚡"
+  },
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "social": {
+    "x": {
+      "results": {
+        "ko": {
+          "posted": false,
+          "text": "2027년 첫날 브리핑! 팀 스위니 \"AI 적응 몇 달뿐\" 경고와 AI UI 모방 사이트 논란, 소니의 미국 관세 환급 소송, 『GTA 6』 57억 달러 돌파, SNK 200명 채용까지 핵심 소식을 전합니다. 에픽 『PAYDAY 3』 무료 배포도 확인하세요! 🎮⚡\nhttps://www.gtplayer.net/edition-196/\n#게임산업 #게임뉴스 #팀스위니 #GTA6 #소니 #PAYDAY3 #GTPlayer"
+        }
+      }
+    },
+    "instagram": {
+      "results": {
+        "carousel": {
+          "caption": "1월 1일 새해 첫 게임 소식 🎮\n\n📰 [뉴스] 에픽게임즈 팀 스위니 \"AI 적응 남은 시간 몇 달뿐\" · '게임 UI 데이터베이스' AI 무단 복제 논란 · 소니 미국 정부 상대 관세 환급 소송 · 『GTA 6』 누적 매출 57억 달러 돌파 · SNK 전사 200명 채용 및 휴면 IP 부활 · 2026년 서비스 종료 154종 vs 스팀 신작 3.4만 종 · AI 1인 개발 『슬롯바운드』 20만 장 돌파\n📅 [출시·업데이트] 승리의 여신: 니케 '도로시: 갓데스' · 우마무스메 '모리스' · FGO '아오자키 토우코' · 아웃 오브 이어샷 · 아카식\n🎁 [금요일 무료 게임] 에픽게임즈 스토어 『PAYDAY 3』 무료 배포 & 스팀 『Red Dead Redemption 2』 75% 할인\n✍️ [인사이트] 2027년 새해 첫날 마주한 AI 속도전과 저작권의 경계, 그리고 초대형 IP·레거시의 생존 전략\n\n👉 옆으로 넘겨서 카드 뉴스를 확인하세요!\n🔗 전체 뉴스레터 링크는 프로필에서\n\n#게임뉴스 #게임덕후 #게임추천 #신작게임 #팀스위니 #생성형AI #GTA6 #소니 #플레이스테이션 #SNK #메탈슬러그 #승리의여신니케 #우마무스메 #페이트그랜드오더 #페이데이3 #레드데드리뎀션2 #무료게임 #스팀게임 #게임산업 #GTPlayer",
+          "posted": false
+        }
+      },
+      "freegames_results": {
+        "caption": "1월 1일 🎁 놓치면 손해인 새해 첫 주 무료 게임 소식!\n\n이번 주 에픽게임즈 스토어에서 최대 4인 협동 하이스트 FPS 『PAYDAY 3』를 무료로 배포하고 있습니다! 뉴욕으로 돌아온 페이데이 갱이 되어 완벽한 잠입이나 화려한 총격전 강도 작전을 펼쳐 보세요. 무료 배포는 2027년 1월 8일 오전 1시(KST)까지 진행되니 기한 내 꼭 라이브러리에 영구 소장하세요! 🔥\n\n스팀 겨울 할인에서는 락스타 게임즈의 서부 오픈월드 명작 『Red Dead Redemption 2』가 75% 역대급 할인 중입니다! 1월 5일 오전 3시(KST)까지 이어지는 기회를 놓치지 마세요! 🤠\n\n👉 옆으로 넘겨서 상세 무료 게임 목록을 확인해 보세요!\n🔗 무료 게임 다운로드 링크는 프로필 링크에서 확인하세요\n\n#무료게임 #에픽게임즈무료게임 #스팀게임추천 #스팀할인 #페이데이3 #PAYDAY3 #레드데드리뎀션2 #RDR2 #게임뉴스 #게임추천 #신년게임 #PC게임 #협동게임 #FPS게임 #오픈월드게임 #게이머 #게임정보 #오늘의게임 #주말게임 #GTPlayer"
+      }
+    },
+    "linkedin": {
+      "results": {
+        "posted": false,
+        "text": "2027년 새해 첫날 마주한 AI 속도전과 저작권의 경계, 그리고 초대형 IP·레거시의 생존 전략 ⚡\n\n새해 첫 아침부터 게임 산업의 구조적 변화가 선명하게 드러나고 있습니다. 에픽게임즈 팀 스위니 CEO는 \"약 3개월 전 AI가 기존 게임 개발 방식을 대체할 수준에 도달했으며, 개발자들에게 남은 적응 시간은 몇 년이 아니라 몇 달\"이라고 경고했습니다. 실제로 비전공자 1인 개발자 김민 대표(옵티마 아치)가 AI로 코드와 시각 요소를 구축하고 직접 밸런스를 다듬어 출시 일주일 만에 20만 장·18억 원 매출을 올린 『슬롯바운드』가 인벤 '올해의 인물'에 오르며 AI 활용의 상업적 잠재력을 증명했습니다. 그러나 같은 날 '게임 UI 데이터베이스 2.0' 제작자가 AI 에이전트로 수개월간 자료를 무단 수집해 유사한 이름의 아류 사이트를 만든 사례를 고발하며 창작 생태계의 윤리와 저작권 경계선 문제가 정면으로 떠올랐습니다.\n\n동시에 거시 환경과 시장 양극화도 거세지고 있습니다. 소니는 미 연방대법원의 비상 관세 위헌 판결 이후 이자 포함 전액 환급을 요구하며 미국 국제무역법원(CIT)에 소송을 제기했고, 『GTA 6』는 출시 한 달여 만에 누적 매출 57억 달러를 돌파하며 경쟁작 4종 합산의 3.6배를 기록했습니다. 2026년 한 해 동안 라이브 서비스 게임 154종(평균 수명 약 4.1년)이 막을 내리고 스팀 신작이 3만 4,823종으로 급팽창한 가운데, SNK가 전사 200명 규모의 대규모 채용을 선언하고 격투 게임·『메탈슬러그』와 휴면 IP 부활에 나선 행보는 결국 '신뢰할 수 있는 기술 내재화'와 '고유 IP·인재 기반'이 2027년의 핵심 경쟁력임을 보여줍니다.\n\n오늘의 글로벌 브리핑, 신년 게임 캘린더, 에픽·스팀 무료 및 할인 소식, Dr. K 인사이트 전문은 첫 번째 댓글의 링크에서 확인해 보세요 👇\n\n#게임산업 #게임뉴스 #생성형AI #저작권 #GTA6 #소니 #SNK #스팀 #인디게임 #GTPlayer",
+        "comment": "전체 뉴스레터 읽기 👉 https://www.gtplayer.net/edition-196/"
+      }
+    },
+    "youtube_community": {
+      "results": {
+        "posted": false,
+        "text": "🔥 새해 첫 게임 산업 브리핑! 팀 스위니 \"AI 적응 남은 시간 몇 달뿐\" 경고부터 소니의 미국 관세 환급 소송, 『GTA 6』 누적 매출 57억 달러 돌파, SNK 200명 대규모 채용까지 2027년 1월 1일 핵심 소식을 정리했습니다!\n\n오늘의 주요 게임 산업 브리핑:\n- 에픽게임즈 팀 스위니 CEO \"AI가 기존 게임 개발 대체 수준 도달…개발자 적응 시간 몇 달뿐\"\n- '게임 UI 데이터베이스' 제작자, AI 무단 스크래핑 모방 사이트 등장에 창작자 도용 규탄\n- 소니, 미국 비상 관세 위헌 판결에 전액 환급 요구하며 미국 국제무역법원(CIT) 제소\n- 『GTA 6』 출시 한 달여 만에 누적 매출 57억 달러 돌파…주간 판매 250만 장 기록\n- SNK, '제2의 황금기' 겨냥 전사 200명 규모 채용…격투 게임·『메탈슬러그』 및 휴면 IP 부활\n- 2026년 서비스 종료 게임 154종(평균 4.1년) 집계…스팀 신작 3만 4,823종으로 급팽창\n- 비전공자 1인 AI 개발작 『슬롯바운드』 김민 대표, 인벤 '올해의 인물' 선정 (초기 20만 장 돌파)\n- 금요일 무료·할인 혜택: 에픽 『PAYDAY 3』 무료 배포(1/8 01:00 KST까지) & 스팀 『Red Dead Redemption 2』 75% 겨울 할인!\n\n🎮 신년 게임 업데이트 캘린더와 Dr. K 인사이트 전문은 아래 뉴스레터에서 확인하세요!\n👉 https://www.gtplayer.net/edition-196/"
+      }
+    }
+  }
+}
